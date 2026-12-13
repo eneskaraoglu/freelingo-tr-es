@@ -38,8 +38,8 @@ Phase 1 – language-pair abstraction.
 - [x] SPEC.md made language-neutral, with a Spanish appendix
 
 ## Phase 2 – Spanish language module
-- [ ] Normalization (¿ ¡, `es` locale), diacritic folding, `diacriticFallback` feedback
-- [ ] Minimal pairs (accent option B) and strict typo rules (articles, al/del, gender/number/person endings)
+- [x] Normalization (¿ ¡, `es` locale), diacritic folding, `diacriticFallback` feedback
+- [x] Minimal pairs (accent option B) and strict typo rules (articles, al/del, gender/number/person endings)
 - [ ] Special-character bar (á é í ó ú ñ ü ¿ ¡) for typed answers
 - [ ] `grammar` schema (noun/adjective/verb) + validators (regular conjugation, plural, agreement)
 - [ ] Targeted `feedback` on typeAnswer/wordBank/fillBlank
@@ -64,3 +64,4 @@ Phase 1 – language-pair abstraction.
 ## Log
 - 2026-12-13 – Phase 0 bootstrap – reference architecture copied without history or content; identity from `lang-pair.config.json`; signing, secret check, commit hook, licenses and docs added; seed unit 1 written in Spanish.
 - 2026-12-13 – Phase 1 language-pair abstraction – `src/lang` modules (tr, en, es), languages taken from course.json and checked against the config, generic `toSource/toTarget` and `{target, source}`, `speakTarget`, i18n strings, generated bundled imports, no-hard-coded-language test, language-neutral SPEC.
+- 2026-12-13 – Phase 2 accents and typos – Spanish folding (missing accent = correct with note), 29 meaning-changing pairs graded as typos with Turkish notes, strict article/ending rules.

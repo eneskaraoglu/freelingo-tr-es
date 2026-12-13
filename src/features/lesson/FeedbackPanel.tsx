@@ -64,6 +64,16 @@ export function FeedbackPanel({
           <Text style={styles.bold}>{outcome.typoWords.join(', ')}</Text>
         </Text>
       ) : null}
+      {outcome.minimalPairs ? (
+        <View>
+          <Text style={[styles.text, styles.bold]}>{t.lesson.minimalPairTitle}</Text>
+          {outcome.minimalPairs.words.map((word) => (
+            <Text key={word} style={styles.text}>
+              {t.lesson.minimalPair(outcome.minimalPairs!.lang, word)}
+            </Text>
+          ))}
+        </View>
+      ) : null}
       {outcome.message ? <Text style={styles.text}>{t.lesson.pairsRight(outcome.message)}</Text> : null}
       {outcome.questionsRight ? <Text style={styles.text}>{t.lesson.questionsRight(outcome.questionsRight)}</Text> : null}
       {wrong && note ? <Text style={styles.text}>{note}</Text> : null}

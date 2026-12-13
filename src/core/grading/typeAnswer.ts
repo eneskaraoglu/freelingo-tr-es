@@ -1,4 +1,4 @@
-import { langModule, type LangModule, type LangPair, type LangRole } from '../../lang';
+import { langModule, minimalPairOf, type LangModule, type LangPair, type LangRole } from '../../lang';
 import type { Exercise } from '../content/schema';
 import { editDistance } from './editDistance';
 import { normalizeAnswer } from './normalize';
@@ -45,28 +45,61 @@ export function gradeTypeAnswer(
   const accepted = exercise.answers.map((original) => ({ original, norm: normalizeAnswer(original, code) }));
   const comparable = folder(lang);
   const unmarked = (norm: string) => markedLetters(lang, norm) > markedLetters(lang, typed);
+  const typedRaw = typed.split(' ');
+  const typedWords = comparable(typed).split(' ');
 
-  // 1. Exact match. 2. Typed without the language's marked letters (§6.4).
+  // Words typed with the right letters but wrong marks where that makes
+  // another word (tú/tu): correct with a typo, explained (Appendix B).
+  const pairHits = (expectedWords: string[]) =>
+    expectedWords.flatMap((expected, i) => {
+      const t = typedRaw[i]!;
+      const pair = t !== expected && comparable(t) === comparable(expected) ? minimalPairOf(lang, t, expected) : null;
+      return pair ? [{ expected, pair }] : [];
+    });
+  const withPairs = (hits: { expected: string; pair: string }[]) =>
+    hits.length > 0 ? { minimalPairs: { lang: code, words: hits.map((h) => h.pair) } } : {};
+
+  // 1. Exact match.
   if (accepted.some((a) => a.norm === typed)) return { ...base, result: 'correct' };
-  const folded = accepted.find((a) => comparable(a.norm) === comparable(typed));
-  if (folded) return { ...base, result: 'correct', diacriticFallback: code };
+
+  // 2. Typed without (or with other) marks of the language (§6.4). An answer
+  //    whose marks only change the spelling wins over one where they change
+  //    the meaning.
+  const folded = accepted
+    .filter((a) => comparable(a.norm) === typedWords.join(' '))
+    .map((a) => ({ ...a, hits: pairHits(a.norm.split(' ')) }))
+    .sort((a, b) => a.hits.length - b.hits.length)[0];
+  if (folded && folded.hits.length === 0) return { ...base, result: 'correct', diacriticFallback: code };
+  if (folded) {
+    return {
+      ...base,
+      result: 'correctWithTypo',
+      fixedAnswer: folded.original,
+      typoWords: folded.hits.map((h) => h.expected),
+      diacriticFallback: code,
+      ...withPairs(folded.hits),
+    };
+  }
 
   // 3. Typos: same number of words, compared word by word; fewest typos wins.
-  const typedWords = comparable(typed).split(' ');
-  let best: { original: string; norm: string; typoWords: string[] } | null = null;
+  let best: { original: string; norm: string; typoWords: string[]; hits: { expected: string; pair: string }[] } | null = null;
   for (const a of accepted) {
     const expectedWords = a.norm.split(' ');
     if (expectedWords.length !== typedWords.length) continue;
+    const hits = pairHits(expectedWords);
     const typoWords: string[] = [];
     let ok = true;
     expectedWords.forEach((expected, i) => {
       const t = typedWords[i]!;
-      if (t === comparable(expected)) return;
+      if (t === comparable(expected)) {
+        if (hits.some((h) => h.expected === expected && typedRaw[i] !== expected)) typoWords.push(expected);
+        return;
+      }
       if (isTypo(t, comparable(expected), lang, options.courseWords[role])) typoWords.push(expected);
       else ok = false;
     });
     if (ok && typoWords.length <= MAX_TYPO_WORDS && (!best || typoWords.length < best.typoWords.length)) {
-      best = { ...a, typoWords };
+      best = { ...a, typoWords, hits };
     }
   }
   if (best) {
@@ -76,6 +109,7 @@ export function gradeTypeAnswer(
       fixedAnswer: best.original,
       typoWords: best.typoWords,
       ...(unmarked(best.norm) ? { diacriticFallback: code } : {}),
+      ...withPairs(best.hits),
     };
   }
   return { ...base, result: 'wrong' };

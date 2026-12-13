@@ -1,6 +1,7 @@
 import { APP_NAME, SOURCE_LANG, TARGET_LANG } from '../../config/langPair';
 import type { LangCode } from '../../lang/types';
 import { languageNames } from './languageNames';
+import { minimalPairNotes } from './minimalPairs';
 
 // Turkish interface text (SPEC §2, §8). Lesson content lives in content/,
 // not here. Language names come from languageNames, never written here.
@@ -96,6 +97,8 @@ export const t = {
     typoFixed: (words: string) => `Düzeltilen: ${words}`,
     // The answer was typed without its language's marks (ş, á…).
     spelledWith: (lang: LangCode, answer: string) => `${languageNames[lang].spelledWith}: ${answer}`,
+    minimalPairTitle: 'Dikkat, aksan anlamı değiştirir:',
+    minimalPair: (lang: LangCode, word: string) => minimalPairNotes[lang]?.[word] ?? word,
     report: 'Cevabım doğru olmalı',
     reported: 'Teşekkürler, kaydedildi.',
     listenTap: 'Duyduğunu yaz',

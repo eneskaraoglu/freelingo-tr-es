@@ -10,6 +10,8 @@ export type LangCode = (typeof LANG_CODES)[number];
 export type LangRole = 'source' | 'target';
 export type LangPair = Readonly<Record<LangRole, LangCode>>;
 
+export type MinimalPair = readonly [marked: string, plain: string];
+
 export type LangModule = {
   code: LangCode;
   // Locale for lower-casing typed answers (Turkish I/ı, İ/i).
@@ -23,6 +25,12 @@ export type LangModule = {
   // Letters a learner may type without their marks (Turkish ş → s): accepted
   // with a "spelled with" note (SPEC §6.4).
   fold?: { letters: RegExp; map: Readonly<Record<string, string>> };
+  // Words that differ only in their marks but mean something else
+  // (Spanish tú/tu, año/ano): typing one for the other is graded
+  // `correctWithTypo` with an explanation, not `correct` (SPEC Appendix B).
+  // Each pair is [marked, plain]; the marked word names the pair, and the
+  // interface language explains it (src/i18n/<source>/minimalPairs.ts).
+  minimalPairs?: readonly MinimalPair[];
   // True when the difference between a typed and an expected word is a
   // learning target, so it is never forgiven as a typo (SPEC §6.4).
   isLearningTarget?: (typed: string, expected: string) => boolean;
