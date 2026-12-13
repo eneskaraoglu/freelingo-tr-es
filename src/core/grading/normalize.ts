@@ -23,5 +23,12 @@ export function normalizeAnswer(text: string, code: LangCode): string {
     .trim();
 }
 
+// A normalized answer without the language's marked letters (Turkish ş → s,
+// Spanish á → a), for comparisons that forgive a missing mark (SPEC §6.4).
+export function foldAnswer(normalized: string, code: LangCode): string {
+  const fold = langModule(code).fold;
+  return fold ? normalized.replace(fold.letters, (c) => fold.map[c] ?? c) : normalized;
+}
+
 export const wordsOf = (text: string, code: LangCode): string[] =>
   normalizeAnswer(text, code).split(' ').filter(Boolean);

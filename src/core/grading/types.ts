@@ -19,6 +19,8 @@ export type GradeOutcome = {
   // (Spanish tú/tu): the marked word of each pair, explained by the
   // interface (SPEC Appendix B).
   minimalPairs?: { lang: LangCode; words: string[] };
+  // wrong: the note the content wrote for this known wrong answer.
+  feedbackNote?: string;
   // The learner's own rating of a speaking exercise (§6.9). Practice only:
   // no memory rating, no accuracy or XP effect, never repeated.
   selfCheck?: 'good' | 'retry';

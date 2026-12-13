@@ -42,7 +42,7 @@ Phase 1 – language-pair abstraction.
 - [x] Minimal pairs (accent option B) and strict typo rules (articles, al/del, gender/number/person endings)
 - [x] Special-character bar (á é í ó ú ñ ü ¿ ¡) for typed answers
 - [x] `grammar` schema (noun/adjective/verb) + validators (regular conjugation, plural, agreement)
-- [ ] Targeted `feedback` on typeAnswer/wordBank/fillBlank
+- [x] Targeted `feedback` on typeAnswer/wordBank/fillBlank
 
 ## Phase 3 – Speech
 - [ ] Voice choice chain es-ES local → es-ES → other es-* → none; `ttsStatus`
@@ -67,3 +67,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-13 – Phase 2 accents and typos – Spanish folding (missing accent = correct with note), 29 meaning-changing pairs graded as typos with Turkish notes, strict article/ending rules.
 - 2026-12-13 – Phase 2 special characters – keys for á é í ó ú ñ ü ¿ ¡ above typed Spanish answers and blanks, inserted at the cursor.
 - 2026-12-13 – Phase 2 grammar data – `grammar` on items (noun/adj/verb/other) checked against regular present tense, plural and agreement rules (rule `grammar`).
+- 2026-12-13 – Phase 2 targeted feedback – notes for known wrong answers on typeAnswer/wordBank/fillBlank, checked reachable (rule `feedback`); seed unit 1 answers "Ola".

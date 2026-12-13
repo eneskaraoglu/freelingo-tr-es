@@ -1,7 +1,8 @@
 import { langModule, minimalPairOf, type LangModule, type LangPair, type LangRole } from '../../lang';
 import type { Exercise } from '../content/schema';
 import { editDistance } from './editDistance';
-import { normalizeAnswer } from './normalize';
+import { feedbackFor } from './feedback';
+import { foldAnswer, normalizeAnswer } from './normalize';
 import type { GradeOutcome } from './types';
 
 type TypeAnswer = Extract<Exercise, { type: 'typeAnswer' }>;
@@ -15,10 +16,6 @@ const MAX_TYPO_WORDS = 2;
 // The language a typed answer is in: toTarget asks for the taught language.
 export const answerRole = (direction: TypeAnswer['direction']): LangRole => (direction === 'toTarget' ? 'target' : 'source');
 
-const folder = (lang: LangModule) => {
-  const fold = lang.fold;
-  return fold ? (s: string) => s.replace(fold.letters, (c) => fold.map[c] ?? c) : (s: string) => s;
-};
 const markedLetters = (lang: LangModule, s: string) => (lang.fold ? (s.match(lang.fold.letters)?.length ?? 0) : 0);
 
 // Is `typed` an acceptable typo of `expected`? Learning targets of the
@@ -43,7 +40,7 @@ export function gradeTypeAnswer(
   if (!typed) return { ...base, result: 'wrong' };
 
   const accepted = exercise.answers.map((original) => ({ original, norm: normalizeAnswer(original, code) }));
-  const comparable = folder(lang);
+  const comparable = (s: string) => foldAnswer(s, code);
   const unmarked = (norm: string) => markedLetters(lang, norm) > markedLetters(lang, typed);
   const typedRaw = typed.split(' ');
   const typedWords = comparable(typed).split(' ');
@@ -112,5 +109,6 @@ export function gradeTypeAnswer(
       ...withPairs(best.hits),
     };
   }
-  return { ...base, result: 'wrong' };
+  const feedbackNote = feedbackFor(exercise.feedback, typedText, code);
+  return { ...base, result: 'wrong', ...(feedbackNote ? { feedbackNote } : {}) };
 }

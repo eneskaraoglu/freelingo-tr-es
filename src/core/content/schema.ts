@@ -79,6 +79,11 @@ const MatchPairs = z.strictObject({
   pairs: z.array(z.strictObject({ itemId: Id, target: Text, source: Text })),
 });
 
+// Notes for known wrong answers (SPEC §6.5, Appendix B): when the learner's
+// answer matches `answer` (normalized, marks ignored) the note is shown
+// instead of the exercise's `note`. For fillBlank, `answer` is the blank word.
+const Feedback = z.array(z.strictObject({ answer: Text, note: z.string().min(1) })).optional();
+
 const WordBank = z.strictObject({
   ...exerciseBase,
   type: z.literal('wordBank'),
@@ -86,6 +91,7 @@ const WordBank = z.strictObject({
   prompt: Text,
   answer: Text,
   distractors: z.array(Text),
+  feedback: Feedback,
 });
 
 const ListenTap = z.strictObject({
@@ -102,6 +108,7 @@ const TypeAnswer = z.strictObject({
   direction: Direction,
   prompt: Text,
   answers: z.array(Text),
+  feedback: Feedback,
 });
 
 // Say a target-language sentence aloud, hear the model, rate yourself (SPEC §6.9).
@@ -122,6 +129,7 @@ const FillBlank = z.strictObject({
   translation: z.string().optional(),
   choices: z.array(Text).optional(),
   answers: z.array(Text),
+  feedback: Feedback,
 });
 
 // Dialogue (SPEC §6.11): a short target-language conversation; the learner picks the

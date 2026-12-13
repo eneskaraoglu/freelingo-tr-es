@@ -26,7 +26,7 @@
         { "id": "tr-es.u01.l01.e07", "type": "wordBank", "itemIds": ["item.si", "item.por_favor"], "targetItemIds": ["item.por_favor"], "direction": "toTarget", "prompt": "Evet, lütfen.", "answer": "Sí, por favor.", "distractors": ["no", "hola"] },
         { "id": "tr-es.u01.l01.e08", "type": "listenTap", "itemIds": ["item.no", "item.gracias"], "targetItemIds": ["item.gracias"], "answer": "No, gracias.", "distractors": ["sí", "hola"], "slowAudio": true },
         { "id": "tr-es.u01.l01.e09", "type": "speak", "itemIds": ["item.no", "item.gracias"], "targetItemIds": ["item.gracias"], "text": "No, gracias.", "translation": "Hayır, teşekkürler." },
-        { "id": "tr-es.u01.l01.e10", "type": "typeAnswer", "itemIds": ["item.hola"], "targetItemIds": ["item.hola"], "direction": "toTarget", "prompt": "Merhaba!", "answers": ["¡Hola!"] },
+        { "id": "tr-es.u01.l01.e10", "type": "typeAnswer", "itemIds": ["item.hola"], "targetItemIds": ["item.hola"], "direction": "toTarget", "prompt": "Merhaba!", "answers": ["¡Hola!"], "feedback": [{ "answer": "Ola", "note": "Hola h ile yazılır ama h okunmaz. (ola = dalga)" }] },
         { "id": "tr-es.u01.l01.e11", "type": "typeAnswer", "itemIds": ["item.adios"], "targetItemIds": ["item.adios"], "direction": "toSource", "prompt": "adiós", "answers": ["hoşça kal", "güle güle", "hoşçakal"] }
       ]
     }

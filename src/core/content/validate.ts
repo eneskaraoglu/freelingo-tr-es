@@ -1,8 +1,11 @@
 import { langModule } from '../../lang';
 import type { LangPair } from '../../lang/types';
-import { normalizeAnswer, wordsOf } from '../grading/normalize';
-import { answerRole } from '../grading/typeAnswer';
+import { gradeFillBlank } from '../grading/fillBlank';
+import { foldAnswer, normalizeAnswer, wordsOf } from '../grading/normalize';
+import { gradeTiles, tileWords } from '../grading/tiles';
+import { answerRole, gradeTypeAnswer, type CourseWords } from '../grading/typeAnswer';
 import { canDrill } from '../sheets/sheetDrills';
+import { wordsOfItems } from './courseWords';
 import {
   CourseFileSchema,
   ItemsFileSchema,
@@ -39,7 +42,8 @@ export type ContentRule =
   | 'reading'
   | 'sheet'
   | 'pair'
-  | 'grammar';
+  | 'grammar'
+  | 'feedback';
 
 export type ContentIssue = { rule: ContentRule; file: string; id?: string; message: string };
 export type ValidationResult = { errors: ContentIssue[]; warnings: ContentIssue[] };
@@ -80,6 +84,7 @@ export function validateCourse(
 
   const languages: LangPair = { source: course.fromLang, target: course.toLang };
   if (languages.source === languages.target) error('pair', 'course.json', 'fromLang and toLang must differ', course.id);
+  const words = wordsOfItems(items.items, languages);
   if (options.pair && (options.pair.source !== languages.source || options.pair.target !== languages.target)) {
     error('pair', 'course.json', `course is ${languages.source} -> ${languages.target}, the app is ${options.pair.source} -> ${options.pair.target} (lang-pair.config.json)`, course.id);
   }
@@ -176,7 +181,10 @@ export function validateCourse(
   // Rule 6 – exercise-specific limits.
   for (const { file, unit } of ordered) {
     for (const lesson of unit.lessons) {
-      for (const ex of lesson.exercises) checkExercise(ex, file, languages, error);
+      for (const ex of lesson.exercises) {
+        checkExercise(ex, file, languages, error);
+        checkFeedback(ex, file, languages, words, error);
+      }
     }
   }
 
@@ -307,6 +315,47 @@ export function validateCourse(
   }
 
   return { errors, warnings };
+}
+
+// Rule `feedback` – a note for a known wrong answer must be reachable: the
+// app grades that answer wrong, a word bank can build it, a blank with
+// choices offers it (SPEC §6.5, Appendix B).
+function checkFeedback(
+  ex: Exercise,
+  file: string,
+  languages: LangPair,
+  courseWords: CourseWords,
+  error: (rule: ContentRule, file: string, message: string, id?: string) => void,
+) {
+  if (ex.type !== 'typeAnswer' && ex.type !== 'wordBank' && ex.type !== 'fillBlank') return;
+  if (!ex.feedback?.length) return;
+  const lang = ex.type === 'fillBlank' ? languages.target : languages[answerRole(ex.direction)];
+  const key = (text: string) => foldAnswer(normalizeAnswer(text, lang), lang);
+  const seen = new Set<string>();
+  for (const { answer } of ex.feedback) {
+    const fail = (why: string) => error('feedback', file, `feedback "${answer}": ${why}`, ex.id);
+    if (seen.has(key(answer))) fail('listed twice');
+    seen.add(key(answer));
+    const options = { courseWords, usedHint: false, languages };
+    if (ex.type === 'typeAnswer') {
+      if (gradeTypeAnswer(ex, answer, options).result !== 'wrong') fail('the app accepts this answer, so the note is never shown');
+    } else if (ex.type === 'wordBank') {
+      const tiles = [...tileWords(ex.answer), ...ex.distractors].map((t) => normalizeAnswer(t, lang));
+      const buildable = wordsOf(answer, lang).every((w) => {
+        const i = tiles.indexOf(w);
+        if (i >= 0) tiles.splice(i, 1);
+        return i >= 0;
+      });
+      if (!buildable) fail('the tiles cannot build this answer');
+      else if (gradeTiles(ex.answer, lang, tileWords(answer), false).result !== 'wrong') fail('this is the right answer');
+    } else {
+      const exercise = { ...ex, lessonId: '' };
+      if (ex.choices && !ex.choices.some((c) => key(c) === key(answer))) fail('not one of the choices');
+      else if (gradeFillBlank(exercise, ex.choices ? { choice: answer } : { text: answer }, options).result !== 'wrong') {
+        fail('the app accepts this answer, so the note is never shown');
+      }
+    }
+  }
 }
 
 function checkExercise(

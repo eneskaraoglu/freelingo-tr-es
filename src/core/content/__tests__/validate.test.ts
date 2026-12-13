@@ -366,3 +366,38 @@ describe('validateCourse – grammar of the target language', () => {
 function c0ItemId() {
   return validCourse().items.items[0]!.id;
 }
+
+describe('validateCourse – targeted feedback', () => {
+  const typeAnswerIn = (c: Mutable) => {
+    for (const l of unit(c).lessons) for (const e of l.exercises) if (e.type === 'typeAnswer') return e;
+    throw new Error('fixture has no typeAnswer');
+  };
+  const wordBankIn = (c: Mutable) => {
+    for (const l of unit(c).lessons) for (const e of l.exercises) if (e.type === 'wordBank') return e;
+    throw new Error('fixture has no wordBank');
+  };
+
+  it('accepts a note for an answer the app grades wrong', () => {
+    const { errors } = check((c) => {
+      const e = typeAnswerIn(c);
+      e.feedback = [{ answer: `${e.answers[0]} not`, note: 'not' }];
+    });
+    expect(errors).toEqual([]);
+  });
+
+  it('rejects a note for an answer the app accepts, so it would never be shown', () => {
+    const { errors } = check((c) => {
+      const e = typeAnswerIn(c);
+      e.feedback = [{ answer: e.answers[0].toUpperCase(), note: 'never shown' }];
+    });
+    expect(errors).toEqual([expect.objectContaining({ rule: 'feedback' })]);
+  });
+
+  it('rejects a word-bank note that the tiles cannot build', () => {
+    const { errors } = check((c) => {
+      const e = wordBankIn(c);
+      e.feedback = [{ answer: 'zzz', note: 'cannot be built' }];
+    });
+    expect(errors).toEqual([expect.objectContaining({ rule: 'feedback' })]);
+  });
+});

@@ -1,5 +1,6 @@
 import type { LangPair } from '../../lang/types';
 import type { CourseExercise } from '../content/buildCourse';
+import { feedbackFor } from './feedback';
 import { normalizeAnswer } from './normalize';
 import { gradeTypeAnswer, type CourseWords } from './typeAnswer';
 import type { GradeOutcome } from './types';
@@ -23,7 +24,8 @@ export function gradeFillBlank(
     const target = options.languages.target;
     const chosen = normalizeAnswer(answer.choice, target);
     const right = exercise.answers.some((a) => normalizeAnswer(a, target) === chosen);
-    return { result: right ? 'correct' : 'wrong', usedHint: options.usedHint, correctAnswer };
+    const feedbackNote = right ? undefined : feedbackFor(exercise.feedback, answer.choice, target);
+    return { result: right ? 'correct' : 'wrong', usedHint: options.usedHint, correctAnswer, ...(feedbackNote ? { feedbackNote } : {}) };
   }
   const outcome = gradeTypeAnswer(
     { ...exercise, type: 'typeAnswer', direction: 'toTarget', prompt: exercise.sentence, answers: exercise.answers },

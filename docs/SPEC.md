@@ -398,6 +398,10 @@ number of words.
 - After **Check**, show whether the answer is right, and always show the
   canonical answer.
 - For `correctWithTypo`, highlight the corrected letters.
+- For `wrong` with a known wrong answer (`feedback: [{ answer, note }]` on
+  `typeAnswer`, `wordBank`, `fillBlank`; matched after §6.3 with marks
+  ignored; for `fillBlank` the blank word), show that note instead of the
+  exercise's general `note` (Appendix B).
 - For `wrong`, show the canonical answer and, if one exists, a one-line
   Turkish note (`Exercise.note?`) on the grammar point.
 - Every typed exercise has a "**Cevabım doğru olmalı**" ("My answer should
@@ -952,6 +956,9 @@ break:
 - *(rule `grammar`)* an item's `grammar.lang` is the course's `toLang`, and
   the target language's module checks the item (`validateItem`): errors
   stop the build, warnings point at likely gaps (Appendix B).
+- *(rule `feedback`)* every `feedback` answer is reachable: the app grades
+  it `wrong`, a word bank's tiles can build it, a blank with choices offers
+  it; no answer is listed twice.
 12. **Sheets** *(Phase 12 K1)*: every row has exactly `columns.length`
     cells; drill column indices are in range; `relatedUnitIds` and row
     `itemId`s exist; ids are unique and prefixed (rule 2); `order` values
@@ -1038,7 +1045,7 @@ English or explains in English (`en -> es`).
 ## Appendix B: Spanish (`es`) language rules
 
 This app's target language (`src/lang/es/`). Owner decisions of 2026-12-13
-(`PROGRESS.md`); details are implemented in Phase 2.
+(`PROGRESS.md`), implemented in Phase 2.
 - **Variety:** European Spanish (España). `vosotros` is taught; vocabulary
   from Spain (ordenador, móvil, coche, zumo, patata); `c`/`z` as /θ/; TTS
   locale `es-ES`. Latin American forms appear only as notes
@@ -1071,4 +1078,7 @@ This app's target language (`src/lang/es/`). Owner decisions of 2026-12-13
     agreement or carry `irregularForms`. Warnings: a noun without grammar,
     a gender against the ending without `genderException`.
 - **Typing help:** a bar of special characters (`á é í ó ú ñ ü ¿ ¡`) above
-  typed answers.
+  typed answers and typed blanks in Spanish, inserted at the cursor.
+- **Typical mistakes of Turkish speakers** (ser/estar, gustar, missing
+  article, agreement, "Soy 20 años") are taught in the guidebook and answered
+  with targeted `feedback` (§6.5) on the exercises where they happen.

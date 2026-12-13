@@ -37,3 +37,22 @@ describe('FeedbackPanel: accents', () => {
     expect(screen.queryByText(t.lesson.minimalPairTitle)).toBeNull();
   });
 });
+
+describe('FeedbackPanel: targeted feedback', () => {
+  it('shows the note for a known wrong answer instead of the general note', () => {
+    render(
+      <FeedbackPanel
+        outcome={{ result: 'wrong', usedHint: false, correctAnswer: 'Me gusta el café.', feedbackNote: 'Sevilen şey özne.' }}
+        note="Genel not"
+        onContinue={() => {}}
+      />,
+    );
+    expect(screen.getByText('Sevilen şey özne.')).toBeOnTheScreen();
+    expect(screen.queryByText('Genel not')).toBeNull();
+  });
+
+  it('keeps the general note for other wrong answers', () => {
+    render(<FeedbackPanel outcome={{ result: 'wrong', usedHint: false, correctAnswer: 'x' }} note="Genel not" onContinue={() => {}} />);
+    expect(screen.getByText('Genel not')).toBeOnTheScreen();
+  });
+});
