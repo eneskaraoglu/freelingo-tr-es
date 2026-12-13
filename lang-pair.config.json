@@ -1,0 +1,14 @@
+{
+  "sourceLang": "tr",
+  "targetLang": "es",
+  "ttsLocale": "es-ES",
+  "packageName": "com.freelingo.tr.es",
+  "courseId": "tr-es",
+  "appName": "Freelingo ES",
+  "slug": "freelingo-tr-es",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "brandColor": "#C8102E",
+  "privacyPolicyUrl": "https://eneskaraoglu.github.io/freelingo-tr-es/privacy/",
+  "databaseName": "freelingo-tr-es.db"
+}

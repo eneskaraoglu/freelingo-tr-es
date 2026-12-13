@@ -1,0 +1,65 @@
+# PROGRESS – Freelingo `tr -> es`
+
+The project's memory. One unchecked task per session (CLAUDE.md).
+Built from the architecture of the reference app (Freelingo `tr -> en`,
+`com.freelingo.app`); its content and history are not part of this repo.
+
+## Current phase
+Phase 1 – language-pair abstraction.
+
+## Owner decisions (2026-12-13)
+- Pair `tr -> es`, package `com.freelingo.tr.es`, TTS locale `es-ES`, first scope Basic + A1.
+- Variant: European Spanish (España); `vosotros` is taught; Latin American forms only as notes.
+- App name "Freelingo ES"; Play title "Freelingo: İspanyolca Öğren".
+- Licenses: code Apache-2.0, content CC BY-SA 4.0, brand excluded (TRADEMARKS.md).
+- No Firebase, ads or in-app purchases.
+- Accent grading, option B: a missing accent counts as correct with a
+  "spelled with accents" note; for meaning-changing minimal pairs (tú/tu,
+  él/el, sí/si, más/mas, qué/que…, año/ano) it counts as `correctWithTypo`
+  (SRS "hard") with an explanation. ¿ and ¡ are never required.
+- Open: GitHub repo name and privacy page location, icon approach, Tatoeba
+  as a helper source, native reviewer, iOS (bundle ID already set in config).
+
+## Phase 0 – Bootstrap
+- [x] Copy the reference's tracked files (no `.git`, no build outputs, no secrets); drop its English course, history docs and release fixtures
+- [x] `lang-pair.config.json` + `app.config.js` + `src/config/langPair.ts`; package name, app name, DB name, privacy URL from config
+- [x] Release signing from a gitignored `keystore.properties` (template committed), never from global Gradle properties
+- [x] `.gitignore`, `check:secrets`, commit-msg hook, `.claude/settings.json` (no attribution, push asks)
+- [x] Licenses (Apache-2.0, CC BY-SA 4.0), NOTICE, TRADEMARKS.md, CLAUDE.md, README.md
+- [x] Seed course `content/tr-es` (unit 1 "¡Hola!", one lesson) so the app and checks run
+
+## Phase 1 – Language-pair abstraction (no behavior change)
+- [ ] `src/lang/types.ts` + registry; move English and Turkish rules to `src/lang/en`, `src/lang/tr`
+- [ ] Generic schema names: `direction: toSource|toTarget`, `{target, source}` in pairs, sheet examples and mistakes; migrate seed content and fixtures
+- [ ] `speakTarget` with the locale from config
+- [ ] UI strings to `src/i18n/tr/` with `languageNames` (no language name in code)
+- [ ] Generate `bundledContent` from course.json (`scripts/gen-bundled-content.ts`), check it in CI
+- [ ] `tests/no-hardcoded-lang.test.ts`
+- [ ] SPEC.md made language-neutral, with a Spanish appendix
+
+## Phase 2 – Spanish language module
+- [ ] Normalization (¿ ¡, `es` locale), diacritic folding, `diacriticFallback` feedback
+- [ ] Minimal pairs (accent option B) and strict typo rules (articles, al/del, gender/number/person endings)
+- [ ] Special-character bar (á é í ó ú ñ ü ¿ ¡) for typed answers
+- [ ] `grammar` schema (noun/adjective/verb) + validators (regular conjugation, plural, agreement)
+- [ ] Targeted `feedback` on typeAnswer/wordBank/fillBlank
+
+## Phase 3 – Speech
+- [ ] Voice choice chain es-ES local → es-ES → other es-* → none; `ttsStatus`
+- [ ] Missing-voice notice with a button to the Android TTS settings; listening exercises can be skipped
+- [ ] Device spike `docs/spikes/tts-es.md`
+
+## Phase 4 – Curriculum (original, Basic + A1)
+- [ ] `docs/curriculum-tr-es-a1.md`: units, lessons, word plan, Turkish-speaker pitfalls (owner approval)
+- [ ] Units 1–4 (Başlangıç), 5–11 (Temel 1), 12–20 (Temel 2), one unit per session
+- [ ] Reference sheets: regular verbs, irregular verbs, ser/estar, articles and gender, pronunciation and stress
+- [ ] Content review checklist for European Spanish
+
+## Phase 5 – Brand and release
+- [ ] Icon, splash and feature graphic for "Freelingo ES"; store listing (tr-TR)
+- [ ] Privacy policy page; link in config
+- [ ] New upload key; prebuild check of `com.freelingo.tr.es`; Maestro smoke; AAB 1.0.0 (versionCode 1)
+- [ ] Publish the GitHub repo (owner approval), enable secret scanning and push protection
+
+## Log
+- 2026-12-13 – Phase 0 bootstrap – reference architecture copied without history or content; identity from `lang-pair.config.json`; signing, secret check, commit hook, licenses and docs added; seed unit 1 written in Spanish.

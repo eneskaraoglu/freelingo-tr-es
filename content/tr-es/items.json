@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "id": "item.hola", "text": "hola", "translations": ["merhaba", "selam"], "pos": "interjection", "cefr": "preA1", "note": "h okunmaz: \"ola\"." },
+    { "id": "item.adios", "text": "adiós", "translations": ["hoşça kal", "güle güle"], "pos": "interjection", "cefr": "preA1", "note": "Vurgu son hecede: a-DIÓS." },
+    { "id": "item.si", "text": "sí", "translations": ["evet"], "pos": "adverb", "cefr": "preA1", "note": "Aksanlı sí = evet; aksansız si = eğer." },
+    { "id": "item.no", "text": "no", "translations": ["hayır"], "pos": "adverb", "cefr": "preA1" },
+    { "id": "item.gracias", "text": "gracias", "translations": ["teşekkürler", "teşekkür ederim", "sağ ol"], "pos": "interjection", "cefr": "preA1" },
+    { "id": "item.por_favor", "text": "por favor", "translations": ["lütfen"], "pos": "phrase", "cefr": "preA1" }
+  ]
+}

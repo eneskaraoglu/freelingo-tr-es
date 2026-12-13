@@ -1,0 +1,16 @@
+{
+  "id": "tr-es",
+  "fromLang": "tr",
+  "toLang": "es",
+  "title": "İspanyolca",
+  "contentVersion": 1,
+  "sections": [
+    {
+      "id": "tr-es.s1",
+      "order": 1,
+      "cefr": "preA1",
+      "title": "Başlangıç",
+      "unitFiles": ["u01.json"]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# Content sources
+
+Every external dataset used in `content/` must be listed in the table
+below with its license (CLAUDE.md). The content validator (rule 8, SPEC §9.4)
+rejects any `source.dataset` that is not in this table.
+
+## Datasets
+
+| Dataset | License | Link | Used for | Added |
+|---|---|---|---|---|
+
+No external dataset is used yet. Whether Tatoeba (CC BY 2.0 FR) Spanish–Turkish
+pairs may be used as a helper source is an open owner decision (PROGRESS.md).
+`npm run tatoeba` still targets the reference pair and must be parameterized
+before any use.
+
+## References (consulted, not copied)
+
+These guide *what* the course teaches; no text from them is copied into
+`content/`.
+
+| Reference | Used for |
+|---|---|
+| Council of Europe, *Common European Framework of Reference for Languages* (CEFR) descriptors | Level targets (Basic/Pre-A1, A1) |
+| Instituto Cervantes, *Plan Curricular del Instituto Cervantes* (PCIC), A1–A2 inventories | Topic and grammar coverage for European Spanish |
+| Real Academia Española / ASALE, *Ortografía de la lengua española* (2010) | Accent (tilde) and punctuation rules (¿ ¡, diacritic tilde) |
+
+## Original content
+
+All text in `content/tr-es/` is written by the project from Spanish grammar
+and usage (never translated from another course) and is released under
+CC BY-SA 4.0 (`content/NOTICE.md`). Review process:
+`docs/content-review-checklist.md`.
+
+| File | Status |
+|---|---|
+| `content/tr-es/course.json` | Seed – one section |
+| `content/tr-es/items.json` | Seed – 6 words of unit 1, pending native-speaker review |
+| `content/tr-es/units/u01.json` | Seed – "¡Hola!", 1 lesson; full unit in Phase 4; pending native-speaker review |
