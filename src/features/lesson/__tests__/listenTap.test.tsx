@@ -10,13 +10,16 @@ import { validCourse } from '../../../core/content/__tests__/fixtures';
 import type { Profile } from '../../../core/types';
 import { getLessonProgress } from '../../../data/lessonProgressRepo';
 import { getMemory } from '../../../data/memoryRepo';
+import { TTS_LOCALE } from '../../../config/langPair';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
   stop: jest.fn(async () => {}),
   getAvailableVoicesAsync: jest.fn(async () => [
-    { identifier: 'en-us-x-sfg-network', language: 'en-US' },
-    { identifier: 'en-us-x-tpf-local', language: 'en-US' },
+    // Voices for the configured locale (lang-pair.config.json); a
+    // `require` because jest.mock factories cannot use imports.
+    { identifier: 'online-voice-network', language: require('../../../../lang-pair.config.json').ttsLocale },
+    { identifier: 'offline-voice-local', language: require('../../../../lang-pair.config.json').ttsLocale },
   ]),
 }));
 const speak = Speech.speak as jest.Mock;
@@ -57,7 +60,7 @@ function course() {
       type: 'selectMeaning',
       itemIds: ['item.hello'],
       targetItemIds: ['item.hello'],
-      direction: 'en-tr',
+      direction: 'toSource',
       prompt: 'hello',
       choices: ['merhaba', 'evet', 'lütfen'],
       answerIndex: 0,
@@ -76,10 +79,10 @@ async function openLesson() {
 beforeEach(() => speak.mockClear());
 
 describe('listenTap exercise', () => {
-  it('plays the sentence on open with an offline en-US voice', async () => {
+  it('plays the sentence on open with an offline voice of the configured locale', async () => {
     await openLesson();
     await waitFor(() =>
-      expect(speak).toHaveBeenCalledWith('No, please.', expect.objectContaining({ language: 'en-US', voice: 'en-us-x-tpf-local', rate: 1 })),
+      expect(speak).toHaveBeenCalledWith('No, please.', expect.objectContaining({ language: TTS_LOCALE, voice: 'offline-voice-local', rate: 1 })),
     );
   });
 

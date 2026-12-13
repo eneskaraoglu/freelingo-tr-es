@@ -1,3 +1,4 @@
+import { FIXTURE_LANGUAGES } from '../../content/__tests__/fixtures';
 import type { Exercise } from '../../content/schema';
 import { gradeTypeAnswer } from '../typeAnswer';
 
@@ -8,15 +9,15 @@ const toEnglish = (answers: string[]): TypeAnswer => ({
   type: 'typeAnswer',
   itemIds: ['item.x'],
   targetItemIds: ['item.x'],
-  direction: 'tr-en',
+  direction: 'toTarget',
   prompt: '…',
   answers,
 });
-const toTurkish = (answers: string[]): TypeAnswer => ({ ...toEnglish(answers), direction: 'en-tr' });
+const toTurkish = (answers: string[]): TypeAnswer => ({ ...toEnglish(answers), direction: 'toSource' });
 
 // Words the course teaches, used to refuse a "typo" that is really another word.
-const courseWords = { en: new Set(['form', 'from', 'thank', 'you', 'fine', 'like', 'likes', 'house', 'horse']), tr: new Set(['ev', 'iyi']) };
-const grade = (ex: TypeAnswer, typed: string, usedHint = false) => gradeTypeAnswer(ex, typed, { courseWords, usedHint });
+const courseWords = { target: new Set(['form', 'from', 'thank', 'you', 'fine', 'like', 'likes', 'house', 'horse']), source: new Set(['ev', 'iyi']) };
+const grade = (ex: TypeAnswer, typed: string, usedHint = false) => gradeTypeAnswer(ex, typed, { courseWords, usedHint, languages: FIXTURE_LANGUAGES });
 
 describe('gradeTypeAnswer (SPEC §6.3, §6.4)', () => {
   it('accepts any accepted answer after normalization', () => {
@@ -77,13 +78,13 @@ describe('gradeTypeAnswer (SPEC §6.3, §6.4)', () => {
       result: 'correct',
       usedHint: false,
       correctAnswer: 'teşekkürler',
-      asciiFallback: true,
+      diacriticFallback: 'tr',
     });
-    expect(grade(toTurkish(['hoşça kal']), 'HOSCA KAL').asciiFallback).toBe(true);
+    expect(grade(toTurkish(['hoşça kal']), 'HOSCA KAL').diacriticFallback).toBe('tr');
   });
 
   it('combines the Turkish-letter fallback with one typo', () => {
-    expect(grade(toTurkish(['teşekkürler']), 'tesekurler')).toMatchObject({ result: 'correctWithTypo', asciiFallback: true });
+    expect(grade(toTurkish(['teşekkürler']), 'tesekurler')).toMatchObject({ result: 'correctWithTypo', diacriticFallback: 'tr' });
   });
 
   it('marks hinted answers so the rating becomes Hard', () => {

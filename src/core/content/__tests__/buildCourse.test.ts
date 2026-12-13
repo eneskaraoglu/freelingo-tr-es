@@ -47,3 +47,9 @@ describe('buildCourse – sheets (SPEC §9.5, Phase 12 K1)', () => {
     expect(buildCourse(validCourse()).sheets).toEqual([]);
   });
 });
+
+describe('buildCourse – languages', () => {
+  it('takes the language pair from course.json (fromLang = source, toLang = target)', () => {
+    expect(buildCourse(validCourse()).languages).toEqual({ source: 'tr', target: 'en' });
+  });
+});

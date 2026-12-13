@@ -29,13 +29,13 @@ Phase 1 – language-pair abstraction.
 - [x] Seed course `content/tr-es` (unit 1 "¡Hola!", one lesson) so the app and checks run
 
 ## Phase 1 – Language-pair abstraction (no behavior change)
-- [ ] `src/lang/types.ts` + registry; move English and Turkish rules to `src/lang/en`, `src/lang/tr`
-- [ ] Generic schema names: `direction: toSource|toTarget`, `{target, source}` in pairs, sheet examples and mistakes; migrate seed content and fixtures
-- [ ] `speakTarget` with the locale from config
-- [ ] UI strings to `src/i18n/tr/` with `languageNames` (no language name in code)
-- [ ] Generate `bundledContent` from course.json (`scripts/gen-bundled-content.ts`), check it in CI
-- [ ] `tests/no-hardcoded-lang.test.ts`
-- [ ] SPEC.md made language-neutral, with a Spanish appendix
+- [x] `src/lang/types.ts` + registry; move English and Turkish rules to `src/lang/en`, `src/lang/tr`
+- [x] Generic schema names: `direction: toSource|toTarget`, `{target, source}` in pairs, sheet examples and mistakes; migrate seed content and fixtures
+- [x] `speakTarget` with the locale from config
+- [x] UI strings to `src/i18n/tr/` with `languageNames` (no language name in code)
+- [x] Generate `bundledContent` from course.json (`scripts/gen-bundled-content.ts`), check it in CI
+- [x] `tests/no-hardcoded-lang.test.ts`
+- [x] SPEC.md made language-neutral, with a Spanish appendix
 
 ## Phase 2 – Spanish language module
 - [ ] Normalization (¿ ¡, `es` locale), diacritic folding, `diacriticFallback` feedback
@@ -63,3 +63,4 @@ Phase 1 – language-pair abstraction.
 
 ## Log
 - 2026-12-13 – Phase 0 bootstrap – reference architecture copied without history or content; identity from `lang-pair.config.json`; signing, secret check, commit hook, licenses and docs added; seed unit 1 written in Spanish.
+- 2026-12-13 – Phase 1 language-pair abstraction – `src/lang` modules (tr, en, es), languages taken from course.json and checked against the config, generic `toSource/toTarget` and `{target, source}`, `speakTarget`, i18n strings, generated bundled imports, no-hard-coded-language test, language-neutral SPEC.

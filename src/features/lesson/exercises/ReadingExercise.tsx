@@ -6,7 +6,7 @@ import type { CourseExercise } from '../../../core/content/buildCourse';
 import { gradeReading } from '../../../core/grading/reading';
 import { seededShuffle } from '../../../core/shuffle';
 import { speechRate } from '../../../core/voice';
-import { speakEnglish } from '../../audio/speech';
+import { speakTarget } from '../../audio/speech';
 import { t } from '../../strings';
 import { Button } from '../../ui/Button';
 import { choiceStatus } from '../../../core/choiceStatus';
@@ -17,20 +17,20 @@ import type { ExerciseDefinition, ExerciseProps } from './registry';
 type Reading = Extract<CourseExercise, { type: 'reading' }>;
 type Answer = number[]; // chosen index per question
 
-// Reading (SPEC §6.12): a short text (Turkish on request, read aloud on
+// Reading (SPEC §6.12): a short text (translation on request, read aloud on
 // request) and comprehension questions. The answer is given once every
 // question has a choice.
 function ReadingExercise({ exercise, onAnswer, locked, outcome }: ExerciseProps<Reading, Answer>) {
   const styles = useThemedStyles(makeStyles);
   const { speechRate: setting } = useProfile();
-  const [showTurkish, setShowTurkish] = useState(false);
+  const [showTranslation, setShowTranslation] = useState(false);
   const [chosen, setChosen] = useState<(number | undefined)[]>(() => exercise.questions.map(() => undefined));
   const choose = (q: number, i: number) => {
     const next = chosen.map((c, k) => (k === q ? i : c));
     setChosen(next);
     onAnswer(next.every((c) => c !== undefined) ? (next as number[]) : null);
   };
-  const hasTurkish = exercise.paragraphs.some((p) => p.translation);
+  const hasTranslation = exercise.paragraphs.some((p) => p.translation);
 
   return (
     <View style={styles.container}>
@@ -41,18 +41,18 @@ function ReadingExercise({ exercise, onAnswer, locked, outcome }: ExerciseProps<
       {exercise.paragraphs.map((p, i) => (
         <View key={i} style={styles.paragraph}>
           <Text style={styles.text}>{p.text}</Text>
-          {showTurkish && p.translation ? <Text style={styles.translation}>{p.translation}</Text> : null}
+          {showTranslation && p.translation ? <Text style={styles.translation}>{p.translation}</Text> : null}
         </View>
       ))}
       <View style={styles.row}>
         <Button
           label={`🔊 ${t.lesson.readAloud}`}
           a11yLabel={t.lesson.readAloud}
-          onPress={() => speakEnglish(exercise.paragraphs.map((p) => p.text).join(' '), speechRate(setting, false))}
+          onPress={() => speakTarget(exercise.paragraphs.map((p) => p.text).join(' '), speechRate(setting, false))}
         />
-        {hasTurkish && (
-          <Pressable accessibilityRole="button" onPress={() => setShowTurkish((v) => !v)} hitSlop={8}>
-            <Text style={styles.link}>{showTurkish ? t.lesson.hideTranslation : t.lesson.showTranslation}</Text>
+        {hasTranslation && (
+          <Pressable accessibilityRole="button" onPress={() => setShowTranslation((v) => !v)} hitSlop={8}>
+            <Text style={styles.link}>{showTranslation ? t.lesson.hideTranslation : t.lesson.showTranslation}</Text>
           </Pressable>
         )}
       </View>

@@ -1,3 +1,4 @@
+import type { LangPair } from '../../lang/types';
 import type { ContentItem, CourseFiles, Exercise, SheetFile } from './schema';
 
 // The in-memory course the app works with (SPEC §3.1): unit files
@@ -26,6 +27,9 @@ export type CourseSheet = SheetFile; // SPEC §9.5, kept as authored
 
 export type Course = {
   id: string;
+  // The pair the content is written for; core logic takes its language
+  // rules from here, never from a hard-coded code.
+  languages: LangPair;
   title: string;
   contentVersion: number;
   sections: CourseSection[];
@@ -79,6 +83,7 @@ export function buildCourse(files: CourseFiles): Course {
 
   return {
     id: files.course.id,
+    languages: { source: files.course.fromLang, target: files.course.toLang },
     title: files.course.title,
     contentVersion: files.course.contentVersion,
     sections,

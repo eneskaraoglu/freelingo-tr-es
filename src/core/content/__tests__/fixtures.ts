@@ -1,5 +1,10 @@
-import { SOURCE_LANG, TARGET_LANG } from '../../../config/langPair';
+import type { LangPair } from '../../../lang/types';
 import type { CourseFiles } from '../schema';
+
+// The test courses are a small `tr -> en` course, so these tests keep
+// covering the English and Turkish language modules. The real course's pair
+// is checked against lang-pair.config.json in tests/content.test.ts.
+export const FIXTURE_LANGUAGES: LangPair = { source: 'tr', target: 'en' };
 
 // A small valid course used as the starting point for content tests.
 // Each test changes one thing and checks the validator catches it.
@@ -7,8 +12,8 @@ export function validCourse(): CourseFiles {
   return {
     course: {
       id: 'en-tr',
-      fromLang: SOURCE_LANG,
-      toLang: TARGET_LANG,
+      fromLang: FIXTURE_LANGUAGES.source,
+      toLang: FIXTURE_LANGUAGES.target,
       title: 'İngilizce',
       contentVersion: 1,
       sections: [{ id: 'en-tr.s1', order: 1, cefr: 'preA1', title: 'Başlangıç', unitFiles: ['u01.json'] }],
@@ -41,7 +46,7 @@ export function validCourse(): CourseFiles {
                 type: 'selectMeaning',
                 itemIds: ['item.hello'],
                 targetItemIds: ['item.hello'],
-                direction: 'en-tr',
+                direction: 'toSource',
                 prompt: 'hello',
                 choices: ['merhaba', 'evet', 'lütfen'],
                 answerIndex: 0,
@@ -51,7 +56,7 @@ export function validCourse(): CourseFiles {
                 type: 'typeAnswer',
                 itemIds: ['item.yes'],
                 targetItemIds: ['item.yes'],
-                direction: 'tr-en',
+                direction: 'toTarget',
                 prompt: 'Evet.',
                 answers: ['Yes.'],
               },
@@ -69,10 +74,10 @@ export function validCourse(): CourseFiles {
                 itemIds: ['item.hello', 'item.yes', 'item.no', 'item.please'],
                 targetItemIds: ['item.no', 'item.please'],
                 pairs: [
-                  { itemId: 'item.hello', en: 'hello', tr: 'merhaba' },
-                  { itemId: 'item.yes', en: 'yes', tr: 'evet' },
-                  { itemId: 'item.no', en: 'no', tr: 'hayır' },
-                  { itemId: 'item.please', en: 'please', tr: 'lütfen' },
+                  { itemId: 'item.hello', target: 'hello', source: 'merhaba' },
+                  { itemId: 'item.yes', target: 'yes', source: 'evet' },
+                  { itemId: 'item.no', target: 'no', source: 'hayır' },
+                  { itemId: 'item.please', target: 'please', source: 'lütfen' },
                 ],
               },
               {
@@ -80,7 +85,7 @@ export function validCourse(): CourseFiles {
                 type: 'wordBank',
                 itemIds: ['item.yes', 'item.please'],
                 targetItemIds: ['item.please'],
-                direction: 'tr-en',
+                direction: 'toTarget',
                 prompt: 'Evet, lütfen.',
                 answer: 'Yes, please.',
                 distractors: ['no', 'hello'],
@@ -115,10 +120,10 @@ export function validSheet() {
       {
         title: 'Temel',
         rows: [
-          { cells: ['hello', 'merhaba', 'Hello, Ali!'], itemId: 'item.hello', example: { en: 'Hello, Ali!', tr: 'Merhaba Ali!' } },
-          { cells: ['yes', 'evet', 'Yes, please.'], itemId: 'item.yes', example: { en: 'Yes, please.', tr: 'Evet, lütfen.' } },
-          { cells: ['no', 'hayır', 'No, thanks.'], itemId: 'item.no', example: { en: 'No, thanks.', tr: 'Hayır, teşekkürler.' } },
-          { cells: ['please', 'lütfen', 'Please sit.'], itemId: 'item.please', example: { en: 'Please sit.', tr: 'Lütfen otur.' } },
+          { cells: ['hello', 'merhaba', 'Hello, Ali!'], itemId: 'item.hello', example: { target: 'Hello, Ali!', source: 'Merhaba Ali!' } },
+          { cells: ['yes', 'evet', 'Yes, please.'], itemId: 'item.yes', example: { target: 'Yes, please.', source: 'Evet, lütfen.' } },
+          { cells: ['no', 'hayır', 'No, thanks.'], itemId: 'item.no', example: { target: 'No, thanks.', source: 'Hayır, teşekkürler.' } },
+          { cells: ['please', 'lütfen', 'Please sit.'], itemId: 'item.please', example: { target: 'Please sit.', source: 'Lütfen otur.' } },
         ],
       },
     ],

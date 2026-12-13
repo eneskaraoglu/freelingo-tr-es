@@ -3,6 +3,7 @@ import { BackHandler, KeyboardAvoidingView, Pressable, ScrollView, StyleSheet, T
 
 import { useApp, useProfile } from '../../app/AppContext';
 import type { CourseExercise } from '../../core/content/buildCourse';
+import { courseWords } from '../../core/content/courseWords';
 import type { GradeOutcome } from '../../core/grading/types';
 import {
   answerCurrent,
@@ -25,7 +26,7 @@ import { ReminderQuestionView } from '../settings/ReminderQuestionView';
 import { t } from '../strings';
 import { Button } from '../ui/Button';
 import { space, useThemedStyles, type Palette } from '../ui/theme';
-import { definitionFor } from './exercises/registry';
+import { definitionFor, type GradeContext } from './exercises/registry';
 import { FeedbackPanel } from './FeedbackPanel';
 import { CelebrationView, ResultsView } from './ResultsView';
 
@@ -58,6 +59,7 @@ export function SessionPlayer({
 }) {
   const styles = useThemedStyles(makeStyles);
   const { db, now, course, pauseListening, pauseSpeaking, setProfile } = useApp();
+  const gradeContext = useMemo<GradeContext>(() => ({ languages: course.languages, courseWords: courseWords(course) }), [course]);
   const play = useSounds();
   const profile = useProfile();
   const byId = useMemo(() => new Map(exercises.map((e) => [e.id, e])), [exercises]);
@@ -146,7 +148,7 @@ export function SessionPlayer({
         showStreak={profile.showStreak}
         mistakes={wrongItemIds(session).flatMap((id) => {
           const item = course.items.get(id);
-          return item ? [{ en: item.text, tr: item.translations[0] ?? '' }] : [];
+          return item ? [{ target: item.text, source: item.translations[0] ?? '' }] : [];
         })}
         onContinue={() => afterResults(false)}
         onNext={onNext ? () => afterResults(true) : undefined}
@@ -161,7 +163,7 @@ export function SessionPlayer({
   const { done, total } = progress(session);
 
   const check = () => {
-    const result = definition.grade(exercise, answer);
+    const result = definition.grade(exercise, answer, gradeContext);
     play(soundFor(result));
     setOutcome(result);
   };
@@ -180,7 +182,7 @@ export function SessionPlayer({
   // Exercises that check themselves (speak) are graded on the answer.
   const selfCheck = (value: unknown) => {
     setAnswer(value);
-    const result = definition.grade(exercise, value);
+    const result = definition.grade(exercise, value, gradeContext);
     play(soundFor(result));
     setOutcome(result);
   };

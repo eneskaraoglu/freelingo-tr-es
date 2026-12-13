@@ -1,4 +1,5 @@
-import type { ContentItem } from '../content/schema';
+import { langModule, type LangPair } from '../../lang';
+import type { ContentItem, Exercise } from '../content/schema';
 import { normalizeAnswer } from './normalize';
 
 // Free word hints (SPEC §6.6): tap a word of the prompt to see its
@@ -6,21 +7,26 @@ import { normalizeAnswer } from './normalize';
 
 export const promptWords = (prompt: string): string[] => prompt.split(/\s+/).filter(Boolean);
 
+type Direction = Extract<Exercise, { type: 'typeAnswer' }>['direction'];
+
 const MIN_STEM = 3;
 
-export function hintFor(word: string, direction: 'en-tr' | 'tr-en', items: readonly ContentItem[]): string | null {
-  if (direction === 'en-tr') {
-    const w = normalizeAnswer(word, 'en');
-    return items.find((i) => normalizeAnswer(i.text, 'en') === w)?.translations[0] ?? null;
+export function hintFor(word: string, direction: Direction, items: readonly ContentItem[], languages: LangPair): string | null {
+  if (direction === 'toSource') {
+    // Target-language prompt: the item whose text is the word.
+    const w = normalizeAnswer(word, languages.target);
+    return items.find((i) => normalizeAnswer(i.text, languages.target) === w)?.translations[0] ?? null;
   }
-  // Turkish prompt: exact translation first, then a translation the word
-  // starts with, since Turkish adds suffixes ("iyiyim" = iyi + -yim).
-  const w = normalizeAnswer(word, 'tr');
-  const exact = items.find((i) => i.translations.some((tr) => normalizeAnswer(tr, 'tr') === w));
+  // Source-language prompt: exact translation first; for a suffixing
+  // language also a translation the word starts with ("iyiyim" = iyi + -yim).
+  const source = languages.source;
+  const w = normalizeAnswer(word, source);
+  const exact = items.find((i) => i.translations.some((t) => normalizeAnswer(t, source) === w));
   if (exact) return exact.text;
+  if (!langModule(source).suffixing) return null;
   const stem = items.find((i) =>
     i.translations.some((tr) => {
-      const t = normalizeAnswer(tr, 'tr');
+      const t = normalizeAnswer(tr, source);
       return t.length >= MIN_STEM && !t.includes(' ') && w.startsWith(t);
     }),
   );

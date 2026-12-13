@@ -8,6 +8,7 @@ import { renderApp } from '../../../app/__tests__/testApp';
 import { buildCourse } from '../../../core/content/buildCourse';
 import { validCourse } from '../../../core/content/__tests__/fixtures';
 import type { Profile } from '../../../core/types';
+import { TTS_LOCALE } from '../../../config/langPair';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
@@ -57,7 +58,7 @@ describe('Unit guidebook (SPEC §8.7)', () => {
     await renderApp({ profile, course: courseWithGuidebook() });
     fireEvent.press(await screen.findByRole('button', { name: 'Rehber: Merhaba!' }));
     fireEvent.press(await screen.findByRole('button', { name: 'Dinle: please' }));
-    await waitFor(() => expect(Speech.speak).toHaveBeenCalledWith('please', expect.objectContaining({ language: 'en-US' })));
+    await waitFor(() => expect(Speech.speak).toHaveBeenCalledWith('please', expect.objectContaining({ language: TTS_LOCALE })));
   });
 
   it('is reachable even when the unit is still locked', async () => {

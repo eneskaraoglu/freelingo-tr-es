@@ -1,4 +1,6 @@
-import { normalizeAnswer, wordsOf, type Lang } from '../grading/normalize';
+import type { LangPair } from '../../lang/types';
+import { normalizeAnswer, wordsOf } from '../grading/normalize';
+import { answerRole } from '../grading/typeAnswer';
 import { canDrill } from '../sheets/sheetDrills';
 import {
   CourseFileSchema,
@@ -34,14 +36,18 @@ export type ContentRule =
   | 'blank'
   | 'dialogue'
   | 'reading'
-  | 'sheet';
+  | 'sheet'
+  | 'pair';
 
 export type ContentIssue = { rule: ContentRule; file: string; id?: string; message: string };
 export type ValidationResult = { errors: ContentIssue[]; warnings: ContentIssue[] };
 
-const answerLang = (direction: 'en-tr' | 'tr-en'): Lang => (direction === 'tr-en' ? 'en' : 'tr');
-
-export function validateCourse(raw: RawCourseFiles, options: { knownDatasets?: string[] } = {}): ValidationResult {
+// `pair`: the language pair the app is built for (lang-pair.config.json);
+// a course for another pair is an error.
+export function validateCourse(
+  raw: RawCourseFiles,
+  options: { knownDatasets?: string[]; pair?: LangPair } = {},
+): ValidationResult {
   const errors: ContentIssue[] = [];
   const warnings: ContentIssue[] = [];
   const error = (rule: ContentRule, file: string, message: string, id?: string) =>
@@ -69,6 +75,12 @@ export function validateCourse(raw: RawCourseFiles, options: { knownDatasets?: s
     if (sheet) sheets.set(name, sheet);
   }
   if (!course || !items || errors.length > 0) return { errors, warnings };
+
+  const languages: LangPair = { source: course.fromLang, target: course.toLang };
+  if (languages.source === languages.target) error('pair', 'course.json', 'fromLang and toLang must differ', course.id);
+  if (options.pair && (options.pair.source !== languages.source || options.pair.target !== languages.target)) {
+    error('pair', 'course.json', `course is ${languages.source} -> ${languages.target}, the app is ${options.pair.source} -> ${options.pair.target} (lang-pair.config.json)`, course.id);
+  }
 
   const itemIds = new Set(items.items.map((i) => i.id));
   const sectionIds = new Set(course.sections.map((s) => s.id));
@@ -162,7 +174,7 @@ export function validateCourse(raw: RawCourseFiles, options: { knownDatasets?: s
   // Rule 6 – exercise-specific limits.
   for (const { file, unit } of ordered) {
     for (const lesson of unit.lessons) {
-      for (const ex of lesson.exercises) checkExercise(ex, file, error);
+      for (const ex of lesson.exercises) checkExercise(ex, file, languages, error);
     }
   }
 
@@ -185,7 +197,7 @@ export function validateCourse(raw: RawCourseFiles, options: { knownDatasets?: s
       error('source', file, `dataset "${source.dataset}" is not listed in docs/CONTENT_SOURCES.md`, id);
     } else if (source?.dataset === 'Tatoeba' && (!/^\d+\/\d+$/.test(source.ref ?? '') || !source.authors?.length)) {
       // Needed for the credits list (CC BY).
-      error('source', file, 'a Tatoeba source needs ref "<English ID>/<Turkish ID>" and its authors', id);
+      error('source', file, 'a Tatoeba source needs ref "<target sentence ID>/<source sentence ID>" and its authors', id);
     }
   };
   items.items.forEach((i) => checkSource(i.source, 'items.json', i.id));
@@ -260,7 +272,7 @@ export function validateCourse(raw: RawCourseFiles, options: { knownDatasets?: s
       }
       if (rows.length < 4) fail('a drill needs at least 4 rows');
       // The generator itself decides what can be built (core/sheets/sheetDrills.ts).
-      else if (drillOk && !canDrill(sheet)) fail('the drill yields fewer than 4 exercises');
+      else if (drillOk && !canDrill(sheet, languages)) fail('the drill yields fewer than 4 exercises');
     }
   }
 
@@ -284,11 +296,12 @@ export function validateCourse(raw: RawCourseFiles, options: { knownDatasets?: s
 function checkExercise(
   ex: Exercise,
   file: string,
+  languages: LangPair,
   error: (rule: ContentRule, file: string, message: string, id?: string) => void,
 ) {
   switch (ex.type) {
     case 'selectMeaning': {
-      const lang: Lang = ex.direction === 'en-tr' ? 'tr' : 'en';
+      const lang = languages[answerRole(ex.direction)]; // the choices' language
       const unique = new Set(ex.choices.map((c) => normalizeAnswer(c, lang)));
       if (ex.choices.length < 3 || ex.choices.length > 4) error('choices', file, 'needs 3–4 choices', ex.id);
       else if (unique.size !== ex.choices.length) error('choices', file, 'choices must be different', ex.id);
@@ -300,7 +313,7 @@ function checkExercise(
       return;
     case 'wordBank':
     case 'listenTap': {
-      const lang: Lang = ex.type === 'listenTap' ? 'en' : answerLang(ex.direction);
+      const lang = ex.type === 'listenTap' ? languages.target : languages[answerRole(ex.direction)];
       const answerWords = new Set(wordsOf(ex.answer, lang));
       if (ex.distractors.length < 2 || ex.distractors.length > 4) error('distractors', file, 'needs 2–4 distractors', ex.id);
       else if (ex.distractors.some((d) => answerWords.has(normalizeAnswer(d, lang)))) {
@@ -312,7 +325,7 @@ function checkExercise(
       if (ex.paragraphs.length === 0) error('reading', file, 'needs at least one paragraph', ex.id);
       if (ex.questions.length < 1 || ex.questions.length > 4) error('reading', file, 'needs 1–4 questions', ex.id);
       ex.questions.forEach((q, i) => {
-        const unique = new Set(q.choices.map((c) => normalizeAnswer(c, 'tr')));
+        const unique = new Set(q.choices.map((c) => normalizeAnswer(c, languages.source)));
         if (q.choices.length < 3 || q.choices.length > 4) error('choices', file, `question ${i + 1} needs 3–4 choices`, ex.id);
         else if (unique.size !== q.choices.length) error('choices', file, `question ${i + 1}: choices must be different`, ex.id);
         else if (q.answerIndex >= q.choices.length) error('choices', file, `question ${i + 1}: answerIndex is out of range`, ex.id);
@@ -320,7 +333,7 @@ function checkExercise(
       return;
     }
     case 'dialogue': {
-      const unique = new Set(ex.choices.map((c) => normalizeAnswer(c, 'en')));
+      const unique = new Set(ex.choices.map((c) => normalizeAnswer(c, languages.target)));
       if (ex.lines.length === 0) error('dialogue', file, 'needs at least one line', ex.id);
       if (ex.choices.length < 3 || ex.choices.length > 4) error('choices', file, 'needs 3–4 choices', ex.id);
       else if (unique.size !== ex.choices.length) error('choices', file, 'choices must be different', ex.id);
@@ -331,17 +344,17 @@ function checkExercise(
       if (ex.sentence.split('___').length !== 2) error('blank', file, 'the sentence needs exactly one "___"', ex.id);
       if (ex.answers.length === 0) error('answers', file, 'needs at least one accepted answer', ex.id);
       if (ex.choices) {
-        const unique = new Set(ex.choices.map((c) => normalizeAnswer(c, 'en')));
+        const unique = new Set(ex.choices.map((c) => normalizeAnswer(c, languages.target)));
         if (ex.choices.length < 3 || ex.choices.length > 4) error('choices', file, 'needs 3–4 choices', ex.id);
         else if (unique.size !== ex.choices.length) error('choices', file, 'choices must be different', ex.id);
-        else if (!ex.answers[0] || !unique.has(normalizeAnswer(ex.answers[0], 'en'))) {
+        else if (!ex.answers[0] || !unique.has(normalizeAnswer(ex.answers[0], languages.target))) {
           error('choices', file, 'the choices must include the answer', ex.id);
         }
       }
       return;
     }
     case 'typeAnswer': {
-      const normalized = ex.answers.map((a) => normalizeAnswer(a, answerLang(ex.direction)));
+      const normalized = ex.answers.map((a) => normalizeAnswer(a, languages[answerRole(ex.direction)]));
       if (ex.answers.length === 0) error('answers', file, 'needs at least one accepted answer', ex.id);
       else if (new Set(normalized).size !== normalized.length) {
         error('answers', file, 'two accepted answers are the same after normalization (SPEC §6.3)', ex.id);

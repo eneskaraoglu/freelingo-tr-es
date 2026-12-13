@@ -3,6 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import type { CourseExercise } from '../../../core/content/buildCourse';
 import { gradeTiles, tileWords } from '../../../core/grading/tiles';
+import { answerRole } from '../../../core/grading/typeAnswer';
 import { seededShuffle } from '../../../core/shuffle';
 import { t } from '../../strings';
 import { space, useThemedStyles, type Palette } from '../../ui/theme';
@@ -53,8 +54,8 @@ function WordBankExercise({ exercise, onAnswer, locked, outcome }: ExerciseProps
 
 export const wordBank: ExerciseDefinition<WordBank, Answer> = {
   Component: WordBankExercise,
-  grade: (exercise, answer) =>
-    gradeTiles(exercise.answer, exercise.direction === 'tr-en' ? 'en' : 'tr', answer.words, answer.usedHint),
+  grade: (exercise, answer, { languages }) =>
+    gradeTiles(exercise.answer, languages[answerRole(exercise.direction)], answer.words, answer.usedHint),
 };
 
 const makeStyles = (colors: Palette) =>

@@ -1,11 +1,8 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { useApp } from '../../../app/AppContext';
 import type { CourseExercise } from '../../../core/content/buildCourse';
-import { courseWords as wordsOfCourse } from '../../../core/content/courseWords';
 import { filledSentence, gradeFillBlank } from '../../../core/grading/fillBlank';
-import type { CourseWords } from '../../../core/grading/typeAnswer';
 import { seededShuffle } from '../../../core/shuffle';
 import { t } from '../../strings';
 import { choiceStatus } from '../../../core/choiceStatus';
@@ -14,8 +11,7 @@ import { space, useTheme, useThemedStyles, type Palette } from '../../ui/theme';
 import type { ExerciseDefinition, ExerciseProps } from './registry';
 
 type FillBlank = Extract<CourseExercise, { type: 'fillBlank' }>;
-// courseWords travels with a typed answer so grading stays a pure function.
-type Answer = { choice: string } | { text: string; courseWords: CourseWords };
+type Answer = { choice: string } | { text: string };
 
 const BLANK = '____';
 
@@ -24,8 +20,6 @@ const BLANK = '____';
 function FillBlankExercise({ exercise, answer, onAnswer, locked, outcome }: ExerciseProps<FillBlank, Answer>) {
   const styles = useThemedStyles(makeStyles);
   const colors = useTheme();
-  const { course } = useApp();
-  const courseWords = useMemo(() => wordsOfCourse(course), [course]);
   const [text, setText] = useState('');
   const choices = exercise.choices ? seededShuffle(exercise.choices, exercise.id) : null;
   const chosen = answer && 'choice' in answer ? answer.choice : null;
@@ -65,7 +59,7 @@ function FillBlankExercise({ exercise, answer, onAnswer, locked, outcome }: Exer
           editable={!locked}
           onChangeText={(value) => {
             setText(value);
-            onAnswer(value.trim() ? { text: value, courseWords } : null);
+            onAnswer(value.trim() ? { text: value } : null);
           }}
           autoCorrect={false}
           autoCapitalize="none"
@@ -79,10 +73,7 @@ function FillBlankExercise({ exercise, answer, onAnswer, locked, outcome }: Exer
 
 export const fillBlank: ExerciseDefinition<FillBlank, Answer> = {
   Component: FillBlankExercise,
-  grade: (exercise, answer) =>
-    'choice' in answer
-      ? gradeFillBlank(exercise, { choice: answer.choice }, { courseWords: { en: new Set(), tr: new Set() }, usedHint: false })
-      : gradeFillBlank(exercise, { text: answer.text }, { courseWords: answer.courseWords, usedHint: false }),
+  grade: (exercise, answer, context) => gradeFillBlank(exercise, answer, { ...context, usedHint: false }),
 };
 
 const makeStyles = (colors: Palette) =>

@@ -4,6 +4,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { APP_NAME } from '../../../config/langPair';
 import { WelcomeScreen } from '../WelcomeScreen';
+import { t } from '../../strings';
 
 const metrics = { insets: { top: 0, bottom: 0, left: 0, right: 0 }, frame: { x: 0, y: 0, width: 400, height: 800 } };
 const renderWelcome = (onStart: () => void) =>
@@ -18,7 +19,7 @@ describe('WelcomeScreen', () => {
     renderWelcome(() => {});
 
     expect(screen.getByText(APP_NAME)).toBeOnTheScreen();
-    expect(screen.getByText('Ücretsiz İngilizce öğren')).toBeOnTheScreen();
+    expect(screen.getByText(t.welcome.tagline)).toBeOnTheScreen();
   });
 
   it('labels the screen title for screen readers', () => {

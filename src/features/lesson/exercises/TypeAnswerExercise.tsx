@@ -1,28 +1,23 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { useApp } from '../../../app/AppContext';
 import type { CourseExercise } from '../../../core/content/buildCourse';
-import { courseWords as wordsOfCourse } from '../../../core/content/courseWords';
-import { gradeTypeAnswer, type CourseWords } from '../../../core/grading/typeAnswer';
+import { gradeTypeAnswer } from '../../../core/grading/typeAnswer';
 import { t } from '../../strings';
 import { space, useTheme, useThemedStyles, type Palette } from '../../ui/theme';
 import { PromptWithHints } from './PromptWithHints';
 import type { ExerciseDefinition, ExerciseProps } from './registry';
 
 type TypeAnswer = Extract<CourseExercise, { type: 'typeAnswer' }>;
-// courseWords travels with the answer so grading stays a pure function.
-type Answer = { text: string; usedHint: boolean; courseWords: CourseWords };
+type Answer = { text: string; usedHint: boolean };
 
 function TypeAnswerExercise({ exercise, onAnswer, locked }: ExerciseProps<TypeAnswer, Answer>) {
   const styles = useThemedStyles(makeStyles);
   const colors = useTheme();
-  const { course } = useApp();
-  const courseWords = useMemo(() => wordsOfCourse(course), [course]);
   const [text, setText] = useState('');
   const [usedHint, setUsedHint] = useState(false);
   const report = (value: string, hinted: boolean) =>
-    onAnswer(value.trim() ? { text: value, usedHint: hinted, courseWords } : null);
+    onAnswer(value.trim() ? { text: value, usedHint: hinted } : null);
 
   return (
     <View style={styles.container}>
@@ -61,7 +56,7 @@ function TypeAnswerExercise({ exercise, onAnswer, locked }: ExerciseProps<TypeAn
 
 export const typeAnswer: ExerciseDefinition<TypeAnswer, Answer> = {
   Component: TypeAnswerExercise,
-  grade: (exercise, answer) => gradeTypeAnswer(exercise, answer.text, answer),
+  grade: (exercise, answer, context) => gradeTypeAnswer(exercise, answer.text, { ...context, usedHint: answer.usedHint }),
 };
 
 const makeStyles = (colors: Palette) =>

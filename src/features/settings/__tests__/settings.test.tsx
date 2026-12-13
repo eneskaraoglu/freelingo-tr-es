@@ -15,6 +15,7 @@ import type { Profile } from '../../../core/types';
 import { listLessonProgress, recordLessonCompletion } from '../../../data/lessonProgressRepo';
 import { getProfile } from '../../../data/profileRepo';
 import { darkColors, lightColors } from '../../ui/theme';
+import { t } from '../../strings';
 
 const schedule = Notifications.scheduleNotificationAsync as jest.Mock;
 const cancelAll = Notifications.cancelAllScheduledNotificationsAsync as jest.Mock;
@@ -175,7 +176,7 @@ describe('Settings (SPEC §8.8)', () => {
 
     fireEvent.press(screen.getByRole('button', { name: 'İlerlemeyi sıfırla' }));
     fireEvent.press(await screen.findByRole('button', { name: 'Sil' }));
-    expect(await screen.findByText('Ücretsiz İngilizce öğren')).toBeOnTheScreen();
+    expect(await screen.findByText(t.welcome.tagline)).toBeOnTheScreen();
     expect(await getProfile(db)).toBeNull();
     expect(await listLessonProgress(db)).toEqual([]);
   });

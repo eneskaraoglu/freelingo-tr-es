@@ -1,0 +1,32 @@
+// A language module holds everything the app needs to know about one
+// language, as a source (interface/explanations) or as a target (taught).
+// Core code never writes a language code itself: it asks the course which
+// languages it uses (`Course.languages`) and looks the modules up here.
+
+export const LANG_CODES = ['tr', 'en', 'es'] as const;
+export type LangCode = (typeof LANG_CODES)[number];
+
+// The two roles of a language pair.
+export type LangRole = 'source' | 'target';
+export type LangPair = Readonly<Record<LangRole, LangCode>>;
+
+export type LangModule = {
+  code: LangCode;
+  // Locale for lower-casing typed answers (Turkish I/ı, İ/i).
+  locale: string;
+  // Punctuation of this language removed by normalization in addition to the
+  // shared set, e.g. Spanish ¿ ¡ (SPEC §6.3).
+  extraPunctuation?: RegExp;
+  // Whole-word rewrites applied after lower-casing, e.g. English "don't" →
+  // "do not", so both spellings are accepted (SPEC §6.3 step 5).
+  expand?: (lowered: string) => string;
+  // Letters a learner may type without their marks (Turkish ş → s): accepted
+  // with a "spelled with" note (SPEC §6.4).
+  fold?: { letters: RegExp; map: Readonly<Record<string, string>> };
+  // True when the difference between a typed and an expected word is a
+  // learning target, so it is never forgiven as a typo (SPEC §6.4).
+  isLearningTarget?: (typed: string, expected: string) => boolean;
+  // Words take suffixes (Turkish "iyiyim" = iyi + -yim): word hints may match
+  // a stem at the start of a word (SPEC §6.6).
+  suffixing?: boolean;
+};

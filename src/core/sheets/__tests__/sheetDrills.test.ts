@@ -1,3 +1,4 @@
+import { FIXTURE_LANGUAGES } from '../../content/__tests__/fixtures';
 import type { CourseSheet } from '../../content/buildCourse';
 import { buildSheetDrill, canDrill, DRILL_SIZE } from '../sheetDrills';
 
@@ -36,11 +37,11 @@ const linking: CourseSheet = {
     {
       title: 'Zıtlık',
       rows: [
-        { cells: ['however', 'ancak', 'It was cold. However, we went out.'], example: { en: 'It was cold. However, we went out.', tr: 'Hava soğuktu. Ancak dışarı çıktık.' } },
-        { cells: ['although', 'rağmen', 'Although it rained, we played.'], example: { en: 'Although it rained, we played.', tr: 'Yağmur yağmasına rağmen oynadık.' } },
-        { cells: ['therefore', 'bu yüzden', 'I was late; therefore I ran.'], example: { en: 'I was late; therefore I ran.', tr: 'Geç kalmıştım; bu yüzden koştum.' } },
-        { cells: ['moreover', 'ayrıca', 'The food was good. Moreover, it was cheap.'], example: { en: 'The food was good. Moreover, it was cheap.', tr: 'Yemek güzeldi. Ayrıca ucuzdu.' } },
-        { cells: ['otherwise', 'yoksa', 'Hurry up, otherwise we will miss the bus.'], example: { en: 'Hurry up, otherwise we will miss the bus.', tr: 'Acele et, yoksa otobüsü kaçıracağız.' } },
+        { cells: ['however', 'ancak', 'It was cold. However, we went out.'], example: { target: 'It was cold. However, we went out.', source: 'Hava soğuktu. Ancak dışarı çıktık.' } },
+        { cells: ['although', 'rağmen', 'Although it rained, we played.'], example: { target: 'Although it rained, we played.', source: 'Yağmur yağmasına rağmen oynadık.' } },
+        { cells: ['therefore', 'bu yüzden', 'I was late; therefore I ran.'], example: { target: 'I was late; therefore I ran.', source: 'Geç kalmıştım; bu yüzden koştum.' } },
+        { cells: ['moreover', 'ayrıca', 'The food was good. Moreover, it was cheap.'], example: { target: 'The food was good. Moreover, it was cheap.', source: 'Yemek güzeldi. Ayrıca ucuzdu.' } },
+        { cells: ['otherwise', 'yoksa', 'Hurry up, otherwise we will miss the bus.'], example: { target: 'Hurry up, otherwise we will miss the bus.', source: 'Acele et, yoksa otobüsü kaçıracağız.' } },
       ],
     },
   ],
@@ -51,8 +52,8 @@ const ids = (list: { id: string }[]) => list.map((e) => e.id);
 
 describe('buildSheetDrill', () => {
   it('is deterministic for a rotation and seed, and never touches word memory', () => {
-    const a = buildSheetDrill(verbs, { rotation: 0, seed: 'x' });
-    const b = buildSheetDrill(verbs, { rotation: 0, seed: 'x' });
+    const a = buildSheetDrill(verbs, { rotation: 0, seed: 'x', languages: FIXTURE_LANGUAGES });
+    const b = buildSheetDrill(verbs, { rotation: 0, seed: 'x', languages: FIXTURE_LANGUAGES });
     expect(a).toEqual(b);
     for (const e of a) {
       expect(e.itemIds).toEqual([]);
@@ -64,7 +65,7 @@ describe('buildSheetDrill', () => {
 
   it('serves up to 12 exercises and rotates through every row across sessions', () => {
     const rows = 8; // every row of `verbs`
-    const first = buildSheetDrill(verbs, { rotation: 0, seed: 'a' });
+    const first = buildSheetDrill(verbs, { rotation: 0, seed: 'a', languages: FIXTURE_LANGUAGES });
     expect(first).toHaveLength(rows); // fewer rows than DRILL_SIZE: each row once
     const big: CourseSheet = {
       ...verbs,
@@ -72,7 +73,7 @@ describe('buildSheetDrill', () => {
     };
     const seen = new Set<string>();
     for (let rotation = 0; rotation < Math.ceil(30 / DRILL_SIZE); rotation++) {
-      const session = buildSheetDrill(big, { rotation, seed: `s${rotation}` });
+      const session = buildSheetDrill(big, { rotation, seed: `s${rotation}`, languages: FIXTURE_LANGUAGES });
       expect(session).toHaveLength(DRILL_SIZE);
       for (const e of session) seen.add(e.id.split('.')[2]!); // "r<n>"
     }
@@ -80,7 +81,7 @@ describe('buildSheetDrill', () => {
   });
 
   it('blank: one "___" in the pattern, alternatives accepted, 3 unique choices with the answer, same-group distractors first', () => {
-    const session = buildSheetDrill(verbs, { rotation: 0, seed: 'a' });
+    const session = buildSheetDrill(verbs, { rotation: 0, seed: 'a', languages: FIXTURE_LANGUAGES });
     const go = session.find((e) => e.id.startsWith('sheet.irregular-verbs.r0.'));
     if (go?.type !== 'fillBlank') throw new Error('expected fillBlank');
     expect(go.sentence.split('___')).toHaveLength(2);
@@ -96,14 +97,14 @@ describe('buildSheetDrill', () => {
   });
 
   it('blank: falls back to typing when too few distractors are valid (put – put – put)', () => {
-    const session = buildSheetDrill(verbs, { rotation: 0, seed: 'a' });
+    const session = buildSheetDrill(verbs, { rotation: 0, seed: 'a', languages: FIXTURE_LANGUAGES });
     const put = session.find((e) => e.id.startsWith('sheet.irregular-verbs.r6.'));
     if (put?.type !== 'fillBlank') throw new Error('expected fillBlank');
     // Distractors may not equal any accepted answer or another cell of the row;
     // "put" is ruled out, the other verbs' forms are fine, so choices exist.
     expect((put.choices ?? []).filter((c) => c === 'put')).toHaveLength(1); // the answer itself, never as a distractor
     const onlyPuts: CourseSheet = { ...verbs, groups: [{ title: 'x', rows: [{ cells: ['put', 'put', 'put', 'koymak'] }, { cells: ['cut', 'cut', 'cut', 'kesmek'] }, { cells: ['let', 'let', 'let', 'izin vermek'] }, { cells: ['set', 'set', 'set', 'kurmak'] }] }] };
-    const typed = buildSheetDrill(onlyPuts, { rotation: 0, seed: 'a' });
+    const typed = buildSheetDrill(onlyPuts, { rotation: 0, seed: 'a', languages: FIXTURE_LANGUAGES });
     expect(typed.length).toBe(4);
     // Each row has 3 other rows' forms as candidates → choices; but a
     // distractor equal to the row's own cells is never offered.
@@ -111,10 +112,10 @@ describe('buildSheetDrill', () => {
   });
 
   it('meaning: English prompt, Turkish choices from other rows, unique', () => {
-    const session = buildSheetDrill(linking, { rotation: 0, seed: 'm' });
+    const session = buildSheetDrill(linking, { rotation: 0, seed: 'm', languages: FIXTURE_LANGUAGES });
     const meaning = session.find((e) => e.type === 'selectMeaning');
     if (meaning?.type !== 'selectMeaning') throw new Error('expected selectMeaning');
-    expect(meaning.direction).toBe('en-tr');
+    expect(meaning.direction).toBe('toSource');
     expect(['however', 'although', 'therefore', 'moreover', 'otherwise']).toContain(meaning.prompt);
     expect(meaning.choices).toHaveLength(3);
     expect(new Set(meaning.choices).size).toBe(3);
@@ -122,12 +123,12 @@ describe('buildSheetDrill', () => {
   });
 
   it('sentence: Turkish prompt, English answer, 2–4 distractor words that are not in the answer', () => {
-    const session = buildSheetDrill(linking, { rotation: 0, seed: 'm' });
+    const session = buildSheetDrill(linking, { rotation: 0, seed: 'm', languages: FIXTURE_LANGUAGES });
     const sentence = session.find((e) => e.type === 'wordBank');
     if (sentence?.type !== 'wordBank') throw new Error('expected wordBank');
-    expect(sentence.direction).toBe('tr-en');
-    const row = linking.groups[0]!.rows.find((r) => r.example!.en === sentence.answer)!;
-    expect(sentence.prompt).toBe(row.example!.tr);
+    expect(sentence.direction).toBe('toTarget');
+    const row = linking.groups[0]!.rows.find((r) => r.example!.target === sentence.answer)!;
+    expect(sentence.prompt).toBe(row.example!.source);
     expect(sentence.distractors.length).toBeGreaterThanOrEqual(2);
     expect(sentence.distractors.length).toBeLessThanOrEqual(4);
     const answerWords = new Set(sentence.answer.toLowerCase().split(/\s+/).map((w) => w.replace(/[^\p{L}']/gu, '')));
@@ -135,7 +136,7 @@ describe('buildSheetDrill', () => {
   });
 
   it('mixes the kinds: each row gets a kind in turn, the other kinds fill in when one cannot be built', () => {
-    const session = buildSheetDrill(linking, { rotation: 0, seed: 'm' });
+    const session = buildSheetDrill(linking, { rotation: 0, seed: 'm', languages: FIXTURE_LANGUAGES });
     const types = new Set(session.map((e) => e.type));
     expect(types).toEqual(new Set(['selectMeaning', 'wordBank']));
     expect(session).toHaveLength(5);
@@ -144,10 +145,10 @@ describe('buildSheetDrill', () => {
 
 describe('canDrill', () => {
   it('is true when at least 4 exercises can be built, false otherwise', () => {
-    expect(canDrill(verbs)).toBe(true);
-    expect(canDrill(linking)).toBe(true);
-    expect(canDrill({ ...verbs, drill: undefined })).toBe(false);
+    expect(canDrill(verbs, FIXTURE_LANGUAGES)).toBe(true);
+    expect(canDrill(linking, FIXTURE_LANGUAGES)).toBe(true);
+    expect(canDrill({ ...verbs, drill: undefined }, FIXTURE_LANGUAGES)).toBe(false);
     const two: CourseSheet = { ...verbs, groups: [{ title: 'x', rows: verbs.groups[0]!.rows.slice(0, 2) }] };
-    expect(canDrill(two)).toBe(false);
+    expect(canDrill(two, FIXTURE_LANGUAGES)).toBe(false);
   });
 });

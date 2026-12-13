@@ -318,3 +318,28 @@ describe('validateCourse – sheets (SPEC §9.4 rule 12, §9.5)', () => {
     expect(checkSheet((c) => { delete sheet(c).drill; sheet(c).groups[0].rows = sheet(c).groups[0].rows.slice(0, 2); }).errors).toEqual([]);
   });
 });
+
+describe('validateCourse – language pair', () => {
+  it('accepts a course whose pair matches the app', () => {
+    expect(validateCourse(validCourse(), { pair: { source: 'tr', target: 'en' } }).errors).toEqual([]);
+  });
+
+  it('rejects a course written for another pair than the app (lang-pair.config.json)', () => {
+    const { errors } = validateCourse(validCourse(), { pair: { source: 'tr', target: 'es' } });
+    expect(errors).toEqual([expect.objectContaining({ rule: 'pair', file: 'course.json' })]);
+  });
+
+  it('rejects the same language as source and target', () => {
+    const { errors } = check((c) => {
+      c.course.toLang = 'tr';
+    });
+    expect(rulesOf(errors)).toContain('pair');
+  });
+
+  it('rejects a language without a module in src/lang', () => {
+    const { errors } = check((c) => {
+      (c.course as { toLang: string }).toLang = 'xx';
+    });
+    expect(errors[0]).toMatchObject({ rule: 'schema', file: 'course.json' });
+  });
+});

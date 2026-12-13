@@ -9,6 +9,7 @@ import { validCourse } from '../../../core/content/__tests__/fixtures';
 import type { Profile } from '../../../core/types';
 import { listAnswerReports } from '../../../data/answerReportRepo';
 import { listReviewLogForItem } from '../../../data/reviewLogRepo';
+import { t } from '../../strings';
 
 const profile: Profile = {
   courseId: 'en-tr',
@@ -37,7 +38,7 @@ function course() {
       type: 'typeAnswer',
       itemIds: ['item.thank_you'],
       targetItemIds: ['item.thank_you'],
-      direction: 'tr-en',
+      direction: 'toTarget',
       prompt: 'Teşekkürler.',
       answers: ['Thank you.'],
     },
@@ -46,7 +47,7 @@ function course() {
       type: 'typeAnswer',
       itemIds: ['item.thank_you'],
       targetItemIds: ['item.thank_you'],
-      direction: 'en-tr',
+      direction: 'toSource',
       prompt: 'thank you',
       answers: ['teşekkürler'],
     },
@@ -67,7 +68,7 @@ const check = () => fireEvent.press(screen.getByRole('button', { name: 'Kontrol 
 describe('typeAnswer exercise', () => {
   it('enables Check once something is typed and accepts the right answer', async () => {
     await openLesson();
-    expect(screen.getByText('Bunu İngilizce yaz')).toBeOnTheScreen();
+    expect(screen.getByText(t.lesson.typeAnswer.toTarget)).toBeOnTheScreen();
     expect(screen.getByRole('button', { name: 'Kontrol et' })).toBeDisabled();
     type('thank you');
     check();
@@ -100,7 +101,7 @@ describe('typeAnswer exercise', () => {
     type('tesekkurler');
     check();
     expect(await screen.findByText('Doğru!')).toBeOnTheScreen();
-    expect(screen.getByText('Türkçe harflerle: teşekkürler')).toBeOnTheScreen();
+    expect(screen.getByText(t.lesson.spelledWith('tr', 'teşekkürler'))).toBeOnTheScreen();
   });
 
   it('lets the learner report a rejected answer, saved on the device', async () => {

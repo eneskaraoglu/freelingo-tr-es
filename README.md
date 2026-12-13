@@ -63,7 +63,7 @@ config files; `npm run check:secrets` fails if one is tracked.
    forms.
 5. Write a **new** course in `content/<source>-<target>/` from the target
    language's own grammar. Never translate another course.
-   Run `npm run validate:content`.
+   Run `npm run gen:content` and `npm run validate:content`.
 6. Replace icons and store graphics, write the store listing and privacy
    page, create a new upload key.
 

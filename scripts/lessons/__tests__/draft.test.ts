@@ -59,7 +59,7 @@ function files(): CourseFiles {
             type: 'wordBank',
             itemIds: ['item.red', 'item.book'],
             targetItemIds: ['item.book'],
-            direction: 'tr-en',
+            direction: 'toTarget',
             prompt: 'Kırmızı kitap',
             answer: 'red book',
             distractors: ['pen', 'blue'],
@@ -95,10 +95,10 @@ describe('draftUnit – learn lessons', () => {
   it('asks the meaning of every new word, both directions taking turns', () => {
     const select = ofType(l1, 'selectMeaning');
     expect(select.map((e) => e.targetItemIds[0])).toEqual(lessonOf(unit, 1).newItemIds);
-    expect(select.map((e) => e.direction)).toEqual(['en-tr', 'tr-en', 'en-tr', 'tr-en', 'en-tr', 'tr-en']);
+    expect(select.map((e) => e.direction)).toEqual(['toSource', 'toTarget', 'toSource', 'toTarget', 'toSource', 'toTarget']);
     for (const e of select) {
       const word = byId.get(e.targetItemIds[0]!)!;
-      const [prompt, answer] = e.direction === 'en-tr' ? [word.text, word.translations[0]] : [word.translations[0], word.text];
+      const [prompt, answer] = e.direction === 'toSource' ? [word.text, word.translations[0]] : [word.translations[0], word.text];
       expect(e.prompt).toBe(prompt);
       expect(e.choices[e.answerIndex]).toBe(answer);
       expect(e.choices).toHaveLength(3);
@@ -108,7 +108,7 @@ describe('draftUnit – learn lessons', () => {
 
   it('takes wrong choices only from words taught so far, the same part of speech first', () => {
     const taughtByLesson1 = new Set(lessonOf(unit, 1).newItemIds.map((id) => byId.get(id)!.text));
-    for (const e of ofType(l1, 'selectMeaning').filter((x) => x.direction === 'tr-en')) {
+    for (const e of ofType(l1, 'selectMeaning').filter((x) => x.direction === 'toTarget')) {
       e.choices.forEach((c) => expect(taughtByLesson1.has(c)).toBe(true));
       const pos = byId.get(e.targetItemIds[0]!)!.pos;
       const sameKind = [...byId.values()].filter((i) => i.pos === pos).map((i) => i.text);
@@ -121,16 +121,16 @@ describe('draftUnit – learn lessons', () => {
     expect(more).toHaveLength(0);
     expect(match!.pairs.length).toBeGreaterThanOrEqual(4);
     expect(match!.pairs.length).toBeLessThanOrEqual(5);
-    match!.pairs.forEach((p) => expect(p.tr).toBe(byId.get(p.itemId)!.translations[0]));
+    match!.pairs.forEach((p) => expect(p.source).toBe(byId.get(p.itemId)!.translations[0]));
   });
 
   it('ends with two typed answers, one each way', () => {
     const typed = l1.slice(-2);
     expect(typed.map((e) => e.type)).toEqual(['typeAnswer', 'typeAnswer']);
     const [toEnglish, toTurkish] = ofType(typed, 'typeAnswer');
-    expect(toEnglish!.direction).toBe('tr-en');
+    expect(toEnglish!.direction).toBe('toTarget');
     expect(toEnglish!.answers).toEqual([byId.get(toEnglish!.targetItemIds[0]!)!.text]);
-    expect(toTurkish!.direction).toBe('en-tr');
+    expect(toTurkish!.direction).toBe('toSource');
     expect(toTurkish!.answers).toEqual(byId.get(toTurkish!.targetItemIds[0]!)!.translations);
   });
 
@@ -239,7 +239,7 @@ describe('draftUnit – lessons written by hand', () => {
       type: 'typeAnswer',
       itemIds: ['item.red'],
       targetItemIds: ['item.red'],
-      direction: 'tr-en',
+      direction: 'toTarget',
       prompt: 'kırmızı',
       answers: ['red'],
     }));
@@ -282,7 +282,7 @@ describe('draftUnit – lessons written by hand', () => {
     const trToId = new Map(f.items.items.map((i) => [i.translations[0], i.id]));
     for (const lesson of draftUnit(f, 'u01.json').lessons) {
       for (const e of ofType(lesson.exercises, 'selectMeaning')) {
-        const toId = e.direction === 'tr-en' ? textToId : trToId;
+        const toId = e.direction === 'toTarget' ? textToId : trToId;
         e.choices.forEach((c, i) => i !== e.answerIndex && expect(shares(e.targetItemIds[0]!, toId.get(c)!)).toBe(false));
       }
       for (const e of ofType(lesson.exercises, 'matchPairs')) {
@@ -300,7 +300,7 @@ describe('draftUnit – lessons written by hand', () => {
     f.items.items = f.items.items.map((i) => ({ ...i, translations: [...i.translations, first.get(partner[i.text]!)!] }));
     const typed = draftUnit(f, 'u01.json')
       .lessons.flatMap((l) => ofType(l.exercises, 'typeAnswer'))
-      .filter((e) => e.direction === 'tr-en');
+      .filter((e) => e.direction === 'toTarget');
     expect(typed.length).toBeGreaterThan(0);
     for (const e of typed) {
       const word = byId.get(e.targetItemIds[0]!)!.text;
@@ -312,7 +312,7 @@ describe('draftUnit – lessons written by hand', () => {
     const f = files();
     f.items.items = f.items.items.map((i) => ({ ...i, variants: [`${i.text}x`] }));
     for (const lesson of draftUnit(f, 'u01.json').lessons) {
-      for (const e of ofType(lesson.exercises, 'typeAnswer').filter((x) => x.direction === 'tr-en')) {
+      for (const e of ofType(lesson.exercises, 'typeAnswer').filter((x) => x.direction === 'toTarget')) {
         const w = byId.get(e.targetItemIds[0]!)!;
         expect(e.answers).toEqual([w.text, `${w.text}x`]);
       }

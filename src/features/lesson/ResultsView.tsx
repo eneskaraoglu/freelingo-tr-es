@@ -9,7 +9,7 @@ import { space, useThemedStyles, type Palette } from '../ui/theme';
 
 // Results after a session (SPEC §8.5). Calm wording, no pressure. `onNext`
 // is given when there is a next lesson to go straight to.
-export type Mistake = { en: string; tr: string };
+export type Mistake = { target: string; source: string };
 
 export function ResultsView({
   summary,
@@ -22,7 +22,7 @@ export function ResultsView({
   summary: SessionSummary;
   kind?: 'lesson' | 'review' | 'practice';
   showStreak: boolean;
-  // Words answered wrong in this session (SPEC §8.5), English – Turkish.
+  // Words answered wrong in this session (SPEC §8.5), target – source.
   mistakes?: Mistake[];
   onContinue: () => void;
   onNext?: () => void;
@@ -50,8 +50,8 @@ export function ResultsView({
               {t.results.mistakesTitle}
             </Text>
             {mistakes.map((m) => (
-              <Text key={m.en} style={styles.line}>
-                {t.results.mistake(m.en, m.tr)}
+              <Text key={m.target} style={styles.line}>
+                {t.results.mistake(m.target, m.source)}
               </Text>
             ))}
           </View>

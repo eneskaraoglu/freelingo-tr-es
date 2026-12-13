@@ -10,8 +10,10 @@ A free, offline-first mobile app that teaches **European Spanish (España)** to
   `src/config/langPair.ts` and `app.config.js`). Never hard-code a language
   code, locale, language name, package name or app name elsewhere.
 - UI text: `src/i18n/<source>/`. Language rules: `src/lang/<code>/`.
-  Course content: `content/<source>-<target>/`. (Phase 1 of `PROGRESS.md`
-  moves the code to this layout.)
+  Course content: `content/<source>-<target>/`.
+  `tests/no-hardcoded-lang.test.ts` enforces this for `src/`.
+- After adding or removing a unit or sheet file in `course.json`, run
+  `npm run gen:content` (`npm run check` fails while it is out of date).
 
 ## Content rules
 - Never produce lesson content by translating another course (e.g. the
@@ -62,7 +64,7 @@ A free, offline-first mobile app that teaches **European Spanish (España)** to
 ## Commands
 - Install: `npm install` (also enables the git hooks)
 - Unit tests: `npm test` · Type check: `npm run typecheck` · Lint: `npm run lint` (warnings fail)
-- Content: `npm run validate:content` · Secrets: `npm run check:secrets`
+- Content: `npm run validate:content` · Bundled imports: `npm run gen:content` · Secrets: `npm run check:secrets`
 - All checks: `npm run check`
 - Start app: `npx expo start` · End-to-end: `npm run e2e` (see `e2e/README.md`)
 

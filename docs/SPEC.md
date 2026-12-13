@@ -1,11 +1,13 @@
 # Freelingo – Product Spec
 
-> **`tr -> es` note (2026-12-13):** this spec was written for the reference
-> app (`tr -> en`). Sections about English (course map §4.2, normalization
-> §6.3, typo rules §6.4, examples) are replaced in Phase 1–2 of `PROGRESS.md`
-> by a language-neutral version with a Spanish appendix. Until then the
-> owner decisions in `PROGRESS.md` and the plan override anything here that
-> is English-specific.
+> **Language-pair note (2026-12-13):** this spec was written for the
+> reference app (`tr -> en`) and is now **language-neutral**. "Source" is
+> the interface and explanation language (`tr`), "target" the taught
+> language (`es`); both come from `lang-pair.config.json`. Rules that depend
+> on one language are in the appendices: **Appendix A** (English, kept for a
+> future pair that teaches or uses English) and **Appendix B** (Spanish,
+> this app). History notes ("decided 2026-10-18 …") describe the reference
+> app; the owner decisions in `PROGRESS.md` override them where they differ.
 
 This app is **Freelingo ES** (`tr -> es`). Its package name, Expo slug,
 database file and other identity values are in `lang-pair.config.json`
@@ -19,7 +21,10 @@ A free, offline-first language-learning app that keeps the motivating parts of
 gamified apps but puts real learning first.
 
 ## 2. Target learners and first course
-- Language pair (decided 2026-10-18): Turkish speakers learning English.
+- Language pair: set in `lang-pair.config.json`; this app is `tr -> es`,
+  Turkish speakers learning European Spanish (owner, 2026-12-13). The
+  table below is the reference app's; the Spanish course plan comes in
+  Phase 4 of `PROGRESS.md` (`docs/curriculum-tr-es-a1.md`).
 
 **Approved by the owner on 2026-10-18** (based on `phase1-research.md`
 §2.3, §2.7, §2.8):
@@ -27,10 +32,10 @@ gamified apps but puts real learning first.
 | Question | Proposal | Why |
 |---|---|---|
 | Who is it for? | Turkish-speaking teens (13+) and adults who are complete beginners or know only a few words | Beginners gain most from a guided path; 13+ avoids extra rules for young children's data |
-| App language | Turkish interface, Turkish grammar notes | Learners at Pre-A1 cannot read English instructions |
+| App language | Turkish interface, Turkish grammar notes | Learners at Pre-A1 cannot read instructions in the target language |
 | MVP level range | **Pre-A1 → A1**, about 6 units, ~30 lessons, ~250 words | Matches research recommendation (§2.8); small enough for one author to write and review |
 | After MVP | **Up to B2** (owner, 2026-10-18): 9 sections, 80 units, ~4,500 words – `docs/curriculum-a1-b2.md` | Duolingo's English courses reach B2 in 8 sections (`phase8-curriculum-research.md` §1) |
-| English variety | US English for audio and the canonical answer; UK spellings accepted as variants | One TTS voice and one canonical spelling keep content simple; accepting both avoids unfair rejections |
+| Target variety | One variety for audio and the canonical answer, others as variants or notes (English: Appendix A; Spanish: España, Appendix B) | One TTS voice and one canonical spelling keep content simple; accepting both avoids unfair rejections |
 | Word list source | CEFR-J Wordlist 1.6 (license confirmed on cefr-j.org on 2026-10-18, see CONTENT_SOURCES.md) | Only free-for-commercial-use A1–B2 list found (§2.6) |
 | Focus areas | Articles, SVO word order, /θ/ /ð/ /w/ /v/ sounds | Most frequent Turkish learner difficulties (§2.7) |
 
@@ -54,9 +59,9 @@ Unit      { id, sectionId, order, title, canDo: string,   // goal in Turkish
             guidebook: string }                         // Markdown, Turkish
 Lesson    { id, unitId, order, kind: "learn" | "unitReview",
             newItemIds: string[], exerciseIds: string[] }
-Item      { id, text: string,            // English word or short phrase
-            translations: string[],      // Turkish, first one is canonical
-            variants?: string[],         // other accepted English spellings
+Item      { id, text: string,            // target-language word or short phrase
+            translations: string[],      // source language, first one is canonical
+            variants?: string[],         // other accepted target spellings
             pos?: string, cefr: string, note?: string }
 Exercise  { id, lessonId, type: ExerciseType,
             itemIds: string[],           // every item this exercise uses
@@ -75,7 +80,8 @@ Exercise  { id, lessonId, type: ExerciseType,
 - **Sheet** *(Phase 12, §8.12, §9.5)*: a reference page ("Kaynak") with
   columns and grouped rows, outside the path. It introduces no items and
   holds no learner state; its practice exercises are generated at runtime.
-- **IDs are stable strings** such as `en-tr.u03.l02.e05` and `item.apple`.
+- **IDs are stable strings** such as `tr-es.u03.l02.e05` and `item.manzana`
+  (prefix = `courseId` from `lang-pair.config.json`).
   Content updates must never reuse or rename an ID. Learner state that points
   to a removed ID is ignored, not deleted.
 
@@ -141,7 +147,11 @@ Course → Section → Unit → Lesson → Exercise (entities in §3.1).
 | Learn lesson | 10–15 exercises; introduces 6–10 new items; ordered recognition → production (§6.7) |
 | Unit review | 12–15 exercises built from the unit's items; no new items |
 
-### 4.2 MVP course map (Turkish → English)
+### 4.2 MVP course map (reference app, `tr -> en`)
+
+The `tr -> es` course map is written in Phase 4 of `PROGRESS.md`
+(`docs/curriculum-tr-es-a1.md`); the table below is kept as the shape to
+follow.
 
 | Section | CEFR | Units | Lessons | New items |
 |---|---|---|---|---|
@@ -327,11 +337,11 @@ translation). §3.3 turns this into an FSRS rating per item.
 
 | Type | Shows | Learner does | Fields (besides §3.1) | Correct when |
 |---|---|---|---|---|
-| `selectMeaning` | A word or short phrase, EN or TR | Picks 1 of 3–4 choices | `direction`, `prompt`, `choices[]`, `answerIndex` | The chosen index equals `answerIndex` |
-| `matchPairs` | 4–5 EN words and their TR meanings | Taps matching pairs | `pairs[]` of `{itemId, en, tr}` | Graded **per item**: an item with any mismatch is `wrong` for that item, the others `correct`. A wrong pair counts against **both** items in it. The exercise as a whole is `wrong` (and repeats once) if any pair was mismatched |
+| `selectMeaning` | A word or short phrase, target or source | Picks 1 of 3–4 choices | `direction`, `prompt`, `choices[]`, `answerIndex` | The chosen index equals `answerIndex` |
+| `matchPairs` | 4–5 target words and their source meanings | Taps matching pairs | `pairs[]` of `{itemId, target, source}` | Graded **per item**: an item with any mismatch is `wrong` for that item, the others `correct`. A wrong pair counts against **both** items in it. The exercise as a whole is `wrong` (and repeats once) if any pair was mismatched |
 | `wordBank` | A sentence in one language | Builds the translation from tiles | `direction`, `prompt`, `answer` (canonical), `distractors[]` (2–4 tiles) | The tile sequence equals the canonical answer's tiles |
-| `listenTap` | A play button (on-device TTS reads `answer`, EN) | Builds what they heard from tiles | `answer`, `distractors[]`, `slowAudio: true` | Same as `wordBank` |
-| `typeAnswer` | A word or sentence, EN or TR | Types the translation | `direction`, `prompt`, `answers[]` (first is canonical) | Matches any accepted answer after §6.3, or within §6.4 typo rules |
+| `listenTap` | A play button (on-device TTS reads `answer`, target language, `ttsLocale`) | Builds what they heard from tiles | `answer`, `distractors[]`, `slowAudio: true` | Same as `wordBank` |
+| `typeAnswer` | A word or sentence, target or source | Types the translation | `direction`, `prompt`, `answers[]` (first is canonical) | Matches any accepted answer after §6.3, or within §6.4 typo rules |
 
 - Tiles always build exactly one answer (the canonical one), so tile
   exercises need no variant lists (research §2.4).
@@ -342,14 +352,17 @@ translation). §3.3 turns this into an FSRS rating per item.
 Before comparing, both the learner's answer and every accepted answer are
 normalized:
 1. Unicode NFC; curly quotes and apostrophes → straight (`’` → `'`).
-2. Lowercase with the **answer language's** rules
-   (`toLocaleLowerCase('tr')` for Turkish, so `I` → `ı` and `İ` → `i`).
-3. Remove punctuation `. , ! ? ; : " ( )` and the dash; keep apostrophes
-   inside words (`don't`, `Ali'nin`).
+2. Lowercase with the **answer language's** locale (its module's
+   `locale`; Turkish: `I` → `ı` and `İ` → `i`).
+3. Remove punctuation `. , ! ? ; : " ( )`, the dash and the language's own
+   extra marks (Spanish `¿ ¡`); keep apostrophes inside words (`Ali'nin`).
 4. Collapse runs of whitespace; trim.
-5. English only: expand contractions on both sides with a fixed table
-   (`don't` → `do not`, `I'm` → `i am`, `it's` → `it is`, `can't` →
-   `cannot`, …). `can not` and `cannot` are equal.
+5. Language-specific expansion, if the module has one (English
+   contractions, Appendix A).
+
+The answer language is the target for `direction: "toTarget"` and the
+source for `"toSource"`. Each language's rules live in `src/lang/<code>/`
+(`LangModule`); grading never names a language.
 
 ### 6.4 Typo tolerance (typed answers)
 Compare word by word with the closest accepted answer that has the same
@@ -360,23 +373,25 @@ number of words.
 - A typo is **never** accepted when:
   - the typed word is itself a different valid word in the course
     (`form`/`from`, `then`/`than`), or
-  - the difference is an article (`a`, `an`, `the`), a pronoun
-    (`he`/`she`/`it`), or a final `-s` / `-es` on English words.
+  - the answer language's module marks the difference as a learning
+    target (`isLearningTarget`: English articles, pronouns, final `-s`,
+    Appendix A; Spanish rules in Appendix B).
 
-  These are the learning targets for Turkish speakers (research §2.7), so
-  they are always graded strictly.
+  Learning targets are always graded strictly.
 - Word order is always strict.
-- **Turkish characters:** typing `i s g c o u` instead of `ı ş ğ ç ö ü` is
-  graded `correct` (not a typo), with a short notice showing the correct
-  spelling. This is a keyboard problem, not a memory problem.
-- English variety: UK spellings (`colour`, `travelled`) are accepted as
-  variants of US spellings via the accepted-answer list (§2). An item's
-  `variants` (e.g. `colour` for `color`, `2` for `two`) are added to the
-  accepted answers of the typed exercises the draft generator writes.
+- **Marked letters (diacritic fallback):** a language module may declare
+  letters a learner's keyboard may lack (`fold`; Turkish `ı ş ğ ç ö ü`).
+  Typing the plain letters is graded `correct` (not a typo), with a short
+  notice showing the correct spelling (`diacriticFallback`). This is a
+  keyboard problem, not a memory problem. Spanish accents follow the owner's
+  policy in Appendix B.
+- Variants: an item's `variants` (e.g. other spellings, `2` for a number
+  word) are added to the accepted answers of the typed exercises the draft
+  generator writes.
 - Implementation: `src/core/grading/typeAnswer.ts`. "A different valid word
-  in the course" means any word of any item's `text` (English) or
-  `translations` (Turkish). The Turkish-letter fallback and one typo can
-  apply together (`teşekkürler` typed as `tesekurler` → correct with typo).
+  in the course" means any word of any item's `text` (target) or
+  `translations` (source). The diacritic fallback and one typo can apply
+  together (`teşekkürler` typed as `tesekurler` → correct with typo).
 
 ### 6.5 Feedback
 - After **Check**, show whether the answer is right, and always show the
@@ -421,7 +436,7 @@ Sheet drills (§8.12) are the other generated kind: `fillBlank`,
 
 Decided 2026-10-18 (owner): speaking practice now, automatic checking later.
 
-- The learner sees an English sentence (and its Turkish meaning when the
+- The learner sees a target-language sentence (and its meaning when the
   sentence came from a word-bank exercise), says it aloud, taps
   "Doğrusunu dinle" to hear the on-device voice, then rates themselves:
   "Doğru söyledim" or "Tekrar denemeliyim". No microphone is used; nothing
@@ -441,15 +456,15 @@ Decided 2026-10-18 (owner): speaking practice now, automatic checking later.
 
 ### 6.10 Fill in the blank (`fillBlank`)
 
-Added 2026-10-19 for grammar contrasts from Section 3 on (*a / an*,
-*is / are*, *he / she*).
+Added 2026-10-19 for grammar contrasts (English: *a / an*, *is / are*;
+Spanish: *el / la*, *ser / estar*).
 
-- An English `sentence` with exactly one `___`, an optional Turkish
+- A target-language `sentence` with exactly one `___`, an optional source-language
   `translation`, `answers` (accepted words for the blank, first canonical)
   and optional `choices` (3–4, including the answer). Validator: rule 6
   (`blank`, `choices`, `answers`).
 - With choices the learner picks a word; it is shown in the sentence.
-  Without choices they type it, graded like a typed English answer (§6.3,
+  Without choices they type it, graded like a typed target answer (§6.3,
   §6.4: case, spacing, one typo in longer words).
 - Feedback shows the whole sentence ("Doğru cevap: Yes, please.").
 - Review sessions use it as a production exercise (§6.8). Written by hand;
@@ -459,8 +474,8 @@ Added 2026-10-19 for grammar contrasts from Section 3 on (*a / an*,
 
 Added 2026-10-19 for Section 4 on.
 
-- `lines`: a short English conversation between speakers `a` (left) and
-  `b` (right), each with an optional Turkish `translation`. Tapping a line
+- `lines`: a short target-language conversation between speakers `a` (left)
+  and `b` (right), each with an optional source-language `translation`. Tapping a line
   reads it aloud (on-device voice).
 - The learner chooses the next line from `choices` (3–4, `answerIndex`),
   graded like multiple choice; feedback shows the right reply. Validator:
@@ -472,8 +487,8 @@ Added 2026-10-19 for Section 4 on.
 Added 2026-10-19 for Section 6 on (input grows with level,
 `curriculum-a1-b2.md` §2).
 
-- A `title`, `paragraphs` of English text (each with an optional Turkish
-  `translation`, shown on request with "Türkçesini göster") and 1–4
+- A `title`, `paragraphs` of target-language text (each with an optional
+  source-language `translation`, shown on request: `t.lesson.showTranslation`) and 1–4
   `questions` (3–4 choices each). "Metni dinle" reads the whole text aloud.
 - Check is enabled once every question has an answer. Right only when every
   question is right; feedback shows the score ("Doğru cevaplanan sorular:
@@ -671,8 +686,8 @@ flowchart TD
 ### 8.5 Results
 - XP earned with the breakdown (§7.2), accuracy, new words learned, today's
   goal progress, and the streak update.
-- *(Phase 12 R2)* The words answered wrong in this session (English –
-  Turkish), for every session kind, from the session's own ratings.
+- *(Phase 12 R2)* The words answered wrong in this session (target –
+  source), for every session kind, from the session's own ratings.
 - "Devam" → Milestone celebration (if any, §7.6) → Reminder question (only
   after the very first completed lesson, §7.8) → Path.
 - After a lesson, when the path has a next lesson (the "current" one once
@@ -783,7 +798,7 @@ is computed by pure functions in `src/core/stats.ts` from the tables in §3.2
 
 ### 8.12 Kaynaklar: reference sheets *(Phase 12)*
 Decided 2026-10-30 (`docs/phase12-practice-and-sheets.md` §3.2). The
-popular "English cheatsheet" topics as pages inside the app, each with a
+popular grammar "cheatsheet" topics of the target language as pages inside the app, each with a
 practice button. Content format in §9.5.
 
 - **List** ("Kaynaklar"): opened from the path header and from the review
@@ -821,7 +836,7 @@ Decided 2026-10-18. Implements the content entities in §3.1.
 
 ```
 content/
-  en-tr/                  # course folder: <toLang>-<fromLang>
+  tr-es/                  # course folder: <source>-<target> = courseId
     course.json           # course, sections, list of unit files
     items.json            # every word / phrase of the course
     units/
@@ -844,42 +859,42 @@ content/
   and the loader and a `npm run validate:content` script both use it.
 - Exercises are a union on `type` (§6.2).
 
-Example `units/u01.json` (shortened):
+Example `units/u01.json` (shortened and simplified):
 
 ```json
 {
-  "id": "en-tr.u01",
-  "sectionId": "en-tr.s1",
+  "id": "tr-es.u01",
+  "sectionId": "tr-es.s1",
   "order": 1,
-  "title": "Merhaba!",
-  "canDo": "Selam verip kendimi tanıtabilirim.",
-  "guidebook": "## Selamlaşma\nİngilizcede ...",
+  "title": "¡Hola!",
+  "canDo": "Selam verip vedalaşabilirim.",
+  "guidebook": "## Selamlaşma\nİspanyolcada ...",
   "lessons": [
     {
-      "id": "en-tr.u01.l01",
+      "id": "tr-es.u01.l01",
       "order": 1,
       "kind": "learn",
-      "newItemIds": ["item.hello", "item.i", "item.am"],
+      "newItemIds": ["item.hola", "item.adios", "item.gracias"],
       "exercises": [
         {
-          "id": "en-tr.u01.l01.e01",
+          "id": "tr-es.u01.l01.e01",
           "type": "selectMeaning",
-          "itemIds": ["item.hello"],
-          "targetItemIds": ["item.hello"],
-          "direction": "en-tr",
-          "prompt": "hello",
+          "itemIds": ["item.hola"],
+          "targetItemIds": ["item.hola"],
+          "direction": "toSource",
+          "prompt": "hola",
           "choices": ["merhaba", "teşekkürler", "evet"],
           "answerIndex": 0
         },
         {
-          "id": "en-tr.u01.l01.e07",
+          "id": "tr-es.u01.l01.e10",
           "type": "typeAnswer",
-          "itemIds": ["item.i", "item.am"],
-          "targetItemIds": ["item.am"],
-          "direction": "tr-en",
-          "prompt": "Ben Ali'yim.",
-          "answers": ["I am Ali.", "I'm Ali."],
-          "note": "İngilizcede 'am' fiili gerekir: I am ..."
+          "itemIds": ["item.hola"],
+          "targetItemIds": ["item.hola"],
+          "direction": "toTarget",
+          "prompt": "Merhaba!",
+          "answers": ["¡Hola!"],
+          "note": "¡ ve ¿ yazmak zorunlu değil; h okunmaz."
         }
       ]
     }
@@ -890,9 +905,8 @@ Example `units/u01.json` (shortened):
 Example `items.json` entry:
 
 ```json
-{ "id": "item.hello", "text": "hello", "translations": ["merhaba", "selam"],
-  "pos": "interjection", "cefr": "preA1",
-  "source": { "dataset": "CEFR-J", "license": "see CONTENT_SOURCES.md" } }
+{ "id": "item.hola", "text": "hola", "translations": ["merhaba", "selam"],
+  "pos": "interjection", "cefr": "preA1" }
 ```
 
 ### 9.3 Fields not shown in §3.1
@@ -908,7 +922,7 @@ The validator fails with a clear message (file, ID, rule) if any of these
 break:
 1. Every file matches the zod schema.
 2. All IDs are unique across the course and start with the course prefix
-   (`en-tr.`) or `item.`.
+   (`tr-es.`) or `item.`.
 3. Every referenced ID exists: `sectionId`, unit files listed in
    `course.json`, `newItemIds`, `itemIds`, `targetItemIds`.
 4. `targetItemIds` ⊆ `itemIds`, and `targetItemIds` is not empty.
@@ -931,6 +945,9 @@ break:
     levels. Sheet intros (§9.5) follow the same rule; a sheet's table is
     structured data, not Markdown.
 11. The last lesson of a section's last unit is its `sectionReview` (§8.3).
+- *(rule `pair`)* `fromLang` and `toLang` differ, have a module in
+  `src/lang`, and equal `sourceLang`/`targetLang` of
+  `lang-pair.config.json` (app loader, `validate:content`, CI).
 12. **Sheets** *(Phase 12 K1)*: every row has exactly `columns.length`
     cells; drill column indices are in range; `relatedUnitIds` and row
     `itemId`s exist; ids are unique and prefixed (rule 2); `order` values
@@ -944,12 +961,12 @@ fixtures without sheets stay valid).
 
 ```
 Sheet {
-  id: "en-tr.sheet.<slug>", order, title,
+  id: "tr-es.sheet.<slug>", order, title,
   intro: string,                       // Markdown, rule 10
-  columns: string[],                   // >= 2 Turkish labels
+  columns: string[],                   // >= 2 labels in the source language
   groups: [{ title, note?,
              rows: [{ cells: string[], // == columns.length; "a / b" = alternatives
-                      itemId?, example?: { en, tr } }] }],
+                      itemId?, example?: { target, source } }] }],
   drill?: { kinds: ( { type: "blank", pattern: string,      // "{0} – {1} – {2}"
                        answerColumns: number[], translationColumn?: number }
                    | { type: "meaning", promptColumn: number, answerColumn: number }
@@ -958,7 +975,7 @@ Sheet {
 }
 ```
 
-Example (trimmed):
+Example (trimmed, from the reference app's English course):
 
 ```json
 { "id": "en-tr.sheet.irregular-verbs", "order": 1, "title": "Düzensiz fiiller",
@@ -1000,3 +1017,39 @@ against the project's principles.
 | Gems, shop, in-app purchases, subscriptions, ads | Never | Free app, nothing paywalled (§7.1) |
 | Streak wagers, XP boosts | Never | Gambling-like, rewards volume (research §3.1) |
 | Guilt-based or repeated notifications | Never | §7.8 |
+
+## Appendix A: English (`en`) language rules
+
+Kept from the reference app (`src/lang/en/`) for a future pair that teaches
+English or explains in English (`en -> es`).
+- **Variety:** US English for audio and the canonical answer; UK spellings
+  (`colour`, `travelled`) accepted as `variants`.
+- **Normalization:** contractions are expanded on both sides with a fixed
+  table (`don't` → `do not`, `I'm` → `i am`, `it's` → `it is`, `can't` →
+  `cannot`, …); `can not` and `cannot` are equal.
+- **Learning targets (never a typo):** articles (`a`, `an`, `the`), the
+  pronouns `he`/`she`/`it`, and a final `-s` / `-es` (research §2.7 of the
+  reference app: these are the targets for Turkish speakers).
+
+## Appendix B: Spanish (`es`) language rules
+
+This app's target language (`src/lang/es/`). Owner decisions of 2026-12-13
+(`PROGRESS.md`); details are implemented in Phase 2.
+- **Variety:** European Spanish (España). `vosotros` is taught; vocabulary
+  from Spain (ordenador, móvil, coche, zumo, patata); `c`/`z` as /θ/; TTS
+  locale `es-ES`. Latin American forms appear only as notes
+  (`regional.latam`).
+- **Normalization:** `¿` and `¡` are removed before comparing, so they are
+  **never required**; the canonical answer still shows them.
+- **Accents, option B (mixed):** a missing accent or `ñ` counts as
+  `correct`, with a "spelled with accents" notice (`diacriticFallback`).
+  For meaning-changing minimal pairs (tú/tu, él/el, sí/si, más/mas, mí/mi,
+  té/te, sé/se, dé/de, aún/aun, qué/que, cómo/como, dónde/donde,
+  cuándo/cuando, quién/quien, cuál/cual, cuánto/cuanto, por qué/porque,
+  año/ano …) it counts as `correctWithTypo` (memory rating "hard") with a
+  short explanation (`tú = sen, tu = senin`).
+- **Learning targets (never a typo):** articles (`el la los las un una unos
+  unas`), `al`/`del`, the final vowel `-o`/`-a`/`-e` (gender, conjugation)
+  and a final `-s`/`-n` (plural, conjugation).
+- **Typing help:** a bar of special characters (`á é í ó ú ñ ü ¿ ¡`) above
+  typed answers.

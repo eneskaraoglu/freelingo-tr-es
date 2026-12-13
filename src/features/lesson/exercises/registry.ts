@@ -2,7 +2,9 @@ import type { ComponentType } from 'react';
 
 import type { CourseExercise } from '../../../core/content/buildCourse';
 import type { ExerciseType } from '../../../core/content/schema';
+import type { CourseWords } from '../../../core/grading/typeAnswer';
 import type { GradeOutcome } from '../../../core/grading/types';
+import type { LangPair } from '../../../lang/types';
 import { dialogue } from './DialogueExercise';
 import { fillBlank } from './FillBlankExercise';
 import { listenTap } from './ListenTapExercise';
@@ -28,9 +30,13 @@ export type ExerciseProps<E, A> = {
   onSelfCheck?: (answer: A) => void;
 };
 
+// What grading needs besides the exercise and the answer: the course's
+// language pair and its words (for typo checks). Grading stays pure.
+export type GradeContext = { languages: LangPair; courseWords: CourseWords };
+
 export type ExerciseDefinition<E, A> = {
   Component: ComponentType<ExerciseProps<E, A>>;
-  grade: (exercise: E, answer: A) => GradeOutcome;
+  grade: (exercise: E, answer: A, context: GradeContext) => GradeOutcome;
   // Graded as soon as the learner answers, with no "Check" button (speak).
   checksItself?: boolean;
 };

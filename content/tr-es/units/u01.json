@@ -12,22 +12,22 @@
       "kind": "learn",
       "newItemIds": ["item.hola", "item.adios", "item.si", "item.no", "item.gracias", "item.por_favor"],
       "exercises": [
-        { "id": "tr-es.u01.l01.e01", "type": "selectMeaning", "itemIds": ["item.hola"], "targetItemIds": ["item.hola"], "direction": "en-tr", "prompt": "hola", "choices": ["merhaba", "evet", "lütfen"], "answerIndex": 0 },
-        { "id": "tr-es.u01.l01.e02", "type": "selectMeaning", "itemIds": ["item.si"], "targetItemIds": ["item.si"], "direction": "en-tr", "prompt": "sí", "choices": ["hayır", "evet", "teşekkürler"], "answerIndex": 1 },
-        { "id": "tr-es.u01.l01.e03", "type": "selectMeaning", "itemIds": ["item.no"], "targetItemIds": ["item.no"], "direction": "tr-en", "prompt": "hayır", "choices": ["no", "sí", "por favor"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l01.e01", "type": "selectMeaning", "itemIds": ["item.hola"], "targetItemIds": ["item.hola"], "direction": "toSource", "prompt": "hola", "choices": ["merhaba", "evet", "lütfen"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l01.e02", "type": "selectMeaning", "itemIds": ["item.si"], "targetItemIds": ["item.si"], "direction": "toSource", "prompt": "sí", "choices": ["hayır", "evet", "teşekkürler"], "answerIndex": 1 },
+        { "id": "tr-es.u01.l01.e03", "type": "selectMeaning", "itemIds": ["item.no"], "targetItemIds": ["item.no"], "direction": "toTarget", "prompt": "hayır", "choices": ["no", "sí", "por favor"], "answerIndex": 0 },
         { "id": "tr-es.u01.l01.e04", "type": "matchPairs", "itemIds": ["item.hola", "item.si", "item.no", "item.por_favor"], "targetItemIds": ["item.hola", "item.si", "item.no", "item.por_favor"], "pairs": [
-          { "itemId": "item.hola", "en": "hola", "tr": "merhaba" },
-          { "itemId": "item.si", "en": "sí", "tr": "evet" },
-          { "itemId": "item.no", "en": "no", "tr": "hayır" },
-          { "itemId": "item.por_favor", "en": "por favor", "tr": "lütfen" }
+          { "itemId": "item.hola", "target": "hola", "source": "merhaba" },
+          { "itemId": "item.si", "target": "sí", "source": "evet" },
+          { "itemId": "item.no", "target": "no", "source": "hayır" },
+          { "itemId": "item.por_favor", "target": "por favor", "source": "lütfen" }
         ] },
-        { "id": "tr-es.u01.l01.e05", "type": "selectMeaning", "itemIds": ["item.gracias"], "targetItemIds": ["item.gracias"], "direction": "en-tr", "prompt": "gracias", "choices": ["teşekkürler", "merhaba", "hayır"], "answerIndex": 0 },
-        { "id": "tr-es.u01.l01.e06", "type": "selectMeaning", "itemIds": ["item.adios"], "targetItemIds": ["item.adios"], "direction": "tr-en", "prompt": "hoşça kal", "choices": ["hola", "adiós", "gracias"], "answerIndex": 1 },
-        { "id": "tr-es.u01.l01.e07", "type": "wordBank", "itemIds": ["item.si", "item.por_favor"], "targetItemIds": ["item.por_favor"], "direction": "tr-en", "prompt": "Evet, lütfen.", "answer": "Sí, por favor.", "distractors": ["no", "hola"] },
+        { "id": "tr-es.u01.l01.e05", "type": "selectMeaning", "itemIds": ["item.gracias"], "targetItemIds": ["item.gracias"], "direction": "toSource", "prompt": "gracias", "choices": ["teşekkürler", "merhaba", "hayır"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l01.e06", "type": "selectMeaning", "itemIds": ["item.adios"], "targetItemIds": ["item.adios"], "direction": "toTarget", "prompt": "hoşça kal", "choices": ["hola", "adiós", "gracias"], "answerIndex": 1 },
+        { "id": "tr-es.u01.l01.e07", "type": "wordBank", "itemIds": ["item.si", "item.por_favor"], "targetItemIds": ["item.por_favor"], "direction": "toTarget", "prompt": "Evet, lütfen.", "answer": "Sí, por favor.", "distractors": ["no", "hola"] },
         { "id": "tr-es.u01.l01.e08", "type": "listenTap", "itemIds": ["item.no", "item.gracias"], "targetItemIds": ["item.gracias"], "answer": "No, gracias.", "distractors": ["sí", "hola"], "slowAudio": true },
         { "id": "tr-es.u01.l01.e09", "type": "speak", "itemIds": ["item.no", "item.gracias"], "targetItemIds": ["item.gracias"], "text": "No, gracias.", "translation": "Hayır, teşekkürler." },
-        { "id": "tr-es.u01.l01.e10", "type": "typeAnswer", "itemIds": ["item.hola"], "targetItemIds": ["item.hola"], "direction": "tr-en", "prompt": "Merhaba!", "answers": ["Hola", "¡Hola!"] },
-        { "id": "tr-es.u01.l01.e11", "type": "typeAnswer", "itemIds": ["item.adios"], "targetItemIds": ["item.adios"], "direction": "en-tr", "prompt": "adiós", "answers": ["hoşça kal", "güle güle", "hoşçakal"] }
+        { "id": "tr-es.u01.l01.e10", "type": "typeAnswer", "itemIds": ["item.hola"], "targetItemIds": ["item.hola"], "direction": "toTarget", "prompt": "Merhaba!", "answers": ["¡Hola!"] },
+        { "id": "tr-es.u01.l01.e11", "type": "typeAnswer", "itemIds": ["item.adios"], "targetItemIds": ["item.adios"], "direction": "toSource", "prompt": "adiós", "answers": ["hoşça kal", "güle güle", "hoşçakal"] }
       ]
     }
   ]

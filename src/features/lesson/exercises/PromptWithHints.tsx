@@ -18,7 +18,7 @@ export function PromptWithHints({
   onHint,
 }: {
   prompt: string;
-  direction: 'en-tr' | 'tr-en';
+  direction: 'toSource' | 'toTarget';
   itemIds: string[];
   locked: boolean;
   onHint: () => void;
@@ -29,7 +29,7 @@ export function PromptWithHints({
   const items = itemIds.map((id) => course.items.get(id)).filter((i) => i !== undefined);
 
   const show = (word: string) => {
-    const translation = hintFor(word, direction, items);
+    const translation = hintFor(word, direction, items, course.languages);
     if (!translation) return;
     setHint(`${stripPunctuation(word)} = ${translation}`);
     onHint();

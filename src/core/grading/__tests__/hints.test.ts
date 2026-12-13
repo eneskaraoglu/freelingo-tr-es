@@ -1,3 +1,4 @@
+import { FIXTURE_LANGUAGES } from '../../content/__tests__/fixtures';
 import type { ContentItem } from '../../content/schema';
 import { hintFor, promptWords } from '../hints';
 
@@ -16,20 +17,20 @@ describe('promptWords', () => {
 
 describe('hintFor (SPEC §6.6)', () => {
   it('translates a Turkish prompt word into English', () => {
-    expect(hintFor('lütfen.', 'tr-en', items)).toBe('please');
-    expect(hintFor('Evet,', 'tr-en', items)).toBe('yes');
+    expect(hintFor('lütfen.', 'toTarget', items, FIXTURE_LANGUAGES)).toBe('please');
+    expect(hintFor('Evet,', 'toTarget', items, FIXTURE_LANGUAGES)).toBe('yes');
   });
 
   it('finds the base word inside a Turkish word with a suffix', () => {
-    expect(hintFor('iyiyim.', 'tr-en', items)).toBe('fine');
+    expect(hintFor('iyiyim.', 'toTarget', items, FIXTURE_LANGUAGES)).toBe('fine');
   });
 
   it('translates an English prompt word into Turkish', () => {
-    expect(hintFor('I', 'en-tr', items)).toBe('ben');
-    expect(hintFor('Please!', 'en-tr', items)).toBe('lütfen');
+    expect(hintFor('I', 'toSource', items, FIXTURE_LANGUAGES)).toBe('ben');
+    expect(hintFor('Please!', 'toSource', items, FIXTURE_LANGUAGES)).toBe('lütfen');
   });
 
   it('returns null for a word the exercise does not teach', () => {
-    expect(hintFor('Ali', 'tr-en', items)).toBeNull();
+    expect(hintFor('Ali', 'toTarget', items, FIXTURE_LANGUAGES)).toBeNull();
   });
 });

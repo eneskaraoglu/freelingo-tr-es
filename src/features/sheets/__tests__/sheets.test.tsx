@@ -8,6 +8,8 @@ import { renderApp } from '../../../app/__tests__/testApp';
 import { buildCourse } from '../../../core/content/buildCourse';
 import { validCourse, validSheet } from '../../../core/content/__tests__/fixtures';
 import type { Profile } from '../../../core/types';
+import { TTS_LOCALE } from '../../../config/langPair';
+import { t } from '../../strings';
 
 jest.mock('expo-speech', () => ({
   speak: jest.fn(),
@@ -76,7 +78,7 @@ describe('Kaynaklar – reference sheets (SPEC §8.12, Phase 12 K2)', () => {
     fireEvent.press(await screen.findByRole('button', { name: 'Kaynaklar' }));
     fireEvent.press(await screen.findByRole('button', { name: 'Kaynak: Selamlaşma' }));
     fireEvent.press(await screen.findByRole('button', { name: 'Dinle: please' }));
-    await waitFor(() => expect(Speech.speak).toHaveBeenCalledWith('please', expect.objectContaining({ language: 'en-US' })));
+    await waitFor(() => expect(Speech.speak).toHaveBeenCalledWith('please', expect.objectContaining({ language: TTS_LOCALE })));
   });
 
   it('links to the related units’ guidebooks and shows group notes', async () => {
@@ -99,7 +101,7 @@ describe('Kaynaklar – reference sheets (SPEC §8.12, Phase 12 K2)', () => {
   it('is reachable from the review hub', async () => {
     await renderApp({ profile, course: courseWithSheets() });
     fireEvent.press(await screen.findByRole('button', { name: 'Tekrar et, 0 kelime' }));
-    fireEvent.press(await screen.findByRole('button', { name: 'Kaynaklar, Konu kartları: düzensiz fiiller, zamanlar, edatlar…' }));
+    fireEvent.press(await screen.findByRole('button', { name: `${t.sheets.open}, ${t.sheets.hint}` }));
     expect(await screen.findByTestId('sheets-screen')).toBeOnTheScreen();
   });
 

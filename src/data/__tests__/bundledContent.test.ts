@@ -42,7 +42,7 @@ describe('bundled sheets (SPEC §9.5)', () => {
     const built = loadBundledCourse();
     for (const sheet of built.sheets.filter((s) => s.drill)) {
       for (let rotation = 0; rotation < 3; rotation++) {
-        expect(buildSheetDrill(sheet, { rotation, seed: `t${rotation}` })).toHaveLength(DRILL_SIZE);
+        expect(buildSheetDrill(sheet, { rotation, seed: `t${rotation}`, languages: built.languages })).toHaveLength(DRILL_SIZE);
       }
     }
   });

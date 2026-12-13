@@ -20,15 +20,15 @@ export function reviewSheet(files: CourseFiles, unitFile: string): string {
     '',
     '## Words',
     '',
-    '| English | Turkish (all accepted) | Note |',
+    `| ${files.course.toLang} | ${files.course.fromLang} (all accepted) | Note |`,
     '|---|---|---|',
   ];
   for (const lesson of unit.lessons) {
     for (const id of lesson.newItemIds) {
       const item = items.get(id);
       if (!item) continue;
-      const english = [item.text, ...(item.variants ?? [])].join(' / ');
-      lines.push(`| ${cell(english)} | ${cell(item.translations.join(', '))} | ${cell(item.note ?? '')} |`);
+      const spellings = [item.text, ...(item.variants ?? [])].join(' / ');
+      lines.push(`| ${cell(spellings)} | ${cell(item.translations.join(', '))} | ${cell(item.note ?? '')} |`);
     }
   }
 
