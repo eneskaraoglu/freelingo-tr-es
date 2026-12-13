@@ -46,6 +46,7 @@ const PRONOUNS = new Set(['he', 'she', 'it']);
 
 export const en: LangModule = {
   code: 'en',
+  iso3: 'eng',
   locale: 'en',
   expand: (s) => s.replace(/[a-z]+'[a-z]+/g, (word) => CONTRACTIONS[word] ?? word).replace(/\bcan not\b/g, 'cannot'),
   isLearningTarget: (typed, expected) =>

@@ -16,6 +16,8 @@ export type MinimalPair = readonly [marked: string, plain: string];
 
 export type LangModule = {
   code: LangCode;
+  // ISO 639-2 code, as some Android voices report it ("spa-ESP").
+  iso3: string;
   // Locale for lower-casing typed answers (Turkish I/ı, İ/i).
   locale: string;
   // Punctuation of this language removed by normalization in addition to the

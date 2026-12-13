@@ -206,6 +206,12 @@ export const t = {
     changeTime: 'Saati değiştir',
     pause: 'Duraklat',
   },
+  voice: {
+    missing: `Telefonunda ${target.name} ses paketi yok, bu yüzden cümleler okunamıyor. Metin okuma ayarlarından indirebilirsin.`,
+    otherAccent: `Telefonundaki ${target.name} sesi başka bir bölgenin aksanıyla okuyor. Metin okuma ayarlarından doğru sesi indirebilirsin.`,
+    skipHint: 'O zamana kadar “Şimdi dinleyemiyorum” ile dinleme alıştırmalarını geçebilirsin.',
+    openSettings: 'Ses ayarlarını aç',
+  },
   settings: {
     open: 'Ayarlar',
     title: 'Ayarlar',

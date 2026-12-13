@@ -45,9 +45,9 @@ Phase 1 – language-pair abstraction.
 - [x] Targeted `feedback` on typeAnswer/wordBank/fillBlank
 
 ## Phase 3 – Speech
-- [ ] Voice choice chain es-ES local → es-ES → other es-* → none; `ttsStatus`
-- [ ] Missing-voice notice with a button to the Android TTS settings; listening exercises can be skipped
-- [ ] Device spike `docs/spikes/tts-es.md`
+- [x] Voice choice chain es-ES local → es-ES → other es-* → none; `ttsStatus`
+- [x] Missing-voice notice with a button to the Android TTS settings; listening exercises can be skipped
+- [ ] Device spike `docs/spikes/tts-es.md` (written; phone results pending)
 
 ## Phase 4 – Curriculum (original, Basic + A1)
 - [ ] `docs/curriculum-tr-es-a1.md`: units, lessons, word plan, Turkish-speaker pitfalls (owner approval)
@@ -68,3 +68,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-13 – Phase 2 special characters – keys for á é í ó ú ñ ü ¿ ¡ above typed Spanish answers and blanks, inserted at the cursor.
 - 2026-12-13 – Phase 2 grammar data – `grammar` on items (noun/adj/verb/other) checked against regular present tense, plural and agreement rules (rule `grammar`).
 - 2026-12-13 – Phase 2 targeted feedback – notes for known wrong answers on typeAnswer/wordBank/fillBlank, checked reachable (rule `feedback`); seed unit 1 answers "Ola".
+- 2026-12-13 – Phase 3 speech – es-ES voice chain and `ttsStatus`; missing-voice notice with a button to the TTS settings in listening exercises and Settings; spike checklist for the phone.

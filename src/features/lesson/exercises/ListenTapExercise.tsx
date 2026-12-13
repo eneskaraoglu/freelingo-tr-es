@@ -7,6 +7,7 @@ import { gradeTiles, tileWords } from '../../../core/grading/tiles';
 import { seededShuffle } from '../../../core/shuffle';
 import { speechRate } from '../../../core/voice';
 import { speakTarget } from '../../audio/speech';
+import { VoiceNotice } from '../../audio/VoiceNotice';
 import { t } from '../../strings';
 import { Button } from '../../ui/Button';
 import { space, useThemedStyles, type Palette } from '../../ui/theme';
@@ -35,6 +36,7 @@ function ListenTapExercise({ exercise, onAnswer, locked, onCantListen, outcome }
       <Text accessibilityRole="header" style={styles.instruction}>
         {t.lesson.listenTap}
       </Text>
+      <VoiceNotice listening />
       <View style={styles.players}>
         <Button label={`🔊 ${t.lesson.listen}`} a11yLabel={t.lesson.listenA11y} onPress={() => play(false)} />
         {exercise.slowAudio && <Button label={`🐢 ${t.lesson.listenSlow}`} a11yLabel={t.lesson.listenSlow} onPress={() => play(true)} />}

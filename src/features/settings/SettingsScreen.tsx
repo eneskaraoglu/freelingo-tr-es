@@ -16,6 +16,7 @@ import { Screen } from '../ui/Screen';
 import { Switch } from '../ui/Switch';
 import { space, useThemedStyles, type Palette } from '../ui/theme';
 import { TimeStepper } from './TimeStepper';
+import { VoiceNotice } from '../audio/VoiceNotice';
 
 export const DEFAULT_REMINDER_TIME = '19:00'; // SPEC §7.8
 
@@ -88,6 +89,7 @@ export function SettingsScreen() {
         </Section>
 
         <Section title={t.settings.audio}>
+          <VoiceNotice />
           <Text style={styles.label}>{t.settings.speechRate}</Text>
           <View accessibilityRole="radiogroup" style={styles.row}>
             {(['normal', 'slow'] as const).map((rate) => (

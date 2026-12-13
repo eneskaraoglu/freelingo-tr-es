@@ -22,6 +22,7 @@ function isLearningTarget(typed: string, expected: string): boolean {
 // European Spanish (España) rules (SPEC Appendix B).
 export const es: LangModule = {
   code: 'es',
+  iso3: 'spa',
   locale: 'es',
   // Inverted question and exclamation marks are never required (owner decision).
   extraPunctuation: /[¿¡]/g,
