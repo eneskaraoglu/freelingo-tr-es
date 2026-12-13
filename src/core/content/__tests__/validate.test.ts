@@ -343,3 +343,26 @@ describe('validateCourse – language pair', () => {
     expect(errors[0]).toMatchObject({ rule: 'schema', file: 'course.json' });
   });
 });
+
+describe('validateCourse – grammar of the target language', () => {
+  it('rejects grammar written for another language than the course teaches', () => {
+    const { errors } = check((c) => {
+      (c.items.items[0] as Record<string, unknown>).grammar = { lang: 'es', kind: 'other' };
+    });
+    expect(errors).toEqual([expect.objectContaining({ rule: 'grammar', file: 'items.json', id: c0ItemId() })]);
+  });
+
+  it('reports the target language module’s errors and warnings on items', () => {
+    const files = validCourse() as Mutable;
+    files.course.toLang = 'es';
+    (files.items.items[0] as Record<string, unknown>).grammar = { lang: 'es', kind: 'verb', conj: 'ar', irregular: true };
+    (files.items.items[1] as Record<string, unknown>).pos = 'noun';
+    const result = validateCourse(files);
+    expect(result.errors).toEqual([expect.objectContaining({ rule: 'grammar', id: files.items.items[0]!.id })]);
+    expect(result.warnings).toContainEqual(expect.objectContaining({ rule: 'grammar', id: files.items.items[1]!.id }));
+  });
+});
+
+function c0ItemId() {
+  return validCourse().items.items[0]!.id;
+}

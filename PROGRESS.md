@@ -41,7 +41,7 @@ Phase 1 – language-pair abstraction.
 - [x] Normalization (¿ ¡, `es` locale), diacritic folding, `diacriticFallback` feedback
 - [x] Minimal pairs (accent option B) and strict typo rules (articles, al/del, gender/number/person endings)
 - [x] Special-character bar (á é í ó ú ñ ü ¿ ¡) for typed answers
-- [ ] `grammar` schema (noun/adjective/verb) + validators (regular conjugation, plural, agreement)
+- [x] `grammar` schema (noun/adjective/verb) + validators (regular conjugation, plural, agreement)
 - [ ] Targeted `feedback` on typeAnswer/wordBank/fillBlank
 
 ## Phase 3 – Speech
@@ -66,3 +66,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-13 – Phase 1 language-pair abstraction – `src/lang` modules (tr, en, es), languages taken from course.json and checked against the config, generic `toSource/toTarget` and `{target, source}`, `speakTarget`, i18n strings, generated bundled imports, no-hard-coded-language test, language-neutral SPEC.
 - 2026-12-13 – Phase 2 accents and typos – Spanish folding (missing accent = correct with note), 29 meaning-changing pairs graded as typos with Turkish notes, strict article/ending rules.
 - 2026-12-13 – Phase 2 special characters – keys for á é í ó ú ñ ü ¿ ¡ above typed Spanish answers and blanks, inserted at the cursor.
+- 2026-12-13 – Phase 2 grammar data – `grammar` on items (noun/adj/verb/other) checked against regular present tense, plural and agreement rules (rule `grammar`).

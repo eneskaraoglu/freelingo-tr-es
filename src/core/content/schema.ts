@@ -1,5 +1,6 @@
 import { z } from 'zod';
 
+import { GrammarSchema } from '../../lang/grammar';
 import { LANG_CODES } from '../../lang/types';
 
 // Single source of truth for the content format (SPEC §9.2). Counts and
@@ -48,6 +49,8 @@ const ItemSchema = z.strictObject({
   pos: z.string().optional(),
   cefr: Cefr,
   note: z.string().optional(),
+  // Grammar in the target language's terms (src/lang/<code>/grammarSchema.ts).
+  grammar: GrammarSchema.optional(),
   source: Source.optional(),
 });
 

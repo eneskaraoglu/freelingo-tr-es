@@ -62,7 +62,8 @@ Lesson    { id, unitId, order, kind: "learn" | "unitReview",
 Item      { id, text: string,            // target-language word or short phrase
             translations: string[],      // source language, first one is canonical
             variants?: string[],         // other accepted target spellings
-            pos?: string, cefr: string, note?: string }
+            pos?: string, cefr: string, note?: string,
+            grammar?: Grammar }          // target-language grammar (Appendix B)
 Exercise  { id, lessonId, type: ExerciseType,
             itemIds: string[],           // every item this exercise uses
             targetItemIds: string[],     // items it is designed to test
@@ -948,6 +949,9 @@ break:
 - *(rule `pair`)* `fromLang` and `toLang` differ, have a module in
   `src/lang`, and equal `sourceLang`/`targetLang` of
   `lang-pair.config.json` (app loader, `validate:content`, CI).
+- *(rule `grammar`)* an item's `grammar.lang` is the course's `toLang`, and
+  the target language's module checks the item (`validateItem`): errors
+  stop the build, warnings point at likely gaps (Appendix B).
 12. **Sheets** *(Phase 12 K1)*: every row has exactly `columns.length`
     cells; drill column indices are in range; `relatedUnitIds` and row
     `itemId`s exist; ids are unique and prefixed (rule 2); `order` values
@@ -1051,5 +1055,20 @@ This app's target language (`src/lang/es/`). Owner decisions of 2026-12-13
 - **Learning targets (never a typo):** articles (`el la los las un una unos
   unas`), `al`/`del`, the final vowel `-o`/`-a`/`-e` (gender, conjugation)
   and a final `-s`/`-n` (plural, conjugation).
+- **Grammar data (`items.json` → `grammar`, `src/lang/es/grammarSchema.ts`):**
+  - `noun`: `gender` (`m`/`f`/`mf`), `plural` with its article,
+    `irregularPlural`, `genderException` (el día, la mano).
+  - `adj`: `forms` {ms, fs, mp, fp}, `irregularForms`, `apocope` (buen).
+  - `verb`: `conj` (`ar`/`er`/`ir`), `irregular`, `stemChange`
+    (`e>ie`, `o>ue`, `e>i`, `u>ue`), `reflexive`, `present` (yo … ellos,
+    vosotros included).
+  - `other`; every kind may carry `regional.latam`.
+  - Checks (`validateEsItem`): a regular verb's `present` must equal the
+    rule (`habláis`, `coméis`, `vivís`); irregular and stem-changing verbs
+    need `present`; the article matches the gender (feminine nouns with a
+    stressed a- take `el`: el agua); a plural the rules cannot produce
+    (joven → jóvenes) needs `irregularPlural`; adjective forms follow
+    agreement or carry `irregularForms`. Warnings: a noun without grammar,
+    a gender against the ending without `genderException`.
 - **Typing help:** a bar of special characters (`á é í ó ú ñ ü ¿ ¡`) above
   typed answers.

@@ -1,3 +1,4 @@
+import { langModule } from '../../lang';
 import type { LangPair } from '../../lang/types';
 import { normalizeAnswer, wordsOf } from '../grading/normalize';
 import { answerRole } from '../grading/typeAnswer';
@@ -37,7 +38,8 @@ export type ContentRule =
   | 'dialogue'
   | 'reading'
   | 'sheet'
-  | 'pair';
+  | 'pair'
+  | 'grammar';
 
 export type ContentIssue = { rule: ContentRule; file: string; id?: string; message: string };
 export type ValidationResult = { errors: ContentIssue[]; warnings: ContentIssue[] };
@@ -201,6 +203,20 @@ export function validateCourse(
     }
   };
   items.items.forEach((i) => checkSource(i.source, 'items.json', i.id));
+
+  // Rule `grammar` – an item's grammar is written for the language the
+  // course teaches, and that language's module checks it (Appendix B).
+  const target = langModule(languages.target);
+  for (const item of items.items) {
+    if (item.grammar && item.grammar.lang !== languages.target) {
+      error('grammar', 'items.json', `grammar is for "${item.grammar.lang}", the course teaches "${languages.target}"`, item.id);
+      continue;
+    }
+    for (const issue of target.validateItem?.(item) ?? []) {
+      const entry = { rule: 'grammar' as const, file: 'items.json', id: item.id, message: issue.message };
+      (issue.severity === 'error' ? errors : warnings).push(entry);
+    }
+  }
   for (const { file, unit } of ordered) {
     for (const lesson of unit.lessons) lesson.exercises.forEach((e) => checkSource(e.source, file, e.id));
   }

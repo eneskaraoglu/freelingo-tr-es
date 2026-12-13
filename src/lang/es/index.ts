@@ -1,5 +1,6 @@
 import type { LangModule } from '../types';
 import { ES_MINIMAL_PAIRS } from './minimalPairs';
+import { validateEsItem } from './validateItem';
 
 const ARTICLES = new Set(['el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas', 'lo']);
 const GENDER_VOWELS = new Set(['o', 'a', 'e']);
@@ -30,4 +31,5 @@ export const es: LangModule = {
   specialChars: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
   minimalPairs: ES_MINIMAL_PAIRS,
   isLearningTarget,
+  validateItem: validateEsItem,
 };

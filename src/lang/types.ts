@@ -1,3 +1,5 @@
+import type { GrammarIssue, GrammarItem } from './grammar';
+
 // A language module holds everything the app needs to know about one
 // language, as a source (interface/explanations) or as a target (taught).
 // Core code never writes a language code itself: it asks the course which
@@ -37,6 +39,9 @@ export type LangModule = {
   // True when the difference between a typed and an expected word is a
   // learning target, so it is never forgiven as a typo (SPEC §6.4).
   isLearningTarget?: (typed: string, expected: string) => boolean;
+  // Checks an item of a course that teaches this language, including its
+  // `grammar` (SPEC §9.4 rule `grammar`).
+  validateItem?: (item: GrammarItem) => GrammarIssue[];
   // Words take suffixes (Turkish "iyiyim" = iyi + -yim): word hints may match
   // a stem at the start of a word (SPEC §6.6).
   suffixing?: boolean;
