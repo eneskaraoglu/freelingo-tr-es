@@ -7,7 +7,9 @@
 // ~/.gradle/gradle.properties could sign this app with another app's key.
 //
 // Without the file (e.g. on a contributor's machine) the release build is
-// left unsigned, which Google Play rejects; debug builds are unaffected.
+// left unsigned (app-release-unsigned.apk), which Google Play rejects; debug
+// builds are unaffected. The release signing config is only used when the
+// file exists: AGP fails the build on an empty one.
 const { withAppBuildGradle } = require('expo/config-plugins');
 
 const MARKER = '// freelingo: release signing from keystore.properties';
@@ -37,10 +39,10 @@ function addReleaseSigning(gradle) {
   let out = gradle.replace(/^android\s*\{/m, (m) => `${LOAD_PROPERTIES}\n${m}`);
   // ... add a release signing config next to the template's debug one ...
   out = out.replace(/signingConfigs\s*\{/, (m) => `${m}${SIGNING}`);
-  // ... and use it for release builds instead of the debug key.
+  // ... and use it for release builds instead of the debug key, or none.
   out = out.replace(
     /(buildTypes\s*\{[\s\S]*?release\s*\{[\s\S]*?)signingConfig\s+signingConfigs\.debug/,
-    '$1signingConfig signingConfigs.release',
+    '$1signingConfig releaseKeystoreFile.exists() ? signingConfigs.release : null',
   );
   return out;
 }

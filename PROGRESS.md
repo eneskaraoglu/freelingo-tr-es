@@ -69,3 +69,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-13 – Phase 2 grammar data – `grammar` on items (noun/adj/verb/other) checked against regular present tense, plural and agreement rules (rule `grammar`).
 - 2026-12-13 – Phase 2 targeted feedback – notes for known wrong answers on typeAnswer/wordBank/fillBlank, checked reachable (rule `feedback`); seed unit 1 answers "Ola".
 - 2026-12-13 – Phase 3 speech – es-ES voice chain and `ttsStatus`; missing-voice notice with a button to the TTS settings in listening exercises and Settings; spike checklist for the phone.
+- 2026-12-13 – Test APK – release left unsigned without keystore.properties (plugin fix), `npm run apk:test` signs it with the debug key; 1.0.0 (1) installed and launched on the LG V30.

@@ -43,7 +43,10 @@ that runs prebuild (e.g. PowerShell: `$env:ANDROID_HOME =
    `com.freelingo.tr.es` and that `MainActivity.kt` is under
    `android/app/src/main/java/com/freelingo/tr/es/`.
    Prebuild rewrites the `android` / `ios` scripts in `package.json`;
-   undo that with `git checkout package.json`.
+   undo that with `git checkout package.json` (commit your own
+   `package.json` changes first, or they are lost too).
+   After changing a config plugin, prebuild with `--clean`: the plugins
+   skip a `build.gradle` they have already changed.
 3. `cd android` then `gradlew.bat bundleRelease` (first build 10–20
    minutes, later ones faster).
 
@@ -72,6 +75,24 @@ that runs prebuild (e.g. PowerShell: `$env:ANDROID_HOME =
    Copy it to `release/freelingo-tr-es-<version>-<versionCode>.aab` (gitignored).
    Confirm the signer with `keytool -printcert -jarfile <aab>`: the SHA-256
    must be this app's upload key.
+
+## Test APK without the upload key
+
+Until this app has its own upload key (`keystore.properties`), phone tests
+use the release build signed with the standard Android debug key
+(`%USERPROFILE%\.android\debug.keystore`, well-known password). Such an APK
+must never go to Google Play.
+
+1. Prebuild as above (step 2), then `cd android` and `gradlew.bat assembleRelease`.
+   Without `keystore.properties` this leaves
+   `android/app/build/outputs/apk/release/app-release-unsigned.apk`.
+2. `npm run apk:test` signs a copy as
+   `release/freelingo-tr-es-<version>-<versionCode>-test.apk` (gitignored).
+3. `adb install -r release/freelingo-tr-es-<version>-<versionCode>-test.apk`.
+
+A phone with this test build cannot install the Play build over it
+(different signature): uninstall first, which deletes the learner's
+progress on that phone.
 
 ## Testing a release build on a phone
 

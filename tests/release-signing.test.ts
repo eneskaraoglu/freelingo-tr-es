@@ -34,9 +34,14 @@ describe('withReleaseSigning', () => {
   });
 
   it('signs release builds with the release config and keeps debug on the debug key', () => {
-    expect(out).toMatch(/release\s*\{\s*signingConfig signingConfigs\.release/);
+    expect(out).toMatch(/release\s*\{\s*signingConfig releaseKeystoreFile\.exists\(\) \? signingConfigs\.release : null/);
     expect(out).toMatch(/debug\s*\{\s*signingConfig signingConfigs\.debug/);
     expect(out).toMatch(/signingConfigs\s*\{\s*release\s*\{/);
+  });
+
+  it('leaves the release unsigned without keystore.properties (an empty signing config fails the build)', () => {
+    expect(out).toContain('signingConfig releaseKeystoreFile.exists() ? signingConfigs.release : null');
+    expect(out).not.toMatch(/release\s*\{\s*signingConfig signingConfigs\.debug/);
   });
 
   it('is idempotent across repeated prebuilds', () => {
