@@ -1,11 +1,13 @@
 import { useState } from 'react';
-import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
+import { useApp } from '../../../app/AppContext';
 import type { CourseExercise } from '../../../core/content/buildCourse';
-import { gradeTypeAnswer } from '../../../core/grading/typeAnswer';
+import { answerRole, gradeTypeAnswer } from '../../../core/grading/typeAnswer';
 import { t } from '../../strings';
-import { space, useTheme, useThemedStyles, type Palette } from '../../ui/theme';
+import { space, useThemedStyles, type Palette } from '../../ui/theme';
 import { PromptWithHints } from './PromptWithHints';
+import { TypedAnswerInput } from './TypedAnswerInput';
 import type { ExerciseDefinition, ExerciseProps } from './registry';
 
 type TypeAnswer = Extract<CourseExercise, { type: 'typeAnswer' }>;
@@ -13,7 +15,7 @@ type Answer = { text: string; usedHint: boolean };
 
 function TypeAnswerExercise({ exercise, onAnswer, locked }: ExerciseProps<TypeAnswer, Answer>) {
   const styles = useThemedStyles(makeStyles);
-  const colors = useTheme();
+  const { course } = useApp();
   const [text, setText] = useState('');
   const [usedHint, setUsedHint] = useState(false);
   const report = (value: string, hinted: boolean) =>
@@ -34,19 +36,15 @@ function TypeAnswerExercise({ exercise, onAnswer, locked }: ExerciseProps<TypeAn
           report(text, true);
         }}
       />
-      <TextInput
-        accessibilityLabel={t.lesson.typeHere}
-        placeholderTextColor={colors.muted}
-        placeholder={t.lesson.typeHere}
+      <TypedAnswerInput
+        lang={course.languages[answerRole(exercise.direction)]}
+        label={t.lesson.typeHere}
         value={text}
         editable={!locked}
         onChangeText={(value) => {
           setText(value);
           report(value, usedHint);
         }}
-        autoCorrect={false}
-        autoCapitalize="none"
-        spellCheck={false}
         multiline
         style={styles.input}
       />

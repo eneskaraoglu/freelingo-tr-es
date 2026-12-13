@@ -37,3 +37,13 @@ describe('Turkish and English normalization', () => {
     expect(normalizeAnswer("I don't know.", 'en')).toBe('i do not know');
   });
 });
+
+describe('special characters for typed answers', () => {
+  it('offers the Spanish letters and marks a keyboard may lack', () => {
+    expect(langModule('es').specialChars).toEqual(['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡']);
+  });
+
+  it('offers none where the course languages do not need them', () => {
+    expect(langModule('en').specialChars).toBeUndefined();
+  });
+});

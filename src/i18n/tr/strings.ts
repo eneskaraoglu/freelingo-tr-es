@@ -97,6 +97,7 @@ export const t = {
     typoFixed: (words: string) => `Düzeltilen: ${words}`,
     // The answer was typed without its language's marks (ş, á…).
     spelledWith: (lang: LangCode, answer: string) => `${languageNames[lang].spelledWith}: ${answer}`,
+    insertChar: (char: string) => `${char} ekle`,
     minimalPairTitle: 'Dikkat, aksan anlamı değiştirir:',
     minimalPair: (lang: LangCode, word: string) => minimalPairNotes[lang]?.[word] ?? word,
     report: 'Cevabım doğru olmalı',

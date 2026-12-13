@@ -1,13 +1,15 @@
 import { useState } from 'react';
-import { StyleSheet, Text, TextInput, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
+import { useApp } from '../../../app/AppContext';
 import type { CourseExercise } from '../../../core/content/buildCourse';
 import { filledSentence, gradeFillBlank } from '../../../core/grading/fillBlank';
 import { seededShuffle } from '../../../core/shuffle';
 import { t } from '../../strings';
 import { choiceStatus } from '../../../core/choiceStatus';
 import { ChoiceCard } from '../../ui/ChoiceCard';
-import { space, useTheme, useThemedStyles, type Palette } from '../../ui/theme';
+import { space, useThemedStyles, type Palette } from '../../ui/theme';
+import { TypedAnswerInput } from './TypedAnswerInput';
 import type { ExerciseDefinition, ExerciseProps } from './registry';
 
 type FillBlank = Extract<CourseExercise, { type: 'fillBlank' }>;
@@ -19,7 +21,7 @@ const BLANK = '____';
 // exercise has no choices. The chosen word is shown in the sentence.
 function FillBlankExercise({ exercise, answer, onAnswer, locked, outcome }: ExerciseProps<FillBlank, Answer>) {
   const styles = useThemedStyles(makeStyles);
-  const colors = useTheme();
+  const { course } = useApp();
   const [text, setText] = useState('');
   const choices = exercise.choices ? seededShuffle(exercise.choices, exercise.id) : null;
   const chosen = answer && 'choice' in answer ? answer.choice : null;
@@ -51,19 +53,15 @@ function FillBlankExercise({ exercise, answer, onAnswer, locked, outcome }: Exer
           ))}
         </View>
       ) : (
-        <TextInput
-          accessibilityLabel={t.lesson.fillBlankType}
-          placeholderTextColor={colors.muted}
-          placeholder={t.lesson.fillBlankType}
+        <TypedAnswerInput
+          lang={course.languages.target}
+          label={t.lesson.fillBlankType}
           value={text}
           editable={!locked}
           onChangeText={(value) => {
             setText(value);
             onAnswer(value.trim() ? { text: value } : null);
           }}
-          autoCorrect={false}
-          autoCapitalize="none"
-          spellCheck={false}
           style={styles.input}
         />
       )}

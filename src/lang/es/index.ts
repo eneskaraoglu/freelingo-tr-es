@@ -27,6 +27,7 @@ export const es: LangModule = {
   // A missing accent or ñ is accepted with an "accented spelling" note
   // (owner decision, option B), unless it makes another word (minimalPairs).
   fold: { letters: /[áéíóúüñ]/g, map: { á: 'a', é: 'e', í: 'i', ó: 'o', ú: 'u', ü: 'u', ñ: 'n' } },
+  specialChars: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
   minimalPairs: ES_MINIMAL_PAIRS,
   isLearningTarget,
 };

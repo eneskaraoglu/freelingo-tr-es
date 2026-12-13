@@ -25,6 +25,9 @@ export type LangModule = {
   // Letters a learner may type without their marks (Turkish ş → s): accepted
   // with a "spelled with" note (SPEC §6.4).
   fold?: { letters: RegExp; map: Readonly<Record<string, string>> };
+  // Characters a learner's keyboard may lack, offered as keys above typed
+  // answers in this language (SPEC Appendix B).
+  specialChars?: readonly string[];
   // Words that differ only in their marks but mean something else
   // (Spanish tú/tu, año/ano): typing one for the other is graded
   // `correctWithTypo` with an explanation, not `correct` (SPEC Appendix B).
