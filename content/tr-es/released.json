@@ -1,1 +1,21 @@
-{ "releases": [] }
+{
+  "releases": [
+    {
+      "version": "1.0.0",
+      "versionCode": 1,
+      "date": "2026-12-19",
+      "schemaVersion": 4,
+      "lessonIds": [
+        "tr-es.u01.l01"
+      ],
+      "items": {
+        "item.hola": "hola",
+        "item.adios": "adiós",
+        "item.si": "sí",
+        "item.no": "no",
+        "item.gracias": "gracias",
+        "item.por_favor": "por favor"
+      }
+    }
+  ]
+}

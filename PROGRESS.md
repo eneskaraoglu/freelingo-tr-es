@@ -58,9 +58,9 @@ Phase 1 – language-pair abstraction.
 
 ## Phase 5 – Brand and release
 - [x] Icon, splash and feature graphic (two-flag icon shared by every Freelingo app, `store/brand.json`, `npm run store:graphics`)
-- [ ] Store listing (tr-TR) for "Freelingo: İspanyolca Öğren"
-- [ ] Privacy policy page; link in config
-- [ ] New upload key; prebuild check of `com.freelingo.tr.es`; Maestro smoke; AAB 1.0.0 (versionCode 1)
+- [x] Store listing (tr-TR, en-US) for "Freelingo: İspanyolca Öğren" (only what the app has today; screenshots open)
+- [x] Privacy policy page; link in config
+- [ ] New upload key; prebuild check of `com.freelingo.tr.es`; Maestro smoke; AAB 1.0.0 (versionCode 1) (key, prebuild and AAB done 2026-12-19; Maestro smoke on the phone open)
 - [ ] Publish the GitHub repo (owner approval), enable secret scanning and push protection
 
 ## Log
@@ -73,3 +73,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-13 – Phase 3 speech – es-ES voice chain and `ttsStatus`; missing-voice notice with a button to the TTS settings in listening exercises and Settings; spike checklist for the phone.
 - 2026-12-13 – Test APK – release left unsigned without keystore.properties (plugin fix), `npm run apk:test` signs it with the debug key; 1.0.0 (1) installed and launched on the LG V30.
 - 2026-12-19 – Two-flag icon – owner standardised the icon of all five Freelingo apps: same mark, blue `#1A6FD8` (`brandColor` was red `#C8102E`, which only showed on the splash), launcher name "Freelingo" (was "Freelingo ES"), and the Turkish flag (small, behind) and Spanish flag (large, in front; civil flag, no coat of arms) at the bubble's bottom right. Shared files `store/graphics/{flags,build}.ts`, `store/render-graphics.ts` and `store/__tests__/graphics.test.ts` (same as `tr -> de`) build the sources from `store/brand.json`; the feature graphic said "İngilizce" and now says "Kısa derslerle İspanyolca öğren". 14 tests.
+- 2026-12-19 – First upload prepared – owner asked to prepare the first Google Play upload with an AAB although the course is still small (it freezes today's lesson and item IDs). Upload key `freelingo-tr-es-upload` (PKCS12, RSA 2048, CN=Freelingo tr-es, SHA-256 03:FD:47:…:43:C9) created in D:/CODE-BASE/MOBIL/freelingo-signing next to the other Freelingo keys, random password never printed, README without the password there; its path and password are in the gitignored `keystore.properties` (this app never reads global Gradle properties). Privacy policy page published on the site repo (eneskaraoglu.github.io/freelingo-tr-es/privacy/). `content:release` recorded 1.0.0 (1), then prebuild and `bundleRelease assembleRelease` signed with the new key (checked); `release/freelingo-tr-es-1.0.0-1.aab` and `.apk`. Still open: phone screenshots and smoke test (phone not connected), creating the app in Play Console and the upload (owner; no browser or Play API access here).
