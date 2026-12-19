@@ -1,4 +1,4 @@
-# Freelingo ES – Spanish for Turkish speakers (`tr -> es`)
+# Freelingo – Spanish for Turkish speakers (`tr -> es`)
 
 A free, offline-first mobile app that teaches **European Spanish** (CEFR
 Basic + A1) to Turkish speakers with short lessons, spaced repetition (FSRS)

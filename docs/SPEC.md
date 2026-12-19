@@ -9,7 +9,7 @@
 > this app). History notes ("decided 2026-10-18 …") describe the reference
 > app; the owner decisions in `PROGRESS.md` override them where they differ.
 
-This app is **Freelingo ES** (`tr -> es`). Its package name, Expo slug,
+This app is **Freelingo** for `tr -> es` (store title "Freelingo: İspanyolca Öğren"). Its package name, Expo slug,
 database file and other identity values are in `lang-pair.config.json`
 (package `com.freelingo.tr.es`).
 

@@ -1,4 +1,4 @@
-# Releasing Freelingo ES on Google Play
+# Releasing Freelingo (`tr -> es`) on Google Play
 
 Owner account: personal Google Play developer account. Tasks: PROGRESS.md
 Phase 5. This guide was adapted from the reference app (`tr -> en`); steps
@@ -9,7 +9,7 @@ the first upload.
 
 | | |
 |---|---|
-| App name | Freelingo ES (store title: "Freelingo: İspanyolca Öğren" / "Freelingo: Learn Spanish") |
+| App name | Freelingo (store title: "Freelingo: İspanyolca Öğren" / "Freelingo: Learn Spanish") |
 | Package (application ID) | `com.freelingo.tr.es` – permanent after the first upload |
 | Version | 1.0.0 (versionCode 1) for the first upload; versionCode is raised for every upload |
 | Default language | Turkish (tr-TR); English (en-US) listing too |
@@ -26,7 +26,7 @@ in `store/`.
 
 ## 2. Play Console steps (owner)
 
-1. **Create app:** App name "Freelingo ES", default language Turkish, App,
+1. **Create app:** App name "Freelingo: İspanyolca Öğren", default language Turkish, App,
    Free. Accept the declarations.
 2. **Set up your app → App content** – answers below (§3).
 3. **Store presence → Main store listing:** paste the texts from
@@ -64,10 +64,10 @@ phone (the LG V30 runs Android 9).
 
 ## 4. Tester guide (Turkish, for the closed test)
 
-> **Freelingo ES kapalı testine hoş geldin!**
+> **Freelingo: İspanyolca Öğren kapalı testine hoş geldin!**
 > 1. Sana gönderilen bağlantıyı Android telefonunda aç ve "Test kullanıcısı
 >    ol" düğmesine bas.
-> 2. Google Play'den Freelingo ES'i yükle.
+> 2. Google Play'den Freelingo: İspanyolca Öğren uygulamasını yükle.
 > 3. **14 gün boyunca testten ayrılma** (uygulamayı silsen bile test
 >    listesinde kal). Mümkünse her gün kısa bir ders yap.
 > 4. Bir hata görürsen ekran görüntüsüyle bize yaz.

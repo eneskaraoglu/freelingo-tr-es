@@ -10,7 +10,8 @@ Phase 1 – language-pair abstraction.
 ## Owner decisions (2026-12-13)
 - Pair `tr -> es`, package `com.freelingo.tr.es`, TTS locale `es-ES`, first scope Basic + A1.
 - Variant: European Spanish (España); `vosotros` is taught; Latin American forms only as notes.
-- App name "Freelingo ES"; Play title "Freelingo: İspanyolca Öğren".
+- App name "Freelingo" (was "Freelingo ES"; owner, 2026-12-19: one launcher name for every Freelingo app); Play title "Freelingo: İspanyolca Öğren".
+- Icon (owner, 2026-12-19): the mark shared by every Freelingo app on blue `#1A6FD8`, with the Turkish flag (small, behind) and the Spanish flag (large, in front) at the bubble's bottom right.
 - Licenses: code Apache-2.0, content CC BY-SA 4.0, brand excluded (TRADEMARKS.md).
 - No Firebase, ads or in-app purchases.
 - Accent grading, option B: a missing accent counts as correct with a
@@ -56,7 +57,8 @@ Phase 1 – language-pair abstraction.
 - [ ] Content review checklist for European Spanish
 
 ## Phase 5 – Brand and release
-- [ ] Icon, splash and feature graphic for "Freelingo ES"; store listing (tr-TR)
+- [x] Icon, splash and feature graphic (two-flag icon shared by every Freelingo app, `store/brand.json`, `npm run store:graphics`)
+- [ ] Store listing (tr-TR) for "Freelingo: İspanyolca Öğren"
 - [ ] Privacy policy page; link in config
 - [ ] New upload key; prebuild check of `com.freelingo.tr.es`; Maestro smoke; AAB 1.0.0 (versionCode 1)
 - [ ] Publish the GitHub repo (owner approval), enable secret scanning and push protection
@@ -70,3 +72,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-13 – Phase 2 targeted feedback – notes for known wrong answers on typeAnswer/wordBank/fillBlank, checked reachable (rule `feedback`); seed unit 1 answers "Ola".
 - 2026-12-13 – Phase 3 speech – es-ES voice chain and `ttsStatus`; missing-voice notice with a button to the TTS settings in listening exercises and Settings; spike checklist for the phone.
 - 2026-12-13 – Test APK – release left unsigned without keystore.properties (plugin fix), `npm run apk:test` signs it with the debug key; 1.0.0 (1) installed and launched on the LG V30.
+- 2026-12-19 – Two-flag icon – owner standardised the icon of all five Freelingo apps: same mark, blue `#1A6FD8` (`brandColor` was red `#C8102E`, which only showed on the splash), launcher name "Freelingo" (was "Freelingo ES"), and the Turkish flag (small, behind) and Spanish flag (large, in front; civil flag, no coat of arms) at the bubble's bottom right. Shared files `store/graphics/{flags,build}.ts`, `store/render-graphics.ts` and `store/__tests__/graphics.test.ts` (same as `tr -> de`) build the sources from `store/brand.json`; the feature graphic said "İngilizce" and now says "Kısa derslerle İspanyolca öğren". 14 tests.

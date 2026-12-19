@@ -1,4 +1,4 @@
-# Freelingo ES – Google Play store listing
+# Freelingo (`tr -> es`) – Google Play store listing
 
 Draft. Texts are written in Phase 5 (PROGRESS.md); check lengths with
 `npx tsx store/check-listing.ts`. The reference app's English-course listing

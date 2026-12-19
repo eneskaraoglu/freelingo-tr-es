@@ -7,7 +7,7 @@ the Freelingo brand.** Apache-2.0 §6 explicitly excludes trademarks.
 The following are brand assets of the project owner and are *not*
 licensed for reuse:
 
-- the name **"Freelingo"** and app names derived from it (e.g. "Freelingo ES"),
+- the name **"Freelingo"** and app names derived from it (e.g. "Freelingo: İspanyolca Öğren"),
 - the logo and app icons (`assets/icon.png`, `assets/android-icon-*.png`,
   `assets/splash-icon.png`, `assets/favicon.png`, `store/graphics/*.svg`,
   `store/icon-512.png`),
