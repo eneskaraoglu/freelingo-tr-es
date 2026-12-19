@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { AccessibilityInfo, Animated, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import type { GradeOutcome } from '../../core/grading/types';
+import { AudioButton } from '../audio/AudioButton';
 import { t } from '../strings';
 import { Button } from '../ui/Button';
 import { useEnterMotion } from '../ui/motion';
@@ -9,14 +10,17 @@ import { space, useThemedStyles, type Palette, useTheme } from '../ui/theme';
 
 // Shown after Check (SPEC §6.5). Right/wrong is said in words and an icon,
 // never by colour alone (§8.9). `onReport` is given for typed answers only.
+// `spoken` is a target-language answer with a play button next to it (§8.4).
 export function FeedbackPanel({
   outcome,
   note,
+  spoken,
   onContinue,
   onReport,
 }: {
   outcome: GradeOutcome;
   note?: string;
+  spoken?: string | null;
   onContinue: () => void;
   onReport?: () => Promise<void>;
 }) {
@@ -53,10 +57,17 @@ export function FeedbackPanel({
         <Text style={[styles.icon, { color: accent }]}>{icon}</Text>
         <Text style={styles.title}>{title}</Text>
       </View>
-      {outcome.diacriticFallback && outcome.correctAnswer ? (
-        <Text style={styles.text}>{t.lesson.spelledWith(outcome.diacriticFallback, outcome.fixedAnswer ?? outcome.correctAnswer)}</Text>
-      ) : outcome.correctAnswer ? (
-        <Text style={styles.text}>{t.lesson.correctAnswer(outcome.correctAnswer)}</Text>
+      {outcome.correctAnswer || spoken ? (
+        <View style={styles.answerRow}>
+          <Text style={[styles.text, styles.answer]}>
+            {outcome.diacriticFallback && outcome.correctAnswer
+              ? t.lesson.spelledWith(outcome.diacriticFallback, outcome.fixedAnswer ?? outcome.correctAnswer)
+              : outcome.correctAnswer
+                ? t.lesson.correctAnswer(outcome.correctAnswer)
+                : spoken}
+          </Text>
+          {spoken ? <AudioButton text={spoken} label={t.guidebook.play(spoken)} /> : null}
+        </View>
       ) : null}
       {outcome.typoWords?.length ? (
         <Text style={styles.text}>
@@ -103,6 +114,8 @@ const makeStyles = (colors: Palette) =>
   icon: { fontSize: 24, fontWeight: '700' },
   title: { fontSize: 20, fontWeight: '700', color: colors.text, flexShrink: 1 },
   text: { fontSize: 17, color: colors.text },
+  answerRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
+  answer: { flexShrink: 1 },
   bold: { fontWeight: '700' },
   muted: { fontSize: 15, color: colors.muted },
   link: { fontSize: 16, color: colors.primary },

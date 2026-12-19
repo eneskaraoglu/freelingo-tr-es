@@ -15,6 +15,7 @@ import {
   wrongItemIds,
   type Session,
 } from '../../core/lesson/session';
+import { targetAnswer } from '../../core/lesson/spokenAnswer';
 import type { MemoryState } from '../../core/types';
 import { soundFor } from '../../core/feedbackSound';
 import { useSounds } from '../audio/sounds';
@@ -230,6 +231,7 @@ export function SessionPlayer({
         <FeedbackPanel
           outcome={outcome}
           note={exercise.note}
+          spoken={targetAnswer(exercise)}
           onContinue={next}
           onReport={exercise.type === 'typeAnswer' ? report : undefined}
         />

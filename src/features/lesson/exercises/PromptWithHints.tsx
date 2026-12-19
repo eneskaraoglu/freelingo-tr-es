@@ -3,13 +3,15 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { useApp } from '../../../app/AppContext';
 import { hintFor, promptWords } from '../../../core/grading/hints';
+import { AudioButton } from '../../audio/AudioButton';
 import { t } from '../../strings';
 import { space, useThemedStyles, type Palette } from '../../ui/theme';
 
 const stripPunctuation = (w: string) => w.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '');
 
 // A prompt whose words can be tapped for a free translation (SPEC §6.6).
-// `onHint` fires the first time a hint is shown.
+// `onHint` fires the first time a hint is shown. A target-language prompt
+// has a play button (SPEC §8.4).
 export function PromptWithHints({
   prompt,
   direction,
@@ -49,6 +51,7 @@ export function PromptWithHints({
             <Text style={styles.word}>{word}</Text>
           </Pressable>
         ))}
+        {direction === 'toSource' && <AudioButton text={prompt} label={t.guidebook.play(prompt)} />}
       </View>
       {hint && <Text style={styles.hint}>{hint}</Text>}
     </View>
@@ -58,7 +61,7 @@ export function PromptWithHints({
 const makeStyles = (colors: Palette) =>
   StyleSheet.create({
   container: { gap: space.sm },
-  prompt: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  prompt: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: space.sm },
   word: {
     fontSize: 24,
     fontWeight: '600',
