@@ -2,12 +2,28 @@
 // (SPEC Appendix B). Anything a rule here cannot produce must be marked as
 // irregular in the content, so a person has looked at it.
 
+export const ARTICLE_GENDER: Record<string, 'm' | 'f'> = { el: 'm', un: 'm', la: 'f', una: 'f' };
+const PLURAL_ARTICLES = new Set(['los', 'las', 'unos', 'unas']);
+
+// "la casa" → { article: "la", word: "casa" }; text without a singular
+// article stays whole.
+export function splitArticle(text: string): { article: string | null; word: string } {
+  const [first, ...rest] = text.split(' ');
+  return first && first in ARTICLE_GENDER && rest.length > 0 ? { article: first, word: rest.join(' ') } : { article: null, word: text };
+}
+
+// "las casas" → "casas".
+export function dropPluralArticle(text: string): string {
+  const [first, ...rest] = text.split(' ');
+  return first && PLURAL_ARTICLES.has(first) && rest.length > 0 ? rest.join(' ') : text;
+}
+
 const PERSON_ENDINGS = {
   ar: ['o', 'as', 'a', 'amos', 'áis', 'an'],
   er: ['o', 'es', 'e', 'emos', 'éis', 'en'],
   ir: ['o', 'es', 'e', 'imos', 'ís', 'en'],
 } as const;
-const REFLEXIVE = ['me', 'te', 'se', 'nos', 'os', 'se'] as const;
+export const REFLEXIVE = ['me', 'te', 'se', 'nos', 'os', 'se'] as const;
 export const PERSONS = ['yo', 'tú', 'él', 'nosotros', 'vosotros', 'ellos'] as const;
 
 export type StemChange = 'e>ie' | 'o>ue' | 'e>i' | 'u>ue';

@@ -34,3 +34,28 @@ describe('hintFor (SPEC §6.6)', () => {
     expect(hintFor('Ali', 'toTarget', items, FIXTURE_LANGUAGES)).toBeNull();
   });
 });
+
+describe('hintFor with word forms (curriculum §8.1)', () => {
+  const languages = { source: 'tr', target: 'es' } as const;
+  const es: ContentItem[] = [
+    {
+      id: 'item.ser',
+      text: 'ser',
+      translations: ['olmak'],
+      pos: 'verb',
+      cefr: 'preA1',
+      grammar: { lang: 'es', kind: 'verb', conj: 'er', irregular: true, present: ['soy', 'eres', 'es', 'somos', 'sois', 'son'] },
+    },
+    { id: 'item.casa', text: 'la casa', translations: ['ev'], pos: 'noun', cefr: 'preA1', grammar: { lang: 'es', kind: 'noun', gender: 'f', plural: 'las casas' } },
+  ];
+
+  it('translates a verb form, a noun without its article and a plural', () => {
+    expect(hintFor('Sois', 'toSource', es, languages)).toBe('olmak');
+    expect(hintFor('casa.', 'toSource', es, languages)).toBe('ev');
+    expect(hintFor('casas', 'toSource', es, languages)).toBe('ev');
+  });
+
+  it('still translates the word as written in the item', () => {
+    expect(hintFor('ser', 'toSource', es, languages)).toBe('olmak');
+  });
+});

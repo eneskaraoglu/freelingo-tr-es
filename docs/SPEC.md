@@ -391,7 +391,10 @@ number of words.
   generator writes.
 - Implementation: `src/core/grading/typeAnswer.ts`. "A different valid word
   in the course" means any word of any item's `text` (target) or
-  `translations` (source). The diacritic fallback and one typo can apply
+  `translations` (source), and every form the target language's module
+  lists for an item (`wordForms`; Spanish: the noun without its article,
+  the plural, verb and adjective forms, so *habla* is never a typo of
+  *hablo*). The diacritic fallback and one typo can apply
   together (`teşekkürler` typed as `tesekurler` → correct with typo).
 
 ### 6.5 Feedback
@@ -419,7 +422,9 @@ number of words.
 
 ### 6.6 Hints
 Tapping a word in the prompt shows its translation from the item list. It
-is free and unlimited, and it sets `usedHint` → rating Hard (§3.3).
+is free and unlimited, and it sets `usedHint` → rating Hard (§3.3). In a
+target-language prompt every form of a word gets the hint (`wordForms`:
+*soy*, *casas* and *casa* in *la casa* show the item's translation).
 
 ### 6.7 Order inside a learn lesson
 New items appear first in recognition types (`selectMeaning`,

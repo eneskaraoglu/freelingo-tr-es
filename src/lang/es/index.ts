@@ -1,6 +1,7 @@
 import type { LangModule } from '../types';
 import { ES_MINIMAL_PAIRS } from './minimalPairs';
 import { validateEsItem } from './validateItem';
+import { esWordForms } from './wordForms';
 
 const ARTICLES = new Set(['el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas', 'lo']);
 const GENDER_VOWELS = new Set(['o', 'a', 'e']);
@@ -33,4 +34,5 @@ export const es: LangModule = {
   minimalPairs: ES_MINIMAL_PAIRS,
   isLearningTarget,
   validateItem: validateEsItem,
+  wordForms: esWordForms,
 };

@@ -1,17 +1,11 @@
 import type { GrammarIssue, GrammarItem } from '../grammar';
-import { adjectiveForms, PERSONS, pluralCandidates, presentOf } from './morphology';
+import { adjectiveForms, ARTICLE_GENDER, PERSONS, pluralCandidates, presentOf, splitArticle } from './morphology';
 
-const ARTICLE_GENDER: Record<string, 'm' | 'f'> = { el: 'm', un: 'm', la: 'f', una: 'f' };
 // The plural article follows the gender, not the singular article (el agua → las aguas).
 const pluralArticle = (article: string, gender: 'm' | 'f' | 'mf') => {
   const g = gender === 'mf' ? ARTICLE_GENDER[article] : gender;
   const definite = article === 'el' || article === 'la';
   return definite ? (g === 'f' ? 'las' : 'los') : g === 'f' ? 'unas' : 'unos';
-};
-
-const splitArticle = (text: string) => {
-  const [first, ...rest] = text.split(' ');
-  return first && first in ARTICLE_GENDER && rest.length > 0 ? { article: first, word: rest.join(' ') } : { article: null, word: text };
 };
 
 // Checks the Spanish grammar of one item against the regular rules (SPEC

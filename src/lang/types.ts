@@ -44,6 +44,10 @@ export type LangModule = {
   // Checks an item of a course that teaches this language, including its
   // `grammar` (SPEC §9.4 rule `grammar`).
   validateItem?: (item: GrammarItem) => GrammarIssue[];
+  // Every written form of an item of a course that teaches this language
+  // (Spanish: the noun without its article, the plural, verb and adjective
+  // forms), so each counts as a course word and gets a hint (SPEC §6.4, §6.6).
+  wordForms?: (item: GrammarItem) => string[];
   // Words take suffixes (Turkish "iyiyim" = iyi + -yim): word hints may match
   // a stem at the start of a word (SPEC §6.6).
   suffixing?: boolean;
