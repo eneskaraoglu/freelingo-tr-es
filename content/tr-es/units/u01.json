@@ -3,8 +3,8 @@
   "sectionId": "tr-es.s1",
   "order": 1,
   "title": "¡Hola!",
-  "canDo": "Selam verip vedalaşabilir, evet ya da hayır diyebilir ve teşekkür edebilirim.",
-  "guidebook": "## Selamlaşma\n\n- **hola** = merhaba, selam\n- **adiós** = hoşça kal, güle güle\n- **sí** = evet, **no** = hayır\n- **gracias** = teşekkürler, **por favor** = lütfen\n\n## Ters işaretler: ¡ ve ¿\n\nİspanyolcada ünlem ve soru cümleleri başta ters bir işaretle açılır: **¡Hola!**, **¿Sí?** Böylece cümlenin ünlem mi soru mu olduğunu okumaya başlarken anlarsın. Cevap yazarken bu işaretleri koymasan da cevabın kabul edilir.\n\n## Aksan anlamı değiştirebilir\n\n**sí** (evet) ile **si** (eğer) farklı kelimelerdir. Harfin üstündeki çizgiye (tilde) dikkat et.\n\n## Türkçe konuşanlar için kolaylık\n\nİspanyolcada harfler çoğunlukla Türkçedeki gibi, yazıldığı gibi okunur. İki fark:\n\n- **h** okunmaz: *hola* = \"ola\".\n- İspanya'da **ce** ve **ci** hecelerindeki **c**, dil ucu ön dişlerin arasındayken söylenir (İngilizce *think* kelimesindeki ses): *gracias* ≈ \"grathias\".",
+  "canDo": "Selam verip vedalaşabilir, hal hatır sorabilir, kendimi tanıtabilir ve teşekkür edebilirim.",
+  "guidebook": "## Selamlaşma\n\n- **hola** = merhaba, selam\n- **adiós** = hoşça kal, güle güle\n- **hasta luego** = görüşürüz, **hasta mañana** = yarın görüşürüz\n- **sí** = evet, **no** = hayır\n- **gracias** = teşekkürler; cevabı **de nada** = rica ederim\n- **por favor** = lütfen, **perdón** = pardon, özür dilerim\n\n## Günün saatine göre selam\n\n- **buenos días** = günaydın: sabahtan öğle yemeğine kadar\n- **buenas tardes** = iyi günler: öğle yemeğinden hava kararana kadar\n- **buenas noches** = iyi akşamlar, iyi geceler: hava karardıktan sonra, hem selam verirken hem vedalaşırken\n\nİspanya'da öğle yemeği geç yenir (14.00 gibi); o saate kadar *buenos días* denir.\n\n## Nasılsın?\n\n- **¿Qué tal?** = Nasılsın? Ne haber?\n- **muy bien** = çok iyi, **bien** = iyi, **regular** = idare eder, **mal** = kötü\n- **¿Y tú?** = Ya sen?\n- **También bien.** = Ben de iyiyim.\n\nKısa bir konuşma:\n\n- *Hola, ¿qué tal?*\n- *Muy bien, gracias. ¿Y tú?*\n- *También bien.*\n\n## Tanışma\n\n- **¿Cómo te llamas?** = Adın ne?\n- **Me llamo Elif.** = Adım Elif.\n- **Encantado** (erkek söyler) / **Encantada** (kadın söyler) = Memnun oldum.\n- **Mucho gusto.** = Çok memnun oldum. Kadın da erkek de aynı şekilde söyler.\n\n## Sen mi, siz mi: tú ve usted\n\n- **tú** = sen: arkadaşlar, aile, yaşıtlar\n- **usted** = siz: yaşlılar, resmî durumlar, saygı göstermek istediğin kişiler\n\nBu yüzden bir arkadaşa **¿Y tú?**, yaşlı birine ya da resmî bir ortamda **¿Y usted?** denir. İspanya'da *tú* çok yaygındır; yaşıtınla ya da genç biriyle konuşurken çoğu zaman *tú* kullanılır.\n\n**señor** (bey) ve **señora** (hanım) hitap sözleridir ve soyaddan önce gelir: *señor García*, *señora García*.\n\n## Ters işaretler: ¡ ve ¿\n\nİspanyolcada ünlem ve soru cümleleri başta ters bir işaretle açılır: **¡Hola!**, **¿Qué tal?** Böylece cümlenin ünlem mi soru mu olduğunu okumaya başlarken anlarsın. Cevap yazarken bu işaretleri koymasan da cevabın kabul edilir.\n\n## Aksan anlamı değiştirebilir\n\n**sí** (evet) ile **si** (eğer), **tú** (sen) ile **tu** (senin) farklı kelimelerdir. Harfin üstündeki çizgiye (tilde) dikkat et. Çizgiyi yazmasan da cevabın kabul edilir, ama doğru yazılışı sana gösterilir.\n\n## Türkçe konuşanlar için dikkat\n\nİspanyolcada harfler çoğunlukla Türkçedeki gibi, yazıldığı gibi okunur. Bu ünitedeki farklar:\n\n- **h** okunmaz: *hola* = \"ola\", *hasta* = \"asta\".\n- **ñ** \"ny\" gibi okunur: *mañana* = \"manyana\", *señor* = \"senyor\".\n- **ll** \"y\" gibi okunur: *me llamo* = \"me yamo\".\n- **qu** \"k\" gibi okunur: *qué* = \"ke\".\n- **ch** Türkçedeki \"ç\" sesidir: *mucho* = \"muço\", *noches* = \"noçes\".\n- İspanya'da **ce** ve **ci** hecelerindeki **c**, dil ucu ön dişlerin arasındayken söylenir (İngilizce *think* kelimesindeki ses): *gracias* ≈ \"grathias\".\n- **buenos** días ama **buenas** tardes, **buenas** noches: *día* eril, *tarde* ve *noche* dişil kelimelerdir. Eril ve dişil kelimeleri 4. ünitede öğreneceksin.\n- **encantado / encantada** konuşan kişiye göre değişir, karşındaki kişiye göre değil.",
   "lessons": [
     {
       "id": "tr-es.u01.l01",
@@ -28,6 +28,136 @@
         { "id": "tr-es.u01.l01.e09", "type": "speak", "itemIds": ["item.no", "item.gracias"], "targetItemIds": ["item.gracias"], "text": "No, gracias.", "translation": "Hayır, teşekkürler." },
         { "id": "tr-es.u01.l01.e10", "type": "typeAnswer", "itemIds": ["item.hola"], "targetItemIds": ["item.hola"], "direction": "toTarget", "prompt": "Merhaba!", "answers": ["¡Hola!"], "feedback": [{ "answer": "Ola", "note": "Hola h ile yazılır ama h okunmaz. (ola = dalga)" }] },
         { "id": "tr-es.u01.l01.e11", "type": "typeAnswer", "itemIds": ["item.adios"], "targetItemIds": ["item.adios"], "direction": "toSource", "prompt": "adiós", "answers": ["hoşça kal", "güle güle", "hoşçakal"] }
+      ]
+    },
+    {
+      "id": "tr-es.u01.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.buenos_dias", "item.buenas_tardes", "item.buenas_noches", "item.hasta_luego", "item.hasta_manyana", "item.de_nada", "item.perdon"],
+      "exercises": [
+        { "id": "tr-es.u01.l02.e01", "type": "selectMeaning", "itemIds": ["item.buenos_dias"], "targetItemIds": ["item.buenos_dias"], "direction": "toSource", "prompt": "buenos días", "choices": ["günaydın", "iyi geceler", "hoşça kal"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l02.e02", "type": "selectMeaning", "itemIds": ["item.buenas_noches"], "targetItemIds": ["item.buenas_noches"], "direction": "toSource", "prompt": "buenas noches", "choices": ["günaydın", "lütfen", "iyi geceler"], "answerIndex": 2 },
+        { "id": "tr-es.u01.l02.e03", "type": "matchPairs", "itemIds": ["item.buenos_dias", "item.buenas_tardes", "item.buenas_noches", "item.hola", "item.adios"], "targetItemIds": ["item.buenos_dias", "item.buenas_tardes", "item.buenas_noches"], "pairs": [
+          { "itemId": "item.buenos_dias", "target": "buenos días", "source": "günaydın" },
+          { "itemId": "item.buenas_tardes", "target": "buenas tardes", "source": "iyi günler" },
+          { "itemId": "item.buenas_noches", "target": "buenas noches", "source": "iyi geceler" },
+          { "itemId": "item.hola", "target": "hola", "source": "merhaba" },
+          { "itemId": "item.adios", "target": "adiós", "source": "hoşça kal" }
+        ] },
+        { "id": "tr-es.u01.l02.e04", "type": "selectMeaning", "itemIds": ["item.hasta_luego"], "targetItemIds": ["item.hasta_luego"], "direction": "toSource", "prompt": "hasta luego", "choices": ["görüşürüz", "rica ederim", "lütfen"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l02.e05", "type": "selectMeaning", "itemIds": ["item.perdon"], "targetItemIds": ["item.perdon"], "direction": "toSource", "prompt": "perdón", "choices": ["teşekkürler", "pardon", "evet"], "answerIndex": 1 },
+        { "id": "tr-es.u01.l02.e06", "type": "matchPairs", "itemIds": ["item.hasta_luego", "item.hasta_manyana", "item.de_nada", "item.perdon", "item.gracias"], "targetItemIds": ["item.hasta_luego", "item.hasta_manyana", "item.de_nada", "item.perdon"], "pairs": [
+          { "itemId": "item.hasta_luego", "target": "hasta luego", "source": "görüşürüz" },
+          { "itemId": "item.hasta_manyana", "target": "hasta mañana", "source": "yarın görüşürüz" },
+          { "itemId": "item.de_nada", "target": "de nada", "source": "rica ederim" },
+          { "itemId": "item.perdon", "target": "perdón", "source": "pardon" },
+          { "itemId": "item.gracias", "target": "gracias", "source": "teşekkürler" }
+        ] },
+        { "id": "tr-es.u01.l02.e07", "type": "wordBank", "itemIds": ["item.hola", "item.buenos_dias"], "targetItemIds": ["item.buenos_dias"], "direction": "toTarget", "prompt": "Merhaba, günaydın.", "answer": "Hola, buenos días.", "distractors": ["buenas", "noches", "adiós"], "feedback": [{ "answer": "Hola, buenas días.", "note": "día eril bir kelimedir: buenos días. buenas dişil kelimelerle gelir: buenas tardes, buenas noches." }] },
+        { "id": "tr-es.u01.l02.e08", "type": "wordBank", "itemIds": ["item.adios", "item.hasta_manyana"], "targetItemIds": ["item.hasta_manyana"], "direction": "toTarget", "prompt": "Hoşça kal, yarın görüşürüz.", "answer": "Adiós, hasta mañana.", "distractors": ["luego", "hola", "noches"], "feedback": [{ "answer": "Adiós, hasta luego.", "note": "hasta luego = görüşürüz. Yarın görüşürüz = hasta mañana." }] },
+        { "id": "tr-es.u01.l02.e09", "type": "listenTap", "itemIds": ["item.buenas_noches", "item.hasta_manyana"], "targetItemIds": ["item.buenas_noches"], "answer": "Buenas noches, hasta mañana.", "distractors": ["luego", "días", "buenos"], "slowAudio": true },
+        { "id": "tr-es.u01.l02.e10", "type": "speak", "itemIds": ["item.buenas_noches", "item.hasta_manyana"], "targetItemIds": ["item.buenas_noches"], "text": "Buenas noches, hasta mañana.", "translation": "İyi geceler, yarın görüşürüz." },
+        { "id": "tr-es.u01.l02.e11", "type": "wordBank", "itemIds": ["item.gracias", "item.hasta_luego"], "targetItemIds": ["item.hasta_luego"], "direction": "toSource", "prompt": "Gracias, hasta luego.", "answer": "Teşekkürler, görüşürüz.", "distractors": ["günaydın", "lütfen", "yarın"] },
+        { "id": "tr-es.u01.l02.e12", "type": "typeAnswer", "itemIds": ["item.buenos_dias"], "targetItemIds": ["item.buenos_dias"], "direction": "toTarget", "prompt": "Günaydın!", "answers": ["¡Buenos días!"], "feedback": [{ "answer": "Buenas días", "note": "día eril bir kelimedir: buenos días. (tardes ve noches dişildir: buenas tardes, buenas noches.)" }] },
+        { "id": "tr-es.u01.l02.e13", "type": "typeAnswer", "itemIds": ["item.buenas_noches"], "targetItemIds": ["item.buenas_noches"], "direction": "toTarget", "prompt": "İyi geceler!", "answers": ["¡Buenas noches!"], "feedback": [{ "answer": "Buenos noches", "note": "noche dişil bir kelimedir: buenas noches. (día erildir: buenos días.)" }] },
+        { "id": "tr-es.u01.l02.e14", "type": "typeAnswer", "itemIds": ["item.de_nada"], "targetItemIds": ["item.de_nada"], "direction": "toSource", "prompt": "de nada", "answers": ["rica ederim", "bir şey değil", "önemli değil"] }
+      ]
+    },
+    {
+      "id": "tr-es.u01.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.que_tal", "item.bien", "item.mal", "item.muy", "item.regular", "item.y_tu", "item.tambien"],
+      "exercises": [
+        { "id": "tr-es.u01.l03.e01", "type": "selectMeaning", "itemIds": ["item.que_tal"], "targetItemIds": ["item.que_tal"], "direction": "toSource", "prompt": "¿qué tal?", "choices": ["nasılsın?", "günaydın", "görüşürüz"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l03.e02", "type": "selectMeaning", "itemIds": ["item.bien"], "targetItemIds": ["item.bien"], "direction": "toSource", "prompt": "bien", "choices": ["kötü", "iyi", "hayır"], "answerIndex": 1 },
+        { "id": "tr-es.u01.l03.e03", "type": "selectMeaning", "itemIds": ["item.mal"], "targetItemIds": ["item.mal"], "direction": "toTarget", "prompt": "kötü", "choices": ["mal", "bien", "sí"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l03.e04", "type": "matchPairs", "itemIds": ["item.que_tal", "item.bien", "item.mal", "item.muy", "item.gracias"], "targetItemIds": ["item.que_tal", "item.bien", "item.mal", "item.muy"], "pairs": [
+          { "itemId": "item.que_tal", "target": "¿qué tal?", "source": "nasılsın?" },
+          { "itemId": "item.bien", "target": "bien", "source": "iyi" },
+          { "itemId": "item.mal", "target": "mal", "source": "kötü" },
+          { "itemId": "item.muy", "target": "muy", "source": "çok" },
+          { "itemId": "item.gracias", "target": "gracias", "source": "teşekkürler" }
+        ] },
+        { "id": "tr-es.u01.l03.e05", "type": "selectMeaning", "itemIds": ["item.regular"], "targetItemIds": ["item.regular"], "direction": "toSource", "prompt": "regular", "choices": ["çok iyi", "idare eder", "teşekkürler"], "answerIndex": 1 },
+        { "id": "tr-es.u01.l03.e06", "type": "selectMeaning", "itemIds": ["item.y_tu"], "targetItemIds": ["item.y_tu"], "direction": "toSource", "prompt": "¿y tú?", "choices": ["ya sen?", "nasılsın?", "lütfen"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l03.e07", "type": "selectMeaning", "itemIds": ["item.tambien"], "targetItemIds": ["item.tambien"], "direction": "toSource", "prompt": "también", "choices": ["çok", "de, da", "hayır"], "answerIndex": 1, "note": "también = de, da: También bien = Ben de iyiyim." },
+        { "id": "tr-es.u01.l03.e08", "type": "wordBank", "itemIds": ["item.muy", "item.bien", "item.gracias"], "targetItemIds": ["item.muy", "item.bien"], "direction": "toTarget", "prompt": "Çok iyiyim, teşekkürler.", "answer": "Muy bien, gracias.", "distractors": ["mal", "hola", "regular"], "note": "muy bien = çok iyi." },
+        { "id": "tr-es.u01.l03.e09", "type": "wordBank", "itemIds": ["item.hola", "item.que_tal"], "targetItemIds": ["item.que_tal"], "direction": "toTarget", "prompt": "Merhaba, nasılsın?", "answer": "Hola, ¿qué tal?", "distractors": ["tú", "bien", "adiós"] },
+        { "id": "tr-es.u01.l03.e10", "type": "listenTap", "itemIds": ["item.bien", "item.y_tu"], "targetItemIds": ["item.y_tu"], "answer": "Bien, ¿y tú?", "distractors": ["mal", "qué", "muy"], "slowAudio": true },
+        { "id": "tr-es.u01.l03.e11", "type": "speak", "itemIds": ["item.bien", "item.y_tu"], "targetItemIds": ["item.y_tu"], "text": "Bien, ¿y tú?", "translation": "İyiyim, ya sen?" },
+        { "id": "tr-es.u01.l03.e12", "type": "wordBank", "itemIds": ["item.tambien", "item.bien", "item.gracias"], "targetItemIds": ["item.tambien"], "direction": "toTarget", "prompt": "Ben de iyiyim, teşekkürler.", "answer": "También bien, gracias.", "distractors": ["mal", "hola", "tú"], "note": "también = de, da." },
+        { "id": "tr-es.u01.l03.e13", "type": "typeAnswer", "itemIds": ["item.que_tal"], "targetItemIds": ["item.que_tal"], "direction": "toTarget", "prompt": "Nasılsın?", "answers": ["¿Qué tal?", "¿Cómo estás?", "¿Qué tal estás?"] },
+        { "id": "tr-es.u01.l03.e14", "type": "typeAnswer", "itemIds": ["item.regular"], "targetItemIds": ["item.regular"], "direction": "toSource", "prompt": "regular", "answers": ["idare eder", "şöyle böyle", "fena değil", "eh işte"] }
+      ]
+    },
+    {
+      "id": "tr-es.u01.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.me_llamo", "item.como_te_llamas", "item.encantado", "item.encantada", "item.mucho_gusto", "item.y_usted", "item.senyor", "item.senyora"],
+      "exercises": [
+        { "id": "tr-es.u01.l04.e01", "type": "selectMeaning", "itemIds": ["item.me_llamo"], "targetItemIds": ["item.me_llamo"], "direction": "toSource", "prompt": "me llamo", "choices": ["adım ...", "ya sen?", "görüşürüz"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l04.e02", "type": "selectMeaning", "itemIds": ["item.como_te_llamas"], "targetItemIds": ["item.como_te_llamas"], "direction": "toSource", "prompt": "¿cómo te llamas?", "choices": ["nasılsın?", "adın ne?", "ya sen?"], "answerIndex": 1 },
+        { "id": "tr-es.u01.l04.e03", "type": "selectMeaning", "itemIds": ["item.senyora"], "targetItemIds": ["item.senyora"], "direction": "toSource", "prompt": "señora", "choices": ["bey", "hanım", "lütfen"], "answerIndex": 1 },
+        { "id": "tr-es.u01.l04.e04", "type": "matchPairs", "itemIds": ["item.senyor", "item.senyora", "item.encantado", "item.encantada"], "targetItemIds": ["item.senyor", "item.senyora", "item.encantado", "item.encantada"], "note": "encantado'yu erkekler, encantada'yı kadınlar söyler.", "pairs": [
+          { "itemId": "item.senyor", "target": "señor", "source": "bey" },
+          { "itemId": "item.senyora", "target": "señora", "source": "hanım" },
+          { "itemId": "item.encantado", "target": "encantado", "source": "memnun oldum (erkek)" },
+          { "itemId": "item.encantada", "target": "encantada", "source": "memnun oldum (kadın)" }
+        ] },
+        { "id": "tr-es.u01.l04.e05", "type": "selectMeaning", "itemIds": ["item.mucho_gusto"], "targetItemIds": ["item.mucho_gusto"], "direction": "toSource", "prompt": "mucho gusto", "choices": ["çok iyi", "çok memnun oldum", "rica ederim"], "answerIndex": 1 },
+        { "id": "tr-es.u01.l04.e06", "type": "selectMeaning", "itemIds": ["item.y_usted"], "targetItemIds": ["item.y_usted"], "direction": "toSource", "prompt": "¿y usted?", "choices": ["ya sen?", "ya siz?", "adın ne?"], "answerIndex": 1, "note": "usted = siz (nezaket); tú = sen." },
+        { "id": "tr-es.u01.l04.e07", "type": "wordBank", "itemIds": ["item.hola", "item.me_llamo"], "targetItemIds": ["item.me_llamo"], "direction": "toTarget", "prompt": "Merhaba, adım Elif.", "answer": "Hola, me llamo Elif.", "distractors": ["te", "llamas", "adiós"], "feedback": [{ "answer": "Hola, te llamas Elif.", "note": "te llamas = (senin) adın. Adım ... = me llamo." }] },
+        { "id": "tr-es.u01.l04.e08", "type": "wordBank", "itemIds": ["item.me_llamo", "item.y_tu"], "targetItemIds": ["item.me_llamo"], "direction": "toTarget", "prompt": "Adım Pablo, ya sen?", "answer": "Me llamo Pablo, ¿y tú?", "distractors": ["usted", "te", "llamas"], "feedback": [{ "answer": "Me llamo Pablo, ¿y usted?", "note": "Ya sen? = ¿y tú? (samimi). ¿Y usted? = ya siz? (nezaket)." }] },
+        { "id": "tr-es.u01.l04.e09", "type": "listenTap", "itemIds": ["item.como_te_llamas"], "targetItemIds": ["item.como_te_llamas"], "answer": "¿Cómo te llamas?", "distractors": ["me", "llamo", "tú"], "slowAudio": true },
+        { "id": "tr-es.u01.l04.e10", "type": "speak", "itemIds": ["item.como_te_llamas"], "targetItemIds": ["item.como_te_llamas"], "text": "¿Cómo te llamas?", "translation": "Adın ne?" },
+        { "id": "tr-es.u01.l04.e11", "type": "wordBank", "itemIds": ["item.buenos_dias", "item.senyora", "item.que_tal"], "targetItemIds": ["item.senyora"], "direction": "toTarget", "prompt": "Günaydın hanımefendi. Nasılsınız?", "answer": "Buenos días, señora. ¿Qué tal?", "distractors": ["señor", "buenas", "tardes"], "feedback": [{ "answer": "Buenos días, señor. ¿Qué tal?", "note": "Hanımefendi = señora. señor = beyefendi." }] },
+        { "id": "tr-es.u01.l04.e12", "type": "typeAnswer", "itemIds": ["item.encantada"], "targetItemIds": ["item.encantada"], "direction": "toTarget", "prompt": "Memnun oldum. (Bir kadın söylüyor.)", "answers": ["Encantada.", "Mucho gusto."], "feedback": [{ "answer": "Encantado", "note": "Konuşan kadınsa encantada der; encantado'yu erkekler söyler." }] },
+        { "id": "tr-es.u01.l04.e13", "type": "typeAnswer", "itemIds": ["item.bien", "item.gracias", "item.y_usted"], "targetItemIds": ["item.y_usted"], "direction": "toTarget", "prompt": "İyiyim, teşekkürler. Ya siz?", "answers": ["Bien, gracias. ¿Y usted?", "Estoy bien, gracias. ¿Y usted?"], "feedback": [{ "answer": "Bien, gracias. ¿Y tú?", "note": "Ya siz? (nezaket) = ¿y usted? ¿Y tú? = ya sen? (samimi)." }] },
+        { "id": "tr-es.u01.l04.e14", "type": "typeAnswer", "itemIds": ["item.como_te_llamas"], "targetItemIds": ["item.como_te_llamas"], "direction": "toSource", "prompt": "¿Cómo te llamas?", "answers": ["Adın ne?", "Senin adın ne?", "İsmin ne?", "Adın nedir?"] }
+      ]
+    },
+    {
+      "id": "tr-es.u01.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u01.l05.e01", "type": "matchPairs", "itemIds": ["item.buenos_dias", "item.buenas_tardes", "item.buenas_noches", "item.hasta_luego", "item.hasta_manyana"], "targetItemIds": ["item.buenos_dias", "item.buenas_tardes", "item.buenas_noches", "item.hasta_luego", "item.hasta_manyana"], "pairs": [
+          { "itemId": "item.buenos_dias", "target": "buenos días", "source": "günaydın" },
+          { "itemId": "item.buenas_tardes", "target": "buenas tardes", "source": "iyi günler" },
+          { "itemId": "item.buenas_noches", "target": "buenas noches", "source": "iyi geceler" },
+          { "itemId": "item.hasta_luego", "target": "hasta luego", "source": "görüşürüz" },
+          { "itemId": "item.hasta_manyana", "target": "hasta mañana", "source": "yarın görüşürüz" }
+        ] },
+        { "id": "tr-es.u01.l05.e02", "type": "matchPairs", "itemIds": ["item.que_tal", "item.muy", "item.mal", "item.regular", "item.tambien"], "targetItemIds": ["item.que_tal", "item.muy", "item.mal", "item.regular", "item.tambien"], "pairs": [
+          { "itemId": "item.que_tal", "target": "¿qué tal?", "source": "nasılsın?" },
+          { "itemId": "item.muy", "target": "muy", "source": "çok" },
+          { "itemId": "item.mal", "target": "mal", "source": "kötü" },
+          { "itemId": "item.regular", "target": "regular", "source": "idare eder" },
+          { "itemId": "item.tambien", "target": "también", "source": "de, da" }
+        ] },
+        { "id": "tr-es.u01.l05.e03", "type": "matchPairs", "itemIds": ["item.me_llamo", "item.como_te_llamas", "item.encantado", "item.encantada", "item.senyora"], "targetItemIds": ["item.me_llamo", "item.como_te_llamas", "item.encantado", "item.encantada", "item.senyora"], "note": "encantado'yu erkekler, encantada'yı kadınlar söyler.", "pairs": [
+          { "itemId": "item.me_llamo", "target": "me llamo", "source": "adım ..." },
+          { "itemId": "item.como_te_llamas", "target": "¿cómo te llamas?", "source": "adın ne?" },
+          { "itemId": "item.encantado", "target": "encantado", "source": "memnun oldum (erkek)" },
+          { "itemId": "item.encantada", "target": "encantada", "source": "memnun oldum (kadın)" },
+          { "itemId": "item.senyora", "target": "señora", "source": "hanım" }
+        ] },
+        { "id": "tr-es.u01.l05.e04", "type": "selectMeaning", "itemIds": ["item.de_nada"], "targetItemIds": ["item.de_nada"], "direction": "toTarget", "prompt": "rica ederim", "choices": ["de nada", "por favor", "perdón"], "answerIndex": 0 },
+        { "id": "tr-es.u01.l05.e05", "type": "selectMeaning", "itemIds": ["item.y_usted"], "targetItemIds": ["item.y_usted"], "direction": "toTarget", "prompt": "ya siz?", "choices": ["¿y tú?", "¿y usted?", "¿qué tal?"], "answerIndex": 1, "note": "usted = siz (nezaket); tú = sen." },
+        { "id": "tr-es.u01.l05.e06", "type": "fillBlank", "itemIds": ["item.buenas_noches", "item.hasta_manyana"], "targetItemIds": ["item.buenas_noches"], "sentence": "___ noches, hasta mañana.", "translation": "İyi geceler, yarın görüşürüz.", "choices": ["Buenos", "Buenas", "Bien"], "answers": ["Buenas"], "feedback": [{ "answer": "Buenos", "note": "noche dişil bir kelimedir: buenas noches. (día erildir: buenos días.)" }] },
+        { "id": "tr-es.u01.l05.e07", "type": "wordBank", "itemIds": ["item.buenas_tardes", "item.senyor"], "targetItemIds": ["item.buenas_tardes", "item.senyor"], "direction": "toTarget", "prompt": "İyi günler beyefendi.", "answer": "Buenas tardes, señor.", "distractors": ["señora", "buenos", "noches"], "feedback": [{ "answer": "Buenos tardes, señor.", "note": "tarde dişil bir kelimedir: buenas tardes. (día erildir: buenos días.)" }] },
+        { "id": "tr-es.u01.l05.e08", "type": "wordBank", "itemIds": ["item.muy", "item.bien", "item.gracias", "item.y_tu"], "targetItemIds": ["item.bien", "item.y_tu"], "direction": "toTarget", "prompt": "Çok iyiyim, teşekkürler. Ya sen?", "answer": "Muy bien, gracias. ¿Y tú?", "distractors": ["usted", "mal", "también"] },
+        { "id": "tr-es.u01.l05.e09", "type": "listenTap", "itemIds": ["item.me_llamo", "item.mucho_gusto"], "targetItemIds": ["item.mucho_gusto"], "answer": "Me llamo Carmen. Mucho gusto.", "distractors": ["te", "llamas", "encantado"], "slowAudio": true },
+        { "id": "tr-es.u01.l05.e10", "type": "listenTap", "itemIds": ["item.perdon", "item.como_te_llamas"], "targetItemIds": ["item.perdon"], "answer": "Perdón, ¿cómo te llamas?", "distractors": ["me", "llamo", "tal"], "slowAudio": true },
+        { "id": "tr-es.u01.l05.e11", "type": "wordBank", "itemIds": ["item.no", "item.gracias", "item.hasta_luego"], "targetItemIds": ["item.hasta_luego"], "direction": "toSource", "prompt": "No, gracias. Hasta luego.", "answer": "Hayır, teşekkürler. Görüşürüz.", "distractors": ["evet", "lütfen", "yarın"] },
+        { "id": "tr-es.u01.l05.e12", "type": "typeAnswer", "itemIds": ["item.como_te_llamas"], "targetItemIds": ["item.como_te_llamas"], "direction": "toTarget", "prompt": "Adın ne?", "answers": ["¿Cómo te llamas?", "¿Cuál es tu nombre?"] },
+        { "id": "tr-es.u01.l05.e13", "type": "typeAnswer", "itemIds": ["item.buenos_dias", "item.que_tal"], "targetItemIds": ["item.buenos_dias", "item.que_tal"], "direction": "toTarget", "prompt": "Günaydın! Nasılsın?", "answers": ["¡Buenos días! ¿Qué tal?", "¡Buenos días! ¿Cómo estás?"], "feedback": [{ "answer": "¡Buenas días! ¿Qué tal?", "note": "día eril bir kelimedir: buenos días." }] },
+        { "id": "tr-es.u01.l05.e14", "type": "typeAnswer", "itemIds": ["item.encantado"], "targetItemIds": ["item.encantado"], "direction": "toTarget", "prompt": "Memnun oldum. (Bir erkek söylüyor.)", "answers": ["Encantado.", "Mucho gusto."], "feedback": [{ "answer": "Encantada", "note": "Konuşan erkekse encantado der; encantada'yı kadınlar söyler." }] },
+        { "id": "tr-es.u01.l05.e15", "type": "typeAnswer", "itemIds": ["item.hasta_manyana"], "targetItemIds": ["item.hasta_manyana"], "direction": "toSource", "prompt": "hasta mañana", "answers": ["yarın görüşürüz", "yarın görüşmek üzere"] }
       ]
     }
   ]

@@ -34,6 +34,6 @@ CC BY-SA 4.0 (`content/NOTICE.md`). Review process:
 
 | File | Status |
 |---|---|
-| `content/tr-es/course.json` | Seed – one section |
-| `content/tr-es/items.json` | Seed – 6 words of unit 1, pending native-speaker review |
-| `content/tr-es/units/u01.json` | Seed – "¡Hola!", 1 lesson; full unit in Phase 4; pending native-speaker review |
+| `content/tr-es/course.json` | Draft – section 1 (unit 1 so far) |
+| `content/tr-es/items.json` | Draft – 28 words of unit 1, pending native-speaker review |
+| `content/tr-es/units/u01.json` | Draft – "¡Hola!", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |

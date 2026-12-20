@@ -1,6 +1,8 @@
 # Curriculum plan: `tr -> es`, Basic + A1
 
-Status: **draft for owner approval** (2026-12-13). Phase 4 of `PROGRESS.md`.
+Status: **working plan** (drafted 2026-12-13; owner, 2026-12-20: "proceed as
+you see fit", so units are written from it and §10 is settled with the
+defaults below). Phase 4 of `PROGRESS.md`.
 Nothing here is lesson content yet: it is the plan the units are written
 from, one unit per session, each checked by `npm run validate:content`.
 
@@ -331,14 +333,13 @@ Verb forms in brackets show irregular presents the item must list.
 - Sources: original writing only unless the owner approves Tatoeba
   (open question); every external sentence then gets `source`.
 
-## 10. Open questions for the owner
+## 10. Decisions (2026-12-20, defaults; the owner may revisit)
 
-1. **Release scope:** first Play release with Sections 1–2 (units 1–10,
-   ~290 items) and Section 3 in an update, or all 18 units first?
-2. **Tatoeba:** use reviewed es–tr sentence pairs (CC BY 2.0 FR, with
-   credits) as a helper, or only original sentences?
-3. **Native reviewer:** is there a Spanish (Spain) reviewer, or does v1
-   ship with the draft-content note?
-4. **Alcohol and pork words:** *la cerveza* and *el vino* are kept as
-   everyday Spanish vocabulary (bars, menus); pork words are left out.
-   Keep it this way?
+1. **Release scope:** one Play update per section (units 1–4, then 5–10,
+   then 11–18); a finished unit may also go out early on the test track.
+2. **Tatoeba:** not used; every sentence is original. Revisit only if
+   reading texts need more sentences than one author can write.
+3. **Native reviewer:** none yet; units ship with the "taslak içerik" note
+   until one reviews them (`docs/content-review-checklist.md`).
+4. **Alcohol and pork words:** *la cerveza* and *el vino* stay as everyday
+   vocabulary; pork words stay out.

@@ -5,6 +5,31 @@
     { "id": "item.si", "text": "sí", "translations": ["evet"], "pos": "adverb", "cefr": "preA1", "note": "Aksanlı sí = evet; aksansız si = eğer." },
     { "id": "item.no", "text": "no", "translations": ["hayır"], "pos": "adverb", "cefr": "preA1" },
     { "id": "item.gracias", "text": "gracias", "translations": ["teşekkürler", "teşekkür ederim", "sağ ol"], "pos": "interjection", "cefr": "preA1" },
-    { "id": "item.por_favor", "text": "por favor", "translations": ["lütfen"], "pos": "phrase", "cefr": "preA1" }
+    { "id": "item.por_favor", "text": "por favor", "translations": ["lütfen"], "pos": "phrase", "cefr": "preA1" },
+
+    { "id": "item.buenos_dias", "text": "buenos días", "translations": ["günaydın"], "pos": "phrase", "cefr": "preA1", "note": "Sabahtan öğle yemeğine kadar söylenir. día eril olduğu için buenos." },
+    { "id": "item.buenas_tardes", "text": "buenas tardes", "translations": ["iyi günler", "tünaydın"], "pos": "phrase", "cefr": "preA1", "note": "Öğle yemeğinden hava kararana kadar söylenir. tarde dişil olduğu için buenas." },
+    { "id": "item.buenas_noches", "text": "buenas noches", "translations": ["iyi geceler", "iyi akşamlar"], "pos": "phrase", "cefr": "preA1", "note": "Hava karardıktan sonra hem selam hem veda olarak söylenir." },
+    { "id": "item.hasta_luego", "text": "hasta luego", "translations": ["görüşürüz", "sonra görüşürüz", "görüşmek üzere"], "pos": "phrase", "cefr": "preA1", "note": "h okunmaz: \"asta luego\". İspanya'da en yaygın vedalaşma sözü." },
+    { "id": "item.hasta_manyana", "text": "hasta mañana", "translations": ["yarın görüşürüz", "yarın görüşmek üzere"], "pos": "phrase", "cefr": "preA1", "note": "ñ = \"ny\": \"manyana\"." },
+    { "id": "item.de_nada", "text": "de nada", "translations": ["rica ederim", "bir şey değil", "önemli değil"], "pos": "phrase", "cefr": "preA1", "note": "gracias sözüne verilen cevap." },
+    { "id": "item.perdon", "text": "perdón", "translations": ["pardon", "özür dilerim", "affedersin", "affedersiniz"], "pos": "interjection", "cefr": "preA1", "note": "Hem özür dilerken hem birinin dikkatini çekerken söylenir." },
+
+    { "id": "item.que_tal", "text": "¿qué tal?", "translations": ["nasılsın?", "ne haber?", "nasıl gidiyor?", "nasılsınız?"], "pos": "phrase", "cefr": "preA1", "note": "qu = \"k\": \"ke tal\"." },
+    { "id": "item.bien", "text": "bien", "translations": ["iyi"], "pos": "adverb", "cefr": "preA1" },
+    { "id": "item.mal", "text": "mal", "translations": ["kötü"], "pos": "adverb", "cefr": "preA1" },
+    { "id": "item.muy", "text": "muy", "translations": ["çok"], "pos": "adverb", "cefr": "preA1", "note": "Nitelediği kelimeden önce gelir: muy bien = çok iyi." },
+    { "id": "item.regular", "text": "regular", "translations": ["idare eder", "şöyle böyle", "fena değil"], "pos": "adverb", "cefr": "preA1", "note": "¿Qué tal? sorusuna \"ne iyi ne kötü\" cevabı." },
+    { "id": "item.y_tu", "text": "¿y tú?", "translations": ["ya sen?", "peki ya sen?", "peki sen?"], "pos": "phrase", "cefr": "preA1", "note": "Aksanlı tú = sen; aksansız tu = senin." },
+    { "id": "item.tambien", "text": "también", "translations": ["de, da", "de", "da", "ayrıca"], "pos": "adverb", "cefr": "preA1", "note": "También bien = ben de iyiyim." },
+
+    { "id": "item.me_llamo", "text": "me llamo", "translations": ["adım ...", "benim adım ...", "ismim ..."], "pos": "phrase", "cefr": "preA1", "note": "ll = \"y\": \"me yamo\"." },
+    { "id": "item.como_te_llamas", "text": "¿cómo te llamas?", "translations": ["adın ne?", "senin adın ne?", "ismin ne?"], "pos": "phrase", "cefr": "preA1" },
+    { "id": "item.encantado", "text": "encantado", "translations": ["memnun oldum (erkek)", "memnun oldum"], "pos": "phrase", "cefr": "preA1", "note": "Konuşan erkekse encantado, kadınsa encantada der." },
+    { "id": "item.encantada", "text": "encantada", "translations": ["memnun oldum (kadın)", "memnun oldum"], "pos": "phrase", "cefr": "preA1", "note": "Konuşan kadınsa encantada, erkekse encantado der." },
+    { "id": "item.mucho_gusto", "text": "mucho gusto", "translations": ["çok memnun oldum", "memnun oldum", "tanıştığımıza memnun oldum"], "pos": "phrase", "cefr": "preA1", "note": "Kadın da erkek de aynı şekilde söyler." },
+    { "id": "item.y_usted", "text": "¿y usted?", "translations": ["ya siz?", "peki ya siz?", "peki siz?"], "pos": "phrase", "cefr": "preA1", "note": "usted = siz (nezaket). Samimi konuşmada ¿y tú? denir." },
+    { "id": "item.senyor", "text": "señor", "translations": ["bey", "beyefendi", "bay"], "pos": "noun", "cefr": "preA1", "note": "Hitap ederken tek başına ya da soyadla: señor García.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "señores" } },
+    { "id": "item.senyora", "text": "señora", "translations": ["hanım", "hanımefendi", "bayan"], "pos": "noun", "cefr": "preA1", "note": "Hitap ederken tek başına ya da soyadla: señora García.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "señoras" } }
   ]
 }
