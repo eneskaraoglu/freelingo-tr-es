@@ -34,8 +34,9 @@ CC BY-SA 4.0 (`content/NOTICE.md`). Review process:
 
 | File | Status |
 |---|---|
-| `content/tr-es/course.json` | Draft – section 1 (units 1–3 so far) |
-| `content/tr-es/items.json` | Draft – words of units 1–3, pending native-speaker review |
+| `content/tr-es/course.json` | Draft – section 1 complete (units 1–4) |
+| `content/tr-es/items.json` | Draft – words of units 1–4 (116), pending native-speaker review |
 | `content/tr-es/units/u01.json` | Draft – "¡Hola!", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |
 | `content/tr-es/units/u02.json` | Draft – "Yo, tú, él", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |
 | `content/tr-es/units/u03.json` | Draft – "Sonidos y números", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |
+| `content/tr-es/units/u04.json` | Draft – "El y la", 4 learn lessons + unit review + section 1 review (2026-12-20); pending native-speaker review |

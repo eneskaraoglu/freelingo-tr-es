@@ -1,0 +1,228 @@
+{
+  "id": "tr-es.u04",
+  "sectionId": "tr-es.s1",
+  "order": 4,
+  "title": "El y la",
+  "canDo": "Eşyaları adlandırabilir, bir şeyin ne olduğunu sorup söyleyebilirim.",
+  "guidebook": "## Eril ve dişil\n\nİspanyolcada her isim ya **eril** ya **dişil**dir. Bu yalnızca canlılar için değil, eşyalar için de geçerlidir: *el libro* (kitap) eril, *la mesa* (masa) dişildir. İsmin önündeki kelime bunu gösterir.\n\n## Artikeller: el, la, un, una\n\n- **el** + eril isim: *el libro* = kitap (belli bir kitap)\n- **la** + dişil isim: *la casa* = ev (belli bir ev)\n- **un** + eril isim: *un libro* = bir kitap\n- **una** + dişil isim: *una casa* = bir ev\n\nSayı olan **uno** ismin önünde **un** olur: *un libro*, *uno* değil.\n\n*¿Qué es esto? Es una silla.* = Bu ne? Bir sandalye.\n\n## Cinsiyeti tahmin etmek\n\n- **-o** ile bitenler çoğunlukla eril: *el libro, el bolígrafo*\n- **-a** ile bitenler çoğunlukla dişil: *la mesa, la puerta*\n- **-ción, -sión, -dad** ile bitenler dişil: *la estación, la televisión, la ciudad*\n- **-or** ile bitenler çoğunlukla eril: *el ordenador*\n- **-e** ile ya da başka bir ünsüzle bitenlerde kural yok; artikeliyle öğren: *el coche, la calle, el móvil, la mujer*\n\n## Kurala uymayanlar\n\n- **-a** ile biten erkekler: *el día, el problema, el mapa, el idioma*\n- **-o** ile biten dişiler: *la mano, la foto, la moto, la radio*\n\n*foto* ve *moto* kısaltmadır (*la fotografía, la motocicleta*), bu yüzden dişildir.\n\n## Sıfat da uyar\n\nSıfat ismin cinsiyetine uyar: *el coche es alemán*, *la moto es alemana*.\n\n## Bu ve şu, burada ve orada\n\n- **esto** = bu (yakındaki, adını bilmediğin bir şey), **eso** = şu, o\n- **¿Qué es esto?** = Bu ne? **¿Qué es eso?** = Şu ne?\n- **aquí** = burada, **allí** = orada: *¿Aquí o allí? Aquí, por favor.*\n\n## Türkçe konuşanlar için dikkat\n\n- Türkçede artikel ve cinsiyet yoktur; bu yüzden her ismi artikeliyle öğren: *ev* değil, **la casa**.\n- Türkçede \"bir\" çoğu zaman söylenmez (*Bu kitap.*), İspanyolcada *Es un libro* derken **un / una** gerekir.\n- Türkçedeki *el* (vücut) ile İspanyolcadaki **el** (artikel) karışmasın: el (vücut) = **la mano**.\n- Latin Amerika'da *el ordenador* yerine *la computadora*, *el móvil* yerine *el celular*, *el coche* yerine *el carro* ya da *el auto* denir. Bu kurs İspanya'daki kelimeleri öğretir.",
+  "lessons": [
+    {
+      "id": "tr-es.u04.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.libro", "item.mesa", "item.casa", "item.hombre", "item.mujer", "item.chico", "item.chica", "item.un", "item.una"],
+      "exercises": [
+        { "id": "tr-es.u04.l01.e01", "type": "selectMeaning", "itemIds": ["item.casa"], "targetItemIds": ["item.casa"], "direction": "toSource", "prompt": "la casa", "choices": ["ev", "masa", "kitap"], "answerIndex": 0 },
+        { "id": "tr-es.u04.l01.e02", "type": "selectMeaning", "itemIds": ["item.hombre"], "targetItemIds": ["item.hombre"], "direction": "toSource", "prompt": "el hombre", "choices": ["kadın", "adam", "kız"], "answerIndex": 1 },
+        { "id": "tr-es.u04.l01.e03", "type": "selectMeaning", "itemIds": ["item.mujer"], "targetItemIds": ["item.mujer"], "direction": "toTarget", "prompt": "kadın", "choices": ["la mujer", "el hombre", "la chica"], "answerIndex": 0 },
+        { "id": "tr-es.u04.l01.e04", "type": "matchPairs", "itemIds": ["item.libro", "item.mesa", "item.casa", "item.chico", "item.chica"], "targetItemIds": ["item.libro", "item.mesa", "item.casa", "item.chico", "item.chica"], "pairs": [
+          { "itemId": "item.libro", "target": "el libro", "source": "kitap" },
+          { "itemId": "item.mesa", "target": "la mesa", "source": "masa" },
+          { "itemId": "item.casa", "target": "la casa", "source": "ev" },
+          { "itemId": "item.chico", "target": "el chico", "source": "oğlan" },
+          { "itemId": "item.chica", "target": "la chica", "source": "kız" }
+        ] },
+        { "id": "tr-es.u04.l01.e05", "type": "selectMeaning", "itemIds": ["item.una"], "targetItemIds": ["item.una"], "direction": "toSource", "prompt": "una", "choices": ["bir (eril)", "bir (dişil)", "iki"], "answerIndex": 1, "note": "una dişil isimlerle (una casa), un eril isimlerle (un libro) kullanılır." },
+        { "id": "tr-es.u04.l01.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.una", "item.casa"], "targetItemIds": ["item.una"], "sentence": "Es ___ casa.", "translation": "Bu bir ev.", "choices": ["un", "una", "uno"], "answers": ["una"], "feedback": [{ "answer": "un", "note": "casa dişildir (la casa): una casa." }, { "answer": "uno", "note": "uno bir sayıdır; ismin önünde un ya da una olur: una casa." }] },
+        { "id": "tr-es.u04.l01.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.un", "item.libro"], "targetItemIds": ["item.un"], "sentence": "Es ___ libro.", "translation": "Bu bir kitap.", "choices": ["un", "una", "uno"], "answers": ["un"], "feedback": [{ "answer": "una", "note": "libro erildir (el libro): un libro." }, { "answer": "uno", "note": "uno bir sayıdır; eril ismin önünde un olur: un libro." }] },
+        { "id": "tr-es.u04.l01.e08", "type": "wordBank", "itemIds": ["item.ser", "item.una", "item.mesa"], "targetItemIds": ["item.mesa", "item.una"], "direction": "toTarget", "prompt": "Bu bir masa.", "answer": "Es una mesa.", "distractors": ["un", "la", "son"], "feedback": [{ "answer": "Es un mesa.", "note": "mesa dişildir (la mesa): una mesa." }] },
+        { "id": "tr-es.u04.l01.e09", "type": "listenTap", "itemIds": ["item.hombre", "item.ser", "item.espanyol", "item.y", "item.mujer", "item.turco"], "targetItemIds": ["item.hombre", "item.mujer"], "answer": "El hombre es español y la mujer es turca.", "distractors": ["un", "una", "turco"], "slowAudio": true },
+        { "id": "tr-es.u04.l01.e10", "type": "speak", "itemIds": ["item.hombre", "item.ser", "item.espanyol", "item.y", "item.mujer", "item.turco"], "targetItemIds": ["item.hombre", "item.mujer"], "text": "El hombre es español y la mujer es turca.", "translation": "Adam İspanyol, kadın Türk." },
+        { "id": "tr-es.u04.l01.e11", "type": "wordBank", "itemIds": ["item.chica", "item.ser", "item.espanyol", "item.y", "item.chico", "item.aleman"], "targetItemIds": ["item.chica", "item.chico"], "direction": "toTarget", "prompt": "Kız İspanyol, oğlan Alman.", "answer": "La chica es española y el chico es alemán.", "distractors": ["español", "alemana", "un"] },
+        { "id": "tr-es.u04.l01.e12", "type": "typeAnswer", "itemIds": ["item.casa"], "targetItemIds": ["item.casa"], "direction": "toTarget", "prompt": "ev", "answers": ["la casa", "una casa"], "feedback": [{ "answer": "el casa", "note": "casa dişildir: la casa." }, { "answer": "un casa", "note": "casa dişildir: una casa." }, { "answer": "casa", "note": "İspanyolcada isim artikelsiz kullanılmaz: la casa ya da una casa." }] },
+        { "id": "tr-es.u04.l01.e13", "type": "typeAnswer", "itemIds": ["item.un", "item.libro"], "targetItemIds": ["item.un", "item.libro"], "direction": "toTarget", "prompt": "bir kitap", "answers": ["un libro"], "feedback": [{ "answer": "una libro", "note": "libro erildir (el libro): un libro." }, { "answer": "uno libro", "note": "Sayı olan uno ismin önünde un olur: un libro." }] },
+        { "id": "tr-es.u04.l01.e14", "type": "typeAnswer", "itemIds": ["item.mujer"], "targetItemIds": ["item.mujer"], "direction": "toSource", "prompt": "la mujer", "answers": ["kadın", "eş"] }
+      ]
+    },
+    {
+      "id": "tr-es.u04.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.ordenador", "item.movil", "item.coche", "item.boligrafo", "item.estacion", "item.universidad", "item.ciudad", "item.television"],
+      "exercises": [
+        { "id": "tr-es.u04.l02.e01", "type": "selectMeaning", "itemIds": ["item.ordenador"], "targetItemIds": ["item.ordenador"], "direction": "toSource", "prompt": "el ordenador", "choices": ["bilgisayar", "televizyon", "araba"], "answerIndex": 0 },
+        { "id": "tr-es.u04.l02.e02", "type": "selectMeaning", "itemIds": ["item.coche"], "targetItemIds": ["item.coche"], "direction": "toSource", "prompt": "el coche", "choices": ["şehir", "araba", "kalem"], "answerIndex": 1 },
+        { "id": "tr-es.u04.l02.e03", "type": "selectMeaning", "itemIds": ["item.movil"], "targetItemIds": ["item.movil"], "direction": "toTarget", "prompt": "cep telefonu", "choices": ["el coche", "el bolígrafo", "el móvil"], "answerIndex": 2 },
+        { "id": "tr-es.u04.l02.e04", "type": "matchPairs", "itemIds": ["item.ordenador", "item.movil", "item.coche", "item.boligrafo", "item.ciudad"], "targetItemIds": ["item.ordenador", "item.movil", "item.coche", "item.boligrafo", "item.ciudad"], "pairs": [
+          { "itemId": "item.ordenador", "target": "el ordenador", "source": "bilgisayar" },
+          { "itemId": "item.movil", "target": "el móvil", "source": "cep telefonu" },
+          { "itemId": "item.coche", "target": "el coche", "source": "araba" },
+          { "itemId": "item.boligrafo", "target": "el bolígrafo", "source": "tükenmez kalem" },
+          { "itemId": "item.ciudad", "target": "la ciudad", "source": "şehir" }
+        ] },
+        { "id": "tr-es.u04.l02.e05", "type": "selectMeaning", "itemIds": ["item.estacion"], "targetItemIds": ["item.estacion"], "direction": "toSource", "prompt": "la estación", "choices": ["istasyon", "üniversite", "şehir"], "answerIndex": 0, "note": "-ción ile biten isimler dişildir: la estación." },
+        { "id": "tr-es.u04.l02.e06", "type": "matchPairs", "itemIds": ["item.estacion", "item.universidad", "item.television", "item.casa", "item.libro"], "targetItemIds": ["item.estacion", "item.universidad", "item.television"], "pairs": [
+          { "itemId": "item.estacion", "target": "la estación", "source": "istasyon" },
+          { "itemId": "item.universidad", "target": "la universidad", "source": "üniversite" },
+          { "itemId": "item.television", "target": "la televisión", "source": "televizyon" },
+          { "itemId": "item.casa", "target": "la casa", "source": "ev" },
+          { "itemId": "item.libro", "target": "el libro", "source": "kitap" }
+        ] },
+        { "id": "tr-es.u04.l02.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.una", "item.ciudad"], "targetItemIds": ["item.ciudad"], "sentence": "Madrid es ___ ciudad.", "translation": "Madrid bir şehir.", "choices": ["un", "una", "uno"], "answers": ["una"], "feedback": [{ "answer": "un", "note": "-dad ile biten isimler dişildir: la ciudad, una ciudad." }, { "answer": "uno", "note": "uno bir sayıdır; ismin önünde un ya da una olur: una ciudad." }] },
+        { "id": "tr-es.u04.l02.e08", "type": "fillBlank", "itemIds": ["item.television", "item.ser", "item.aleman"], "targetItemIds": ["item.television"], "sentence": "___ televisión es alemana.", "translation": "Televizyon Alman.", "choices": ["El", "La", "Un"], "answers": ["La"], "feedback": [{ "answer": "El", "note": "-sión ve -ción ile biten isimler dişildir: la televisión." }, { "answer": "Un", "note": "Bir televizyon: una televisión. Burada belli bir televizyon var: la televisión." }] },
+        { "id": "tr-es.u04.l02.e09", "type": "wordBank", "itemIds": ["item.coche", "item.ser", "item.aleman", "item.y", "item.ordenador", "item.espanyol"], "targetItemIds": ["item.coche", "item.ordenador"], "direction": "toTarget", "prompt": "Araba Alman, bilgisayar İspanyol.", "answer": "El coche es alemán y el ordenador es español.", "distractors": ["alemana", "la", "son"], "feedback": [{ "answer": "El coche es alemana y el ordenador es español.", "note": "coche erildir (el coche): alemán." }] },
+        { "id": "tr-es.u04.l02.e10", "type": "listenTap", "itemIds": ["item.ser", "item.un", "item.boligrafo", "item.no", "item.movil"], "targetItemIds": ["item.boligrafo", "item.movil"], "answer": "Es un bolígrafo, no es un móvil.", "distractors": ["una", "ordenador", "coche"], "slowAudio": true },
+        { "id": "tr-es.u04.l02.e11", "type": "speak", "itemIds": ["item.ser", "item.un", "item.boligrafo", "item.no", "item.movil"], "targetItemIds": ["item.boligrafo", "item.movil"], "text": "Es un bolígrafo, no es un móvil.", "translation": "Bu bir tükenmez kalem, cep telefonu değil." },
+        { "id": "tr-es.u04.l02.e12", "type": "typeAnswer", "itemIds": ["item.ordenador"], "targetItemIds": ["item.ordenador"], "direction": "toTarget", "prompt": "bilgisayar", "answers": ["el ordenador", "un ordenador"], "feedback": [{ "answer": "la ordenador", "note": "-or ile biten isimler çoğunlukla erildir: el ordenador." }, { "answer": "la computadora", "note": "la computadora Latin Amerika'da kullanılır; İspanya'da el ordenador denir." }] },
+        { "id": "tr-es.u04.l02.e13", "type": "typeAnswer", "itemIds": ["item.un", "item.coche"], "targetItemIds": ["item.coche"], "direction": "toTarget", "prompt": "bir araba", "answers": ["un coche"], "feedback": [{ "answer": "un carro", "note": "carro Latin Amerika'da kullanılır; İspanya'da un coche denir." }, { "answer": "una coche", "note": "coche erildir (el coche): un coche." }] },
+        { "id": "tr-es.u04.l02.e14", "type": "typeAnswer", "itemIds": ["item.ciudad"], "targetItemIds": ["item.ciudad"], "direction": "toSource", "prompt": "la ciudad", "answers": ["şehir", "kent"] }
+      ]
+    },
+    {
+      "id": "tr-es.u04.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.dia", "item.mano", "item.problema", "item.mapa", "item.foto", "item.moto", "item.idioma", "item.radio"],
+      "exercises": [
+        { "id": "tr-es.u04.l03.e01", "type": "selectMeaning", "itemIds": ["item.dia"], "targetItemIds": ["item.dia"], "direction": "toSource", "prompt": "el día", "choices": ["gün", "el (vücut)", "dil"], "answerIndex": 0 },
+        { "id": "tr-es.u04.l03.e02", "type": "selectMeaning", "itemIds": ["item.mano"], "targetItemIds": ["item.mano"], "direction": "toSource", "prompt": "la mano", "choices": ["harita", "el (vücut)", "sorun"], "answerIndex": 1 },
+        { "id": "tr-es.u04.l03.e03", "type": "selectMeaning", "itemIds": ["item.problema"], "targetItemIds": ["item.problema"], "direction": "toTarget", "prompt": "sorun", "choices": ["el problema", "la mano", "el mapa"], "answerIndex": 0 },
+        { "id": "tr-es.u04.l03.e04", "type": "matchPairs", "itemIds": ["item.dia", "item.mano", "item.problema", "item.mapa", "item.idioma"], "targetItemIds": ["item.dia", "item.mano", "item.problema", "item.mapa", "item.idioma"], "pairs": [
+          { "itemId": "item.dia", "target": "el día", "source": "gün" },
+          { "itemId": "item.mano", "target": "la mano", "source": "el (vücut)" },
+          { "itemId": "item.problema", "target": "el problema", "source": "sorun" },
+          { "itemId": "item.mapa", "target": "el mapa", "source": "harita" },
+          { "itemId": "item.idioma", "target": "el idioma", "source": "dil" }
+        ] },
+        { "id": "tr-es.u04.l03.e05", "type": "matchPairs", "itemIds": ["item.foto", "item.moto", "item.radio", "item.dia", "item.mano"], "targetItemIds": ["item.foto", "item.moto", "item.radio"], "pairs": [
+          { "itemId": "item.foto", "target": "la foto", "source": "fotoğraf" },
+          { "itemId": "item.moto", "target": "la moto", "source": "motosiklet" },
+          { "itemId": "item.radio", "target": "la radio", "source": "radyo" },
+          { "itemId": "item.dia", "target": "el día", "source": "gün" },
+          { "itemId": "item.mano", "target": "la mano", "source": "el (vücut)" }
+        ] },
+        { "id": "tr-es.u04.l03.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.un", "item.problema"], "targetItemIds": ["item.problema"], "sentence": "Es ___ problema.", "translation": "Bu bir sorun.", "choices": ["un", "una", "uno"], "answers": ["un"], "feedback": [{ "answer": "una", "note": "-a ile bitse de problema erildir: el problema, un problema." }, { "answer": "uno", "note": "uno bir sayıdır; eril ismin önünde un olur: un problema." }] },
+        { "id": "tr-es.u04.l03.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.una", "item.foto"], "targetItemIds": ["item.foto"], "sentence": "Es ___ foto de Ana.", "translation": "Bu, Ana'nın bir fotoğrafı.", "choices": ["un", "una", "uno"], "answers": ["una"], "feedback": [{ "answer": "un", "note": "-o ile bitse de foto dişildir (la fotografía'nın kısaltması): una foto." }, { "answer": "uno", "note": "uno bir sayıdır; dişil ismin önünde una olur: una foto." }] },
+        { "id": "tr-es.u04.l03.e08", "type": "wordBank", "itemIds": ["item.espanyol", "item.ser", "item.un", "item.idioma"], "targetItemIds": ["item.idioma"], "direction": "toTarget", "prompt": "İspanyolca bir dil.", "answer": "El español es un idioma.", "distractors": ["una", "la", "días"], "feedback": [{ "answer": "El español es una idioma.", "note": "-a ile bitse de idioma erildir: un idioma." }] },
+        { "id": "tr-es.u04.l03.e09", "type": "wordBank", "itemIds": ["item.mapa", "item.ser", "item.espanyol", "item.y", "item.moto", "item.aleman"], "targetItemIds": ["item.mapa", "item.moto"], "direction": "toTarget", "prompt": "Harita İspanyol, motosiklet Alman.", "answer": "El mapa es español y la moto es alemana.", "distractors": ["alemán", "española", "un"], "feedback": [{ "answer": "El mapa es española y la moto es alemana.", "note": "mapa erildir (el mapa): español." }, { "answer": "El mapa es español y la moto es alemán.", "note": "moto dişildir (la moto): alemana." }] },
+        { "id": "tr-es.u04.l03.e10", "type": "listenTap", "itemIds": ["item.buenos_dias", "item.un", "item.problema"], "targetItemIds": ["item.problema"], "answer": "Buenos días. ¿Un problema?", "distractors": ["una", "buenas", "mapa"], "slowAudio": true },
+        { "id": "tr-es.u04.l03.e11", "type": "speak", "itemIds": ["item.buenos_dias", "item.un", "item.problema"], "targetItemIds": ["item.problema"], "text": "Buenos días. ¿Un problema?", "translation": "Günaydın. Bir sorun mu var?" },
+        { "id": "tr-es.u04.l03.e12", "type": "typeAnswer", "itemIds": ["item.dia"], "targetItemIds": ["item.dia"], "direction": "toTarget", "prompt": "gün", "answers": ["el día", "un día"], "feedback": [{ "answer": "la dia", "note": "-a ile bitse de día erildir: el día. (Buenos días!)" }, { "answer": "una dia", "note": "-a ile bitse de día erildir: un día." }] },
+        { "id": "tr-es.u04.l03.e13", "type": "typeAnswer", "itemIds": ["item.mano"], "targetItemIds": ["item.mano"], "direction": "toTarget", "prompt": "el (vücut)", "answers": ["la mano", "una mano"], "feedback": [{ "answer": "el mano", "note": "-o ile bitse de mano dişildir: la mano." }, { "answer": "un mano", "note": "-o ile bitse de mano dişildir: una mano." }] },
+        { "id": "tr-es.u04.l03.e14", "type": "typeAnswer", "itemIds": ["item.foto"], "targetItemIds": ["item.foto"], "direction": "toSource", "prompt": "la foto", "answers": ["fotoğraf", "foto"] }
+      ]
+    },
+    {
+      "id": "tr-es.u04.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.que_es_esto", "item.esto", "item.eso", "item.aqui", "item.alli", "item.puerta", "item.ventana", "item.silla"],
+      "exercises": [
+        { "id": "tr-es.u04.l04.e01", "type": "selectMeaning", "itemIds": ["item.que_es_esto"], "targetItemIds": ["item.que_es_esto"], "direction": "toSource", "prompt": "¿qué es esto?", "choices": ["bu ne?", "nerelisin?", "nasılsın?"], "answerIndex": 0 },
+        { "id": "tr-es.u04.l04.e02", "type": "selectMeaning", "itemIds": ["item.eso"], "targetItemIds": ["item.eso"], "direction": "toSource", "prompt": "eso", "choices": ["bu", "şu", "burada"], "answerIndex": 1 },
+        { "id": "tr-es.u04.l04.e03", "type": "selectMeaning", "itemIds": ["item.alli"], "targetItemIds": ["item.alli"], "direction": "toTarget", "prompt": "orada", "choices": ["aquí", "allí", "eso"], "answerIndex": 1 },
+        { "id": "tr-es.u04.l04.e04", "type": "matchPairs", "itemIds": ["item.esto", "item.eso", "item.aqui", "item.alli", "item.puerta"], "targetItemIds": ["item.esto", "item.eso", "item.aqui", "item.alli", "item.puerta"], "pairs": [
+          { "itemId": "item.esto", "target": "esto", "source": "bu" },
+          { "itemId": "item.eso", "target": "eso", "source": "şu" },
+          { "itemId": "item.aqui", "target": "aquí", "source": "burada" },
+          { "itemId": "item.alli", "target": "allí", "source": "orada" },
+          { "itemId": "item.puerta", "target": "la puerta", "source": "kapı" }
+        ] },
+        { "id": "tr-es.u04.l04.e05", "type": "selectMeaning", "itemIds": ["item.ventana"], "targetItemIds": ["item.ventana"], "direction": "toSource", "prompt": "la ventana", "choices": ["kapı", "pencere", "sandalye"], "answerIndex": 1 },
+        { "id": "tr-es.u04.l04.e06", "type": "matchPairs", "itemIds": ["item.puerta", "item.ventana", "item.silla", "item.mesa", "item.casa"], "targetItemIds": ["item.ventana", "item.silla"], "pairs": [
+          { "itemId": "item.puerta", "target": "la puerta", "source": "kapı" },
+          { "itemId": "item.ventana", "target": "la ventana", "source": "pencere" },
+          { "itemId": "item.silla", "target": "la silla", "source": "sandalye" },
+          { "itemId": "item.mesa", "target": "la mesa", "source": "masa" },
+          { "itemId": "item.casa", "target": "la casa", "source": "ev" }
+        ] },
+        { "id": "tr-es.u04.l04.e07", "type": "wordBank", "itemIds": ["item.que_es_esto", "item.ser", "item.una", "item.silla"], "targetItemIds": ["item.que_es_esto", "item.silla"], "direction": "toTarget", "prompt": "Bu ne? Bir sandalye.", "answer": "¿Qué es esto? Es una silla.", "distractors": ["un", "eso", "mesa"] },
+        { "id": "tr-es.u04.l04.e08", "type": "wordBank", "itemIds": ["item.esto", "item.ser", "item.una", "item.mesa", "item.y", "item.eso", "item.silla"], "targetItemIds": ["item.esto", "item.eso"], "direction": "toTarget", "prompt": "Bu bir masa, şu da bir sandalye.", "answer": "Esto es una mesa y eso es una silla.", "distractors": ["un", "aquí", "allí"] },
+        { "id": "tr-es.u04.l04.e09", "type": "fillBlank", "itemIds": ["item.eso", "item.ser", "item.un", "item.libro"], "targetItemIds": ["item.eso"], "sentence": "¿Qué es ___? Es un libro.", "translation": "Şu ne? Bir kitap.", "choices": ["eso", "esto", "aquí"], "answers": ["eso"], "feedback": [{ "answer": "esto", "note": "esto = bu (yakında). Şu = eso." }, { "answer": "aquí", "note": "aquí = burada; bir yer bildirir. Şu = eso." }] },
+        { "id": "tr-es.u04.l04.e10", "type": "listenTap", "itemIds": ["item.aqui", "item.alli", "item.por_favor"], "targetItemIds": ["item.aqui", "item.alli"], "answer": "¿Aquí o allí? Aquí, por favor.", "distractors": ["eso", "esto", "no"], "slowAudio": true },
+        { "id": "tr-es.u04.l04.e11", "type": "speak", "itemIds": ["item.aqui", "item.alli", "item.por_favor"], "targetItemIds": ["item.aqui", "item.alli"], "text": "¿Aquí o allí? Aquí, por favor.", "translation": "Burada mı, orada mı? Burada, lütfen." },
+        { "id": "tr-es.u04.l04.e12", "type": "typeAnswer", "itemIds": ["item.que_es_esto"], "targetItemIds": ["item.que_es_esto"], "direction": "toTarget", "prompt": "Bu ne?", "answers": ["¿Qué es esto?"] },
+        { "id": "tr-es.u04.l04.e13", "type": "typeAnswer", "itemIds": ["item.puerta"], "targetItemIds": ["item.puerta"], "direction": "toTarget", "prompt": "kapı", "answers": ["la puerta", "una puerta"], "feedback": [{ "answer": "el puerta", "note": "-a ile biter, dişildir: la puerta." }] },
+        { "id": "tr-es.u04.l04.e14", "type": "typeAnswer", "itemIds": ["item.eso", "item.ser", "item.una", "item.ventana"], "targetItemIds": ["item.ventana"], "direction": "toSource", "prompt": "Eso es una ventana.", "answers": ["Şu bir pencere.", "O bir pencere.", "Şu bir penceredir.", "O bir penceredir."] }
+      ]
+    },
+    {
+      "id": "tr-es.u04.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u04.l05.e01", "type": "matchPairs", "itemIds": ["item.hombre", "item.mujer", "item.chico", "item.chica", "item.ciudad"], "targetItemIds": ["item.hombre", "item.mujer", "item.chico", "item.chica", "item.ciudad"], "pairs": [
+          { "itemId": "item.hombre", "target": "el hombre", "source": "adam" },
+          { "itemId": "item.mujer", "target": "la mujer", "source": "kadın" },
+          { "itemId": "item.chico", "target": "el chico", "source": "oğlan" },
+          { "itemId": "item.chica", "target": "la chica", "source": "kız" },
+          { "itemId": "item.ciudad", "target": "la ciudad", "source": "şehir" }
+        ] },
+        { "id": "tr-es.u04.l05.e02", "type": "matchPairs", "itemIds": ["item.ordenador", "item.movil", "item.coche", "item.universidad", "item.television"], "targetItemIds": ["item.ordenador", "item.movil", "item.coche", "item.universidad", "item.television"], "pairs": [
+          { "itemId": "item.ordenador", "target": "el ordenador", "source": "bilgisayar" },
+          { "itemId": "item.movil", "target": "el móvil", "source": "cep telefonu" },
+          { "itemId": "item.coche", "target": "el coche", "source": "araba" },
+          { "itemId": "item.universidad", "target": "la universidad", "source": "üniversite" },
+          { "itemId": "item.television", "target": "la televisión", "source": "televizyon" }
+        ] },
+        { "id": "tr-es.u04.l05.e03", "type": "matchPairs", "itemIds": ["item.dia", "item.mano", "item.problema", "item.idioma", "item.silla"], "targetItemIds": ["item.dia", "item.mano", "item.problema", "item.idioma", "item.silla"], "pairs": [
+          { "itemId": "item.dia", "target": "el día", "source": "gün" },
+          { "itemId": "item.mano", "target": "la mano", "source": "el (vücut)" },
+          { "itemId": "item.problema", "target": "el problema", "source": "sorun" },
+          { "itemId": "item.idioma", "target": "el idioma", "source": "dil" },
+          { "itemId": "item.silla", "target": "la silla", "source": "sandalye" }
+        ] },
+        { "id": "tr-es.u04.l05.e04", "type": "fillBlank", "itemIds": ["item.ser", "item.un", "item.mapa"], "targetItemIds": ["item.mapa"], "sentence": "Es ___ mapa.", "translation": "Bu bir harita.", "choices": ["un", "una", "uno"], "answers": ["un"], "feedback": [{ "answer": "una", "note": "-a ile bitse de mapa erildir: un mapa." }, { "answer": "uno", "note": "uno bir sayıdır; eril ismin önünde un olur: un mapa." }] },
+        { "id": "tr-es.u04.l05.e05", "type": "fillBlank", "itemIds": ["item.ser", "item.una", "item.moto", "item.aleman"], "targetItemIds": ["item.moto"], "sentence": "Es ___ moto alemana.", "translation": "Bu bir Alman motosikleti.", "choices": ["un", "una", "uno"], "answers": ["una"], "feedback": [{ "answer": "un", "note": "-o ile bitse de moto dişildir (la motocicleta'nın kısaltması): una moto." }, { "answer": "uno", "note": "uno bir sayıdır; dişil ismin önünde una olur: una moto." }] },
+        { "id": "tr-es.u04.l05.e06", "type": "fillBlank", "itemIds": ["item.mujer", "item.ser", "item.espanyol"], "targetItemIds": ["item.mujer"], "sentence": "___ mujer es española.", "translation": "Kadın İspanyol.", "choices": ["La", "El", "Un"], "answers": ["La"], "feedback": [{ "answer": "El", "note": "mujer dişildir: la mujer." }, { "answer": "Un", "note": "mujer dişildir; \"bir kadın\" olsaydı una mujer olurdu. Burada belli bir kadın var: la mujer." }] },
+        { "id": "tr-es.u04.l05.e07", "type": "wordBank", "itemIds": ["item.esto", "item.ser", "item.un", "item.ordenador", "item.no", "item.movil"], "targetItemIds": ["item.ordenador", "item.movil"], "direction": "toTarget", "prompt": "Bu bir bilgisayar, cep telefonu değil.", "answer": "Esto es un ordenador, no es un móvil.", "distractors": ["una", "eso", "coche"] },
+        { "id": "tr-es.u04.l05.e08", "type": "wordBank", "itemIds": ["item.hombre", "item.ser", "item.turco", "item.y", "item.mujer", "item.espanyol"], "targetItemIds": ["item.hombre", "item.mujer"], "direction": "toTarget", "prompt": "Adam Türk, kadın İspanyol.", "answer": "El hombre es turco y la mujer es española.", "distractors": ["turca", "español", "un"] },
+        { "id": "tr-es.u04.l05.e09", "type": "listenTap", "itemIds": ["item.eso", "item.ser", "item.un", "item.mapa"], "targetItemIds": ["item.eso", "item.mapa"], "answer": "¿Qué es eso? Es un mapa.", "distractors": ["una", "esto", "problema"], "slowAudio": true },
+        { "id": "tr-es.u04.l05.e10", "type": "listenTap", "itemIds": ["item.foto", "item.y", "item.mapa", "item.por_favor"], "targetItemIds": ["item.foto", "item.mapa"], "answer": "La foto y el mapa, por favor.", "distractors": ["un", "moto", "día"], "slowAudio": true },
+        { "id": "tr-es.u04.l05.e11", "type": "typeAnswer", "itemIds": ["item.una", "item.ciudad"], "targetItemIds": ["item.ciudad"], "direction": "toTarget", "prompt": "bir şehir", "answers": ["una ciudad"], "feedback": [{ "answer": "un ciudad", "note": "-dad ile biten isimler dişildir: una ciudad." }] },
+        { "id": "tr-es.u04.l05.e12", "type": "typeAnswer", "itemIds": ["item.idioma"], "targetItemIds": ["item.idioma"], "direction": "toTarget", "prompt": "dil", "answers": ["el idioma", "un idioma"], "feedback": [{ "answer": "la idioma", "note": "-a ile bitse de idioma erildir: el idioma." }, { "answer": "una idioma", "note": "-a ile bitse de idioma erildir: un idioma." }] },
+        { "id": "tr-es.u04.l05.e13", "type": "typeAnswer", "itemIds": ["item.que_es_esto"], "targetItemIds": ["item.que_es_esto"], "direction": "toTarget", "prompt": "Bu ne?", "answers": ["¿Qué es esto?"] },
+        { "id": "tr-es.u04.l05.e14", "type": "typeAnswer", "itemIds": ["item.ser", "item.un", "item.problema"], "targetItemIds": ["item.problema"], "direction": "toSource", "prompt": "Es un problema.", "answers": ["Bu bir sorun.", "Bir sorun.", "Bu bir problem.", "Bir problem.", "Bu bir sorundur."] },
+        { "id": "tr-es.u04.l05.e15", "type": "typeAnswer", "itemIds": ["item.ventana"], "targetItemIds": ["item.ventana"], "direction": "toSource", "prompt": "la ventana", "answers": ["pencere"] }
+      ]
+    },
+    {
+      "id": "tr-es.u04.l06",
+      "order": 6,
+      "kind": "sectionReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u04.l06.e01", "type": "matchPairs", "itemIds": ["item.hola", "item.gracias", "item.buenas_noches", "item.de_nada", "item.perdon"], "targetItemIds": ["item.hola", "item.gracias", "item.buenas_noches", "item.de_nada", "item.perdon"], "pairs": [
+          { "itemId": "item.hola", "target": "hola", "source": "merhaba" },
+          { "itemId": "item.gracias", "target": "gracias", "source": "teşekkürler" },
+          { "itemId": "item.buenas_noches", "target": "buenas noches", "source": "iyi geceler" },
+          { "itemId": "item.de_nada", "target": "de nada", "source": "rica ederim" },
+          { "itemId": "item.perdon", "target": "perdón", "source": "pardon" }
+        ] },
+        { "id": "tr-es.u04.l06.e02", "type": "matchPairs", "itemIds": ["item.yo", "item.nosotros", "item.ellas", "item.usted", "item.vosotros"], "targetItemIds": ["item.yo", "item.nosotros", "item.ellas", "item.usted", "item.vosotros"], "pairs": [
+          { "itemId": "item.yo", "target": "yo", "source": "ben" },
+          { "itemId": "item.nosotros", "target": "nosotros", "source": "biz" },
+          { "itemId": "item.ellas", "target": "ellas", "source": "onlar (kadınlar)" },
+          { "itemId": "item.usted", "target": "usted", "source": "siz (nezaket)" },
+          { "itemId": "item.vosotros", "target": "vosotros", "source": "siz (samimi)" }
+        ] },
+        { "id": "tr-es.u04.l06.e03", "type": "matchPairs", "itemIds": ["item.cinco", "item.ocho", "item.diez", "item.perro", "item.llave"], "targetItemIds": ["item.cinco", "item.ocho", "item.diez", "item.perro", "item.llave"], "pairs": [
+          { "itemId": "item.cinco", "target": "cinco", "source": "beş" },
+          { "itemId": "item.ocho", "target": "ocho", "source": "sekiz" },
+          { "itemId": "item.diez", "target": "diez", "source": "on" },
+          { "itemId": "item.perro", "target": "el perro", "source": "köpek" },
+          { "itemId": "item.llave", "target": "la llave", "source": "anahtar" }
+        ] },
+        { "id": "tr-es.u04.l06.e04", "type": "matchPairs", "itemIds": ["item.casa", "item.coche", "item.dia", "item.mano", "item.silla"], "targetItemIds": ["item.casa", "item.coche", "item.dia", "item.mano", "item.silla"], "pairs": [
+          { "itemId": "item.casa", "target": "la casa", "source": "ev" },
+          { "itemId": "item.coche", "target": "el coche", "source": "araba" },
+          { "itemId": "item.dia", "target": "el día", "source": "gün" },
+          { "itemId": "item.mano", "target": "la mano", "source": "el (vücut)" },
+          { "itemId": "item.silla", "target": "la silla", "source": "sandalye" }
+        ] },
+        { "id": "tr-es.u04.l06.e05", "type": "fillBlank", "itemIds": ["item.ellos", "item.ser", "item.de", "item.espanya"], "targetItemIds": ["item.ser"], "sentence": "Ellos ___ de España.", "translation": "Onlar İspanya'dan.", "choices": ["son", "es", "sois"], "answers": ["son"], "feedback": [{ "answer": "es", "note": "ellos çoğuldur: ellos son." }, { "answer": "sois", "note": "sois vosotros ile kullanılır. ellos ile son." }] },
+        { "id": "tr-es.u04.l06.e06", "type": "fillBlank", "itemIds": ["item.buenas_noches"], "targetItemIds": ["item.buenas_noches"], "sentence": "Buenas ___.", "translation": "İyi geceler.", "choices": ["noches", "días", "luego"], "answers": ["noches"], "feedback": [{ "answer": "días", "note": "día erildir: buenos días. İyi geceler = buenas noches." }] },
+        { "id": "tr-es.u04.l06.e07", "type": "wordBank", "itemIds": ["item.hola", "item.me_llamo", "item.ser", "item.de", "item.turquia"], "targetItemIds": ["item.me_llamo", "item.turquia"], "direction": "toTarget", "prompt": "Merhaba, adım Elif. Türkiye'denim.", "answer": "Hola, me llamo Elif. Soy de Turquía.", "distractors": ["eres", "turca", "te"] },
+        { "id": "tr-es.u04.l06.e08", "type": "wordBank", "itemIds": ["item.que_tal", "item.muy", "item.bien", "item.gracias"], "targetItemIds": ["item.que_tal", "item.muy"], "direction": "toTarget", "prompt": "Nasılsın? Çok iyiyim, teşekkürler.", "answer": "¿Qué tal? Muy bien, gracias.", "distractors": ["mal", "tú", "de"] },
+        { "id": "tr-es.u04.l06.e09", "type": "listenTap", "itemIds": ["item.numero", "item.ser", "item.nueve", "item.cuatro", "item.siete"], "targetItemIds": ["item.nueve", "item.cuatro", "item.siete"], "answer": "El número es nueve, cuatro, siete.", "distractors": ["seis", "ocho", "dos"], "slowAudio": true },
+        { "id": "tr-es.u04.l06.e10", "type": "listenTap", "itemIds": ["item.encantada", "item.ser", "item.y", "item.espanyol"], "targetItemIds": ["item.encantada", "item.espanyol"], "answer": "Encantada. Soy Ana y soy española.", "distractors": ["encantado", "español", "eres"], "slowAudio": true },
+        { "id": "tr-es.u04.l06.e11", "type": "typeAnswer", "itemIds": ["item.ser", "item.una", "item.llave"], "targetItemIds": ["item.una", "item.llave"], "direction": "toTarget", "prompt": "Bu bir anahtar.", "answers": ["Es una llave.", "Esto es una llave."], "feedback": [{ "answer": "Es un llave", "note": "llave dişildir (la llave): una llave." }] },
+        { "id": "tr-es.u04.l06.e12", "type": "typeAnswer", "itemIds": ["item.ellas", "item.ser", "item.espanyol"], "targetItemIds": ["item.espanyol"], "direction": "toTarget", "prompt": "Onlar İspanyol. (İkisi de kadın.)", "answers": ["Son españolas.", "Ellas son españolas."], "feedback": [{ "answer": "Ellas son españoles", "note": "Yalnızca kadınlardan oluşan bir grup: españolas." }, { "answer": "Ellas es española", "note": "ellas çoğuldur: ellas son españolas." }] },
+        { "id": "tr-es.u04.l06.e13", "type": "typeAnswer", "itemIds": ["item.hasta_manyana", "item.senyora"], "targetItemIds": ["item.hasta_manyana"], "direction": "toSource", "prompt": "Hasta mañana, señora.", "answers": ["Yarın görüşürüz hanımefendi.", "Yarın görüşmek üzere hanımefendi."] },
+        { "id": "tr-es.u04.l06.e14", "type": "typeAnswer", "itemIds": ["item.un", "item.coche", "item.y", "item.una", "item.moto"], "targetItemIds": ["item.coche", "item.moto"], "direction": "toTarget", "prompt": "bir araba ve bir motosiklet", "answers": ["un coche y una moto"], "feedback": [{ "answer": "un coche y un moto", "note": "-o ile bitse de moto dişildir: una moto." }] },
+        { "id": "tr-es.u04.l06.e15", "type": "selectMeaning", "itemIds": ["item.ventana"], "targetItemIds": ["item.ventana"], "direction": "toTarget", "prompt": "pencere", "choices": ["la puerta", "la ventana", "la silla"], "answerIndex": 1 }
+      ]
+    }
+  ]
+}
