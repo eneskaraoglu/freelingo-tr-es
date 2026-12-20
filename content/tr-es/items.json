@@ -60,6 +60,38 @@
     { "id": "item.turco", "text": "turco", "translations": ["Türk", "Türkçe"], "pos": "adj", "cefr": "preA1", "note": "Kadın için turca. Milliyet ve dil adları küçük harfle yazılır. Dil: el turco = Türkçe.", "grammar": { "lang": "es", "kind": "adj", "forms": { "ms": "turco", "fs": "turca", "mp": "turcos", "fp": "turcas" } } },
     { "id": "item.espanyol", "text": "español", "translations": ["İspanyol", "İspanyolca"], "pos": "adj", "cefr": "preA1", "note": "Kadın için española. Dil: el español = İspanyolca.", "grammar": { "lang": "es", "kind": "adj", "forms": { "ms": "español", "fs": "española", "mp": "españoles", "fp": "españolas" } } },
     { "id": "item.ingles", "text": "inglés", "translations": ["İngiliz", "İngilizce"], "pos": "adj", "cefr": "preA1", "note": "Kadın için inglesa (aksan düşer). Dil: el inglés = İngilizce.", "grammar": { "lang": "es", "kind": "adj", "forms": { "ms": "inglés", "fs": "inglesa", "mp": "ingleses", "fp": "inglesas" } } },
-    { "id": "item.aleman", "text": "alemán", "translations": ["Alman", "Almanca"], "pos": "adj", "cefr": "preA1", "note": "Kadın için alemana (aksan düşer). Dil: el alemán = Almanca.", "grammar": { "lang": "es", "kind": "adj", "forms": { "ms": "alemán", "fs": "alemana", "mp": "alemanes", "fp": "alemanas" } } }
+    { "id": "item.aleman", "text": "alemán", "translations": ["Alman", "Almanca"], "pos": "adj", "cefr": "preA1", "note": "Kadın için alemana (aksan düşer). Dil: el alemán = Almanca.", "grammar": { "lang": "es", "kind": "adj", "forms": { "ms": "alemán", "fs": "alemana", "mp": "alemanes", "fp": "alemanas" } } },
+
+    { "id": "item.cero", "text": "cero", "translations": ["sıfır", "0"], "pos": "numeral", "cefr": "preA1", "note": "c + e İspanya'da /θ/: \"thero\".", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.uno", "text": "uno", "translations": ["bir", "1"], "pos": "numeral", "cefr": "preA1", "note": "Bir ismin önünde un / una olur (4. ünite).", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.dos", "text": "dos", "translations": ["iki", "2"], "pos": "numeral", "cefr": "preA1", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.tres", "text": "tres", "translations": ["üç", "3"], "pos": "numeral", "cefr": "preA1", "note": "r dil ucuyla bir kez vurularak söylenir.", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.cuatro", "text": "cuatro", "translations": ["dört", "4"], "pos": "numeral", "cefr": "preA1", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.cinco", "text": "cinco", "translations": ["beş", "5"], "pos": "numeral", "cefr": "preA1", "note": "c + i İspanya'da /θ/: \"thinko\".", "grammar": { "lang": "es", "kind": "other" } },
+
+    { "id": "item.seis", "text": "seis", "translations": ["altı", "6"], "pos": "numeral", "cefr": "preA1", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.siete", "text": "siete", "translations": ["yedi", "7"], "pos": "numeral", "cefr": "preA1", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.ocho", "text": "ocho", "translations": ["sekiz", "8"], "pos": "numeral", "cefr": "preA1", "note": "ch = ç: \"oço\".", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.nueve", "text": "nueve", "translations": ["dokuz", "9"], "pos": "numeral", "cefr": "preA1", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.diez", "text": "diez", "translations": ["on", "10"], "pos": "numeral", "cefr": "preA1", "note": "z İspanya'da /θ/: \"dieth\".", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.numero", "text": "el número", "translations": ["sayı", "numara"], "pos": "noun", "cefr": "preA1", "note": "Vurgu ú üzerinde: NÚ-me-ro.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los números" } },
+    { "id": "item.telefono", "text": "el teléfono", "translations": ["telefon"], "pos": "noun", "cefr": "preA1", "note": "el número de teléfono = telefon numarası.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los teléfonos" } },
+
+    { "id": "item.manyana", "text": "mañana", "translations": ["yarın", "sabah"], "pos": "adverb", "cefr": "preA1", "note": "ñ = \"ny\": \"manyana\". Yarın anlamında artikelsiz; la mañana = sabah.", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.ninyo", "text": "el niño", "translations": ["erkek çocuk", "çocuk", "oğlan"], "pos": "noun", "cefr": "preA1", "note": "ñ = \"ny\": \"ninyo\". Kız çocuk: la niña.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los niños" } },
+    { "id": "item.ninya", "text": "la niña", "translations": ["kız çocuk", "kız"], "pos": "noun", "cefr": "preA1", "note": "ñ = \"ny\": \"ninya\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las niñas" } },
+    { "id": "item.calle", "text": "la calle", "translations": ["sokak", "cadde"], "pos": "noun", "cefr": "preA1", "note": "ll = \"y\": \"caye\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las calles" } },
+    { "id": "item.llave", "text": "la llave", "translations": ["anahtar"], "pos": "noun", "cefr": "preA1", "note": "ll = \"y\": \"yave\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las llaves" } },
+    { "id": "item.playa", "text": "la playa", "translations": ["plaj", "kumsal"], "pos": "noun", "cefr": "preA1", "note": "y ünlüden önce Türkçedeki y gibi okunur; ll ile aynı ses.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las playas" } },
+    { "id": "item.chocolate", "text": "el chocolate", "translations": ["çikolata"], "pos": "noun", "cefr": "preA1", "note": "ch = ç: \"çokolate\".", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los chocolates" } },
+
+    { "id": "item.perro", "text": "el perro", "translations": ["köpek"], "pos": "noun", "cefr": "preA1", "note": "Çift rr dil ucu titreterek söylenir. pero (tek r) = ama.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los perros" } },
+    { "id": "item.zumo", "text": "el zumo", "translations": ["meyve suyu"], "pos": "noun", "cefr": "preA1", "note": "z İspanya'da /θ/: \"thumo\".", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los zumos", "regional": { "latam": "Latin Amerika'da el jugo denir." } }},
+    { "id": "item.queso", "text": "el queso", "translations": ["peynir"], "pos": "noun", "cefr": "preA1", "note": "qu = \"k\": \"keso\"; u okunmaz.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los quesos" } },
+    { "id": "item.guitarra", "text": "la guitarra", "translations": ["gitar"], "pos": "noun", "cefr": "preA1", "note": "gu + i = \"g\"; u okunmaz: \"gitara\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las guitarras" } },
+    { "id": "item.ajo", "text": "el ajo", "translations": ["sarımsak"], "pos": "noun", "cefr": "preA1", "note": "j gırtlaktan, sert bir h gibi: \"aho\" (/x/).", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los ajos" } },
+    { "id": "item.hora", "text": "la hora", "translations": ["saat"], "pos": "noun", "cefr": "preA1", "note": "h okunmaz: \"ora\". Zaman anlamında saat.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las horas" } },
+    { "id": "item.hijo", "text": "el hijo", "translations": ["oğul", "erkek evlat"], "pos": "noun", "cefr": "preA1", "note": "h okunmaz, j /x/: \"iho\". Kız evlat: la hija.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los hijos" } },
+    { "id": "item.cerveza", "text": "la cerveza", "translations": ["bira"], "pos": "noun", "cefr": "preA1", "note": "c ve z İspanya'da /θ/: \"therbetha\"; v, b gibi okunur.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las cervezas" } }
   ]
 }

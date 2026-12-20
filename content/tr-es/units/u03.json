@@ -1,0 +1,168 @@
+{
+  "id": "tr-es.u03",
+  "sectionId": "tr-es.s1",
+  "order": 3,
+  "title": "Sonidos y números",
+  "canDo": "İspanyolca harfleri doğru okuyabilir, 0'dan 10'a kadar sayabilir, telefon numaramı söyleyebilirim.",
+  "guidebook": "## Yazıldığı gibi okunur\n\nİspanyolcada ünlüler (a, e, i, o, u) Türkçedeki gibi, hep aynı biçimde okunur. Çoğu ünsüz de Türkçedekine benzer. Farklı olanlar şunlar:\n\n- **h** okunmaz: *hora* = \"ora\", *hijo* = \"iho\".\n- **j** ve **ge, gi** gırtlaktan gelen sert bir h sesidir: *ajo* = \"aho\".\n- **ñ** = \"ny\": *niño* = \"ninyo\", *mañana* = \"manyana\".\n- **ll** ve ünlüden önce **y** = Türkçedeki y: *calle* = \"caye\", *llave* = \"yave\", *playa*.\n- **ch** = ç: *ocho* = \"oço\", *chocolate*.\n- **qu** = k, **gu** (e ve i önünde) = g; u okunmaz: *queso* = \"keso\", *guitarra* = \"gitara\".\n- **c** (a, o, u önünde) = k: *cuatro*, *cinco*'nun ilk sesi ise farklıdır, aşağıya bak.\n- **v** de **b** gibi okunur: *nueve*, *cerveza*.\n\n## İspanya'nın sesi: /θ/\n\nİspanya'da **z** ve **ce, ci** hecelerindeki **c**, dil ucu ön dişlerin arasındayken söylenir; İngilizce *think* kelimesindeki ses: *cero*, *cinco*, *diez*, *zumo*, *cerveza*. Latin Amerika'da ve Endülüs'ün bir bölümünde bu ses s gibi söylenir (*seseo*); ikisi de doğrudur, bu kurs İspanya söylenişini kullanır.\n\n## r ve rr\n\n- Tek **r** dil ucuyla bir kez vurulur: *pero* (ama), *hora*.\n- Kelime başındaki r ve çift **rr** dil ucu titretilerek söylenir: *perro* (köpek), *guitarra*.\n\n*pero* ile *perro* farklı kelimelerdir: **Pero el perro no es español.** = Ama köpek İspanyol değil.\n\n## Sayılar 0–10\n\n- **cero** 0, **uno** 1, **dos** 2, **tres** 3, **cuatro** 4, **cinco** 5\n- **seis** 6, **siete** 7, **ocho** 8, **nueve** 9, **diez** 10\n\nTelefon numaraları rakam rakam ya da ikişer ikişer söylenir: *seis, cero, dos, ocho*.\n\n## Vurgu ve aksan\n\nÜnlüyle, -n ya da -s ile biten kelimelerde vurgu sondan bir önceki hecededir: *ca-sa*, *NI-ño*. Öteki ünsüzlerle bitenlerde son hecededir: *es-pa-ÑOL*. Bu kurala uymayan kelimelerde vurgulu ünlünün üstüne aksan konur: *nú-me-ro*, *te-LÉ-fo-no*, *a-DIÓS*. Yani aksan nerede vurgu yapacağını gösterir.\n\n## el ve la, de\n\nBu ünitedeki isimler **el** ya da **la** ile yazılmıştır: *el perro*, *la llave*. Bunlar artikeldir; 4. ünitede öğreneceksin. Şimdiden isimleri artikelleriyle birlikte öğren.\n\n**de** iki isim arasında \"-nın\" anlamına da gelir: *el hijo de Ana* = Ana'nın oğlu, *el número de teléfono* = telefon numarası.\n\n## Türkçe konuşanlar için dikkat\n\n- *cinco*, *cero*, *diez*: İspanya'da s değil /θ/; ama yazarken c ve z kullanılır.\n- *perro* (köpek) yerine *pero* (ama) yazma: rr titrek, r tek vuruştur.\n- **h** hiç okunmaz, ama yazılır: *hora*, *hijo*, *hola*.\n- **j** Türkçedeki j değildir: *ajo* \"aho\" diye okunur.",
+  "lessons": [
+    {
+      "id": "tr-es.u03.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.cero", "item.uno", "item.dos", "item.tres", "item.cuatro", "item.cinco"],
+      "exercises": [
+        { "id": "tr-es.u03.l01.e01", "type": "selectMeaning", "itemIds": ["item.uno"], "targetItemIds": ["item.uno"], "direction": "toSource", "prompt": "uno", "choices": ["bir", "iki", "üç"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l01.e02", "type": "selectMeaning", "itemIds": ["item.tres"], "targetItemIds": ["item.tres"], "direction": "toSource", "prompt": "tres", "choices": ["iki", "üç", "beş"], "answerIndex": 1 },
+        { "id": "tr-es.u03.l01.e03", "type": "selectMeaning", "itemIds": ["item.cuatro"], "targetItemIds": ["item.cuatro"], "direction": "toTarget", "prompt": "dört", "choices": ["cuatro", "cinco", "cero"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l01.e04", "type": "matchPairs", "itemIds": ["item.cero", "item.uno", "item.dos", "item.tres", "item.cuatro"], "targetItemIds": ["item.cero", "item.uno", "item.dos", "item.tres", "item.cuatro"], "pairs": [
+          { "itemId": "item.cero", "target": "cero", "source": "sıfır" },
+          { "itemId": "item.uno", "target": "uno", "source": "bir" },
+          { "itemId": "item.dos", "target": "dos", "source": "iki" },
+          { "itemId": "item.tres", "target": "tres", "source": "üç" },
+          { "itemId": "item.cuatro", "target": "cuatro", "source": "dört" }
+        ] },
+        { "id": "tr-es.u03.l01.e05", "type": "selectMeaning", "itemIds": ["item.cinco"], "targetItemIds": ["item.cinco"], "direction": "toSource", "prompt": "cinco", "choices": ["dört", "sıfır", "beş"], "answerIndex": 2 },
+        { "id": "tr-es.u03.l01.e06", "type": "selectMeaning", "itemIds": ["item.dos"], "targetItemIds": ["item.dos"], "direction": "toTarget", "prompt": "iki", "choices": ["tres", "dos", "uno"], "answerIndex": 1 },
+        { "id": "tr-es.u03.l01.e07", "type": "listenTap", "itemIds": ["item.uno", "item.dos", "item.tres"], "targetItemIds": ["item.uno", "item.dos", "item.tres"], "answer": "Uno, dos, tres.", "distractors": ["cuatro", "cinco"], "slowAudio": true },
+        { "id": "tr-es.u03.l01.e08", "type": "wordBank", "itemIds": ["item.tres", "item.cuatro", "item.cinco"], "targetItemIds": ["item.cinco"], "direction": "toTarget", "prompt": "Üç, dört, beş.", "answer": "Tres, cuatro, cinco.", "distractors": ["dos", "cero"] },
+        { "id": "tr-es.u03.l01.e09", "type": "speak", "itemIds": ["item.cero", "item.uno", "item.dos", "item.tres", "item.cuatro", "item.cinco"], "targetItemIds": ["item.cero", "item.cinco"], "text": "Cero, uno, dos, tres, cuatro, cinco.", "translation": "Sıfır, bir, iki, üç, dört, beş." },
+        { "id": "tr-es.u03.l01.e10", "type": "wordBank", "itemIds": ["item.cinco", "item.cuatro", "item.tres", "item.dos", "item.uno", "item.cero"], "targetItemIds": ["item.cero"], "direction": "toSource", "prompt": "Cinco, cuatro, tres, dos, uno, cero.", "answer": "Beş, dört, üç, iki, bir, sıfır.", "distractors": ["altı", "on"] },
+        { "id": "tr-es.u03.l01.e11", "type": "typeAnswer", "itemIds": ["item.cinco"], "targetItemIds": ["item.cinco"], "direction": "toTarget", "prompt": "beş", "answers": ["cinco"] },
+        { "id": "tr-es.u03.l01.e12", "type": "typeAnswer", "itemIds": ["item.cuatro"], "targetItemIds": ["item.cuatro"], "direction": "toSource", "prompt": "cuatro", "answers": ["dört", "4"] },
+        { "id": "tr-es.u03.l01.e13", "type": "typeAnswer", "itemIds": ["item.cero"], "targetItemIds": ["item.cero"], "direction": "toTarget", "prompt": "sıfır", "answers": ["cero"] }
+      ]
+    },
+    {
+      "id": "tr-es.u03.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.seis", "item.siete", "item.ocho", "item.nueve", "item.diez", "item.numero", "item.telefono"],
+      "exercises": [
+        { "id": "tr-es.u03.l02.e01", "type": "selectMeaning", "itemIds": ["item.seis"], "targetItemIds": ["item.seis"], "direction": "toSource", "prompt": "seis", "choices": ["altı", "yedi", "üç"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l02.e02", "type": "selectMeaning", "itemIds": ["item.ocho"], "targetItemIds": ["item.ocho"], "direction": "toSource", "prompt": "ocho", "choices": ["dokuz", "sekiz", "iki"], "answerIndex": 1 },
+        { "id": "tr-es.u03.l02.e03", "type": "selectMeaning", "itemIds": ["item.diez"], "targetItemIds": ["item.diez"], "direction": "toTarget", "prompt": "on", "choices": ["diez", "dos", "nueve"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l02.e04", "type": "matchPairs", "itemIds": ["item.seis", "item.siete", "item.ocho", "item.nueve", "item.diez"], "targetItemIds": ["item.seis", "item.siete", "item.ocho", "item.nueve", "item.diez"], "pairs": [
+          { "itemId": "item.seis", "target": "seis", "source": "altı" },
+          { "itemId": "item.siete", "target": "siete", "source": "yedi" },
+          { "itemId": "item.ocho", "target": "ocho", "source": "sekiz" },
+          { "itemId": "item.nueve", "target": "nueve", "source": "dokuz" },
+          { "itemId": "item.diez", "target": "diez", "source": "on" }
+        ] },
+        { "id": "tr-es.u03.l02.e05", "type": "selectMeaning", "itemIds": ["item.telefono"], "targetItemIds": ["item.telefono"], "direction": "toSource", "prompt": "el teléfono", "choices": ["ad", "telefon", "numara"], "answerIndex": 1 },
+        { "id": "tr-es.u03.l02.e06", "type": "selectMeaning", "itemIds": ["item.numero"], "targetItemIds": ["item.numero"], "direction": "toSource", "prompt": "el número", "choices": ["numara", "telefon", "ad"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l02.e07", "type": "listenTap", "itemIds": ["item.seis", "item.siete", "item.ocho", "item.nueve", "item.diez"], "targetItemIds": ["item.siete", "item.nueve"], "answer": "Seis, siete, ocho, nueve, diez.", "distractors": ["cinco", "tres"], "slowAudio": true },
+        { "id": "tr-es.u03.l02.e08", "type": "listenTap", "itemIds": ["item.numero", "item.telefono", "item.ser", "item.seis", "item.cero", "item.dos", "item.ocho"], "targetItemIds": ["item.numero", "item.telefono"], "answer": "El número de teléfono es seis, cero, dos, ocho.", "distractors": ["siete", "nueve", "uno"], "slowAudio": true },
+        { "id": "tr-es.u03.l02.e09", "type": "speak", "itemIds": ["item.numero", "item.telefono", "item.ser", "item.seis", "item.cero", "item.dos", "item.ocho"], "targetItemIds": ["item.numero", "item.telefono"], "text": "El número de teléfono es seis, cero, dos, ocho.", "translation": "Telefon numarası altı, sıfır, iki, sekiz." },
+        { "id": "tr-es.u03.l02.e10", "type": "wordBank", "itemIds": ["item.numero", "item.ser", "item.siete", "item.nueve", "item.diez"], "targetItemIds": ["item.numero"], "direction": "toTarget", "prompt": "Numara yedi, dokuz, on.", "answer": "El número es siete, nueve, diez.", "distractors": ["seis", "ocho", "teléfono"] },
+        { "id": "tr-es.u03.l02.e11", "type": "typeAnswer", "itemIds": ["item.ocho"], "targetItemIds": ["item.ocho"], "direction": "toTarget", "prompt": "sekiz", "answers": ["ocho"] },
+        { "id": "tr-es.u03.l02.e12", "type": "typeAnswer", "itemIds": ["item.diez"], "targetItemIds": ["item.diez"], "direction": "toTarget", "prompt": "on", "answers": ["diez"], "feedback": [{ "answer": "dies", "note": "z ile yazılır: diez. İspanya'da z /θ/ okunur." }] },
+        { "id": "tr-es.u03.l02.e13", "type": "typeAnswer", "itemIds": ["item.telefono"], "targetItemIds": ["item.telefono"], "direction": "toSource", "prompt": "el teléfono", "answers": ["telefon"] },
+        { "id": "tr-es.u03.l02.e14", "type": "typeAnswer", "itemIds": ["item.nueve", "item.siete", "item.seis"], "targetItemIds": ["item.nueve", "item.siete", "item.seis"], "direction": "toSource", "prompt": "Nueve, siete, seis.", "answers": ["Dokuz, yedi, altı."] }
+      ]
+    },
+    {
+      "id": "tr-es.u03.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.manyana", "item.ninyo", "item.ninya", "item.calle", "item.llave", "item.playa", "item.chocolate"],
+      "exercises": [
+        { "id": "tr-es.u03.l03.e01", "type": "selectMeaning", "itemIds": ["item.ninyo"], "targetItemIds": ["item.ninyo"], "direction": "toSource", "prompt": "el niño", "choices": ["erkek çocuk", "kız çocuk", "sokak"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l03.e02", "type": "selectMeaning", "itemIds": ["item.llave"], "targetItemIds": ["item.llave"], "direction": "toSource", "prompt": "la llave", "choices": ["plaj", "anahtar", "telefon"], "answerIndex": 1 },
+        { "id": "tr-es.u03.l03.e03", "type": "selectMeaning", "itemIds": ["item.playa"], "targetItemIds": ["item.playa"], "direction": "toTarget", "prompt": "plaj", "choices": ["la calle", "la llave", "la playa"], "answerIndex": 2 },
+        { "id": "tr-es.u03.l03.e04", "type": "matchPairs", "itemIds": ["item.ninyo", "item.ninya", "item.calle", "item.llave", "item.chocolate"], "targetItemIds": ["item.ninyo", "item.ninya", "item.calle", "item.llave", "item.chocolate"], "pairs": [
+          { "itemId": "item.ninyo", "target": "el niño", "source": "erkek çocuk" },
+          { "itemId": "item.ninya", "target": "la niña", "source": "kız çocuk" },
+          { "itemId": "item.calle", "target": "la calle", "source": "sokak" },
+          { "itemId": "item.llave", "target": "la llave", "source": "anahtar" },
+          { "itemId": "item.chocolate", "target": "el chocolate", "source": "çikolata" }
+        ] },
+        { "id": "tr-es.u03.l03.e05", "type": "selectMeaning", "itemIds": ["item.manyana"], "targetItemIds": ["item.manyana"], "direction": "toSource", "prompt": "mañana", "choices": ["yarın", "iyi", "hayır"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l03.e06", "type": "selectMeaning", "itemIds": ["item.chocolate"], "targetItemIds": ["item.chocolate"], "direction": "toTarget", "prompt": "çikolata", "choices": ["el chocolate", "la calle", "el niño"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l03.e07", "type": "wordBank", "itemIds": ["item.ninyo", "item.ser", "item.espanyol", "item.y", "item.ninya", "item.turco"], "targetItemIds": ["item.ninyo", "item.ninya"], "direction": "toTarget", "prompt": "Erkek çocuk İspanyol, kız çocuk Türk.", "answer": "El niño es español y la niña es turca.", "distractors": ["turco", "española", "son"], "feedback": [{ "answer": "El niño es español y la niña es turco.", "note": "niña bir kız: turca." }] },
+        { "id": "tr-es.u03.l03.e08", "type": "wordBank", "itemIds": ["item.llave", "item.por_favor"], "targetItemIds": ["item.llave"], "direction": "toTarget", "prompt": "Anahtar, lütfen.", "answer": "La llave, por favor.", "distractors": ["playa", "calle", "gracias"] },
+        { "id": "tr-es.u03.l03.e09", "type": "listenTap", "itemIds": ["item.llave", "item.si", "item.claro"], "targetItemIds": ["item.llave"], "answer": "¿La llave? Sí, claro.", "distractors": ["calle", "playa", "no"], "slowAudio": true },
+        { "id": "tr-es.u03.l03.e10", "type": "speak", "itemIds": ["item.llave", "item.si", "item.claro"], "targetItemIds": ["item.llave"], "text": "¿La llave? Sí, claro.", "translation": "Anahtar mı? Evet, tabii." },
+        { "id": "tr-es.u03.l03.e11", "type": "fillBlank", "itemIds": ["item.hasta_manyana", "item.manyana"], "targetItemIds": ["item.manyana"], "sentence": "Hasta ___.", "translation": "Yarın görüşürüz.", "choices": ["mañana", "luego", "noches"], "answers": ["mañana"], "feedback": [{ "answer": "luego", "note": "hasta luego = görüşürüz. Yarın = mañana: hasta mañana." }] },
+        { "id": "tr-es.u03.l03.e12", "type": "typeAnswer", "itemIds": ["item.llave"], "targetItemIds": ["item.llave"], "direction": "toTarget", "prompt": "anahtar", "answers": ["la llave", "una llave"], "feedback": [{ "answer": "la yave", "note": "ll ile yazılır, \"y\" diye okunur: la llave." }, { "answer": "llave", "note": "İsimleri artikelleriyle öğren: la llave (4. ünite)." }] },
+        { "id": "tr-es.u03.l03.e13", "type": "typeAnswer", "itemIds": ["item.calle"], "targetItemIds": ["item.calle"], "direction": "toSource", "prompt": "la calle", "answers": ["sokak", "cadde"] },
+        { "id": "tr-es.u03.l03.e14", "type": "typeAnswer", "itemIds": ["item.ninya"], "targetItemIds": ["item.ninya"], "direction": "toTarget", "prompt": "kız çocuk", "answers": ["la niña", "una niña"] }
+      ]
+    },
+    {
+      "id": "tr-es.u03.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.perro", "item.zumo", "item.queso", "item.guitarra", "item.ajo", "item.hora", "item.hijo", "item.cerveza"],
+      "exercises": [
+        { "id": "tr-es.u03.l04.e01", "type": "selectMeaning", "itemIds": ["item.perro"], "targetItemIds": ["item.perro"], "direction": "toSource", "prompt": "el perro", "choices": ["köpek", "ama", "peynir"], "answerIndex": 0, "note": "perro (çift r) = köpek; pero (tek r) = ama." },
+        { "id": "tr-es.u03.l04.e02", "type": "selectMeaning", "itemIds": ["item.queso"], "targetItemIds": ["item.queso"], "direction": "toSource", "prompt": "el queso", "choices": ["sarımsak", "peynir", "bira"], "answerIndex": 1 },
+        { "id": "tr-es.u03.l04.e03", "type": "selectMeaning", "itemIds": ["item.zumo"], "targetItemIds": ["item.zumo"], "direction": "toTarget", "prompt": "meyve suyu", "choices": ["el zumo", "el queso", "la cerveza"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l04.e04", "type": "matchPairs", "itemIds": ["item.perro", "item.queso", "item.guitarra", "item.ajo", "item.hijo"], "targetItemIds": ["item.perro", "item.queso", "item.guitarra", "item.ajo", "item.hijo"], "pairs": [
+          { "itemId": "item.perro", "target": "el perro", "source": "köpek" },
+          { "itemId": "item.queso", "target": "el queso", "source": "peynir" },
+          { "itemId": "item.guitarra", "target": "la guitarra", "source": "gitar" },
+          { "itemId": "item.ajo", "target": "el ajo", "source": "sarımsak" },
+          { "itemId": "item.hijo", "target": "el hijo", "source": "oğul" }
+        ] },
+        { "id": "tr-es.u03.l04.e05", "type": "selectMeaning", "itemIds": ["item.cerveza"], "targetItemIds": ["item.cerveza"], "direction": "toSource", "prompt": "la cerveza", "choices": ["gitar", "saat", "bira"], "answerIndex": 2 },
+        { "id": "tr-es.u03.l04.e06", "type": "selectMeaning", "itemIds": ["item.hora"], "targetItemIds": ["item.hora"], "direction": "toSource", "prompt": "la hora", "choices": ["saat", "oğul", "sokak"], "answerIndex": 0 },
+        { "id": "tr-es.u03.l04.e07", "type": "wordBank", "itemIds": ["item.queso", "item.ser", "item.espanyol", "item.y", "item.cerveza", "item.aleman"], "targetItemIds": ["item.queso", "item.cerveza"], "direction": "toTarget", "prompt": "Peynir İspanyol, bira Alman.", "answer": "El queso es español y la cerveza es alemana.", "distractors": ["alemán", "española", "son"], "feedback": [{ "answer": "El queso es español y la cerveza es alemán.", "note": "cerveza dişil bir kelimedir (la cerveza): alemana." }] },
+        { "id": "tr-es.u03.l04.e08", "type": "wordBank", "itemIds": ["item.zumo", "item.por_favor"], "targetItemIds": ["item.zumo"], "direction": "toTarget", "prompt": "Meyve suyu, lütfen.", "answer": "Zumo, por favor.", "distractors": ["queso", "gracias", "ajo"] },
+        { "id": "tr-es.u03.l04.e09", "type": "listenTap", "itemIds": ["item.hijo", "item.ser", "item.aleman"], "targetItemIds": ["item.hijo"], "answer": "El hijo de Ana es alemán.", "distractors": ["alemana", "pero", "son"], "slowAudio": true },
+        { "id": "tr-es.u03.l04.e10", "type": "speak", "itemIds": ["item.pero", "item.perro", "item.no", "item.ser", "item.espanyol"], "targetItemIds": ["item.perro"], "text": "Pero el perro no es español.", "translation": "Ama köpek İspanyol değil." },
+        { "id": "tr-es.u03.l04.e11", "type": "fillBlank", "itemIds": ["item.perro", "item.ser", "item.espanyol"], "targetItemIds": ["item.perro"], "sentence": "El ___ es español.", "translation": "Köpek İspanyol.", "choices": ["perro", "pero", "queso"], "answers": ["perro"], "feedback": [{ "answer": "pero", "note": "pero (tek r) = ama. Köpek = perro (çift r, titrek)." }] },
+        { "id": "tr-es.u03.l04.e12", "type": "typeAnswer", "itemIds": ["item.perro"], "targetItemIds": ["item.perro"], "direction": "toTarget", "prompt": "köpek", "answers": ["el perro", "un perro"], "feedback": [{ "answer": "el pero", "note": "Köpek çift r ile yazılır: perro. pero (tek r) = ama." }, { "answer": "perro", "note": "İsimleri artikelleriyle öğren: el perro (4. ünite)." }] },
+        { "id": "tr-es.u03.l04.e13", "type": "typeAnswer", "itemIds": ["item.cerveza"], "targetItemIds": ["item.cerveza"], "direction": "toTarget", "prompt": "bira", "answers": ["la cerveza", "una cerveza"] },
+        { "id": "tr-es.u03.l04.e14", "type": "typeAnswer", "itemIds": ["item.ajo"], "targetItemIds": ["item.ajo"], "direction": "toSource", "prompt": "el ajo", "answers": ["sarımsak"] }
+      ]
+    },
+    {
+      "id": "tr-es.u03.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u03.l05.e01", "type": "matchPairs", "itemIds": ["item.uno", "item.tres", "item.cinco", "item.siete", "item.nueve"], "targetItemIds": ["item.uno", "item.tres", "item.cinco", "item.siete", "item.nueve"], "pairs": [
+          { "itemId": "item.uno", "target": "uno", "source": "bir" },
+          { "itemId": "item.tres", "target": "tres", "source": "üç" },
+          { "itemId": "item.cinco", "target": "cinco", "source": "beş" },
+          { "itemId": "item.siete", "target": "siete", "source": "yedi" },
+          { "itemId": "item.nueve", "target": "nueve", "source": "dokuz" }
+        ] },
+        { "id": "tr-es.u03.l05.e02", "type": "matchPairs", "itemIds": ["item.dos", "item.cuatro", "item.seis", "item.ocho", "item.diez"], "targetItemIds": ["item.dos", "item.cuatro", "item.seis", "item.ocho", "item.diez"], "pairs": [
+          { "itemId": "item.dos", "target": "dos", "source": "iki" },
+          { "itemId": "item.cuatro", "target": "cuatro", "source": "dört" },
+          { "itemId": "item.seis", "target": "seis", "source": "altı" },
+          { "itemId": "item.ocho", "target": "ocho", "source": "sekiz" },
+          { "itemId": "item.diez", "target": "diez", "source": "on" }
+        ] },
+        { "id": "tr-es.u03.l05.e03", "type": "matchPairs", "itemIds": ["item.manyana", "item.ninya", "item.playa", "item.telefono", "item.numero"], "targetItemIds": ["item.manyana", "item.ninya", "item.playa", "item.telefono", "item.numero"], "pairs": [
+          { "itemId": "item.manyana", "target": "mañana", "source": "yarın" },
+          { "itemId": "item.ninya", "target": "la niña", "source": "kız çocuk" },
+          { "itemId": "item.playa", "target": "la playa", "source": "plaj" },
+          { "itemId": "item.telefono", "target": "el teléfono", "source": "telefon" },
+          { "itemId": "item.numero", "target": "el número", "source": "sayı" }
+        ] },
+        { "id": "tr-es.u03.l05.e04", "type": "matchPairs", "itemIds": ["item.zumo", "item.cerveza", "item.hora", "item.guitarra", "item.chocolate"], "targetItemIds": ["item.zumo", "item.cerveza", "item.hora", "item.guitarra", "item.chocolate"], "pairs": [
+          { "itemId": "item.zumo", "target": "el zumo", "source": "meyve suyu" },
+          { "itemId": "item.cerveza", "target": "la cerveza", "source": "bira" },
+          { "itemId": "item.hora", "target": "la hora", "source": "saat" },
+          { "itemId": "item.guitarra", "target": "la guitarra", "source": "gitar" },
+          { "itemId": "item.chocolate", "target": "el chocolate", "source": "çikolata" }
+        ] },
+        { "id": "tr-es.u03.l05.e05", "type": "selectMeaning", "itemIds": ["item.cero"], "targetItemIds": ["item.cero"], "direction": "toTarget", "prompt": "sıfır", "choices": ["seis", "cero", "ocho"], "answerIndex": 1 },
+        { "id": "tr-es.u03.l05.e06", "type": "fillBlank", "itemIds": ["item.uno", "item.dos", "item.tres", "item.cuatro"], "targetItemIds": ["item.tres"], "sentence": "Uno, dos, ___, cuatro.", "translation": "Bir, iki, üç, dört.", "choices": ["tres", "seis", "diez"], "answers": ["tres"] },
+        { "id": "tr-es.u03.l05.e07", "type": "fillBlank", "itemIds": ["item.ninyo", "item.ninya", "item.ser", "item.espanyol", "item.y", "item.turco"], "targetItemIds": ["item.ninya"], "sentence": "El niño es español y la ___ es turca.", "translation": "Erkek çocuk İspanyol, kız çocuk Türk.", "choices": ["niña", "niño", "hijo"], "answers": ["niña"], "feedback": [{ "answer": "niño", "note": "la ve turca bir kızı gösterir: la niña." }] },
+        { "id": "tr-es.u03.l05.e08", "type": "wordBank", "itemIds": ["item.llave", "item.telefono", "item.y", "item.chocolate"], "targetItemIds": ["item.llave", "item.telefono", "item.chocolate"], "direction": "toTarget", "prompt": "Anahtar, telefon ve çikolata.", "answer": "La llave, el teléfono y el chocolate.", "distractors": ["calle", "número", "perro"] },
+        { "id": "tr-es.u03.l05.e09", "type": "listenTap", "itemIds": ["item.cero", "item.siete", "item.ocho", "item.cinco"], "targetItemIds": ["item.siete", "item.ocho"], "answer": "Cero, siete, ocho, cinco.", "distractors": ["seis", "tres", "nueve"], "slowAudio": true },
+        { "id": "tr-es.u03.l05.e10", "type": "listenTap", "itemIds": ["item.guitarra", "item.ser", "item.espanyol"], "targetItemIds": ["item.guitarra"], "answer": "La guitarra es española.", "distractors": ["español", "calle", "son"], "slowAudio": true },
+        { "id": "tr-es.u03.l05.e11", "type": "wordBank", "itemIds": ["item.hijo", "item.ser", "item.turco"], "targetItemIds": ["item.hijo"], "direction": "toSource", "prompt": "El hijo de Ana es turco.", "answer": "Ana'nın oğlu Türk.", "distractors": ["kızı", "İspanyol", "ve"] },
+        { "id": "tr-es.u03.l05.e12", "type": "typeAnswer", "itemIds": ["item.nueve"], "targetItemIds": ["item.nueve"], "direction": "toTarget", "prompt": "dokuz", "answers": ["nueve"] },
+        { "id": "tr-es.u03.l05.e13", "type": "typeAnswer", "itemIds": ["item.playa"], "targetItemIds": ["item.playa"], "direction": "toTarget", "prompt": "plaj", "answers": ["la playa", "una playa"] },
+        { "id": "tr-es.u03.l05.e14", "type": "typeAnswer", "itemIds": ["item.queso"], "targetItemIds": ["item.queso"], "direction": "toTarget", "prompt": "peynir", "answers": ["el queso", "un queso"], "feedback": [{ "answer": "el keso", "note": "k sesi e ve i önünde qu ile yazılır: queso." }] },
+        { "id": "tr-es.u03.l05.e15", "type": "typeAnswer", "itemIds": ["item.diez", "item.ocho", "item.seis"], "targetItemIds": ["item.diez"], "direction": "toSource", "prompt": "Diez, ocho, seis.", "answers": ["On, sekiz, altı."] }
+      ]
+    }
+  ]
+}
