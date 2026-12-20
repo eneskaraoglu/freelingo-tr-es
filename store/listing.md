@@ -62,7 +62,7 @@ MOTİVASYON
 • İstersen günlük hatırlatma (yerel bildirim).
 
 ŞU AN UYGULAMADA
-• Başlangıç bölümü: 4 ünite, 20 ders, 116 kelime ve kalıp.
+• Başlangıç bölümü: 4 ünite, 21 ders, 116 kelime ve kalıp.
 • Selamlaşma, hal hatır sorma ve tanışma; şahıs zamirleri, ser fiili ve milliyetler; İspanyolca sesler ve 0–10 arası sayılar; artikeller ve isimlerin cinsiyeti.
 • Her ünitenin sonunda ünite tekrarı, bölümün sonunda bölüm tekrarı.
 • Yeni dersler ve üniteler güncellemelerle eklenir; bitirdiğin dersler güncellemelerde korunur.
@@ -122,7 +122,7 @@ MOTIVATION
 • Optional daily reminder (local notification).
 
 IN THE APP TODAY
-• The beginner section: 4 units, 20 lessons, 116 words and phrases.
+• The beginner section: 4 units, 21 lessons, 116 words and phrases.
 • Greetings, how are you and introductions; subject pronouns, the verb ser and nationalities; Spanish sounds and numbers 0–10; articles and noun gender.
 • A unit review at the end of every unit and a section review at the end of the section.
 • New lessons and units arrive with updates; the lessons you finished are kept.
