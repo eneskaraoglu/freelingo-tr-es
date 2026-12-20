@@ -1,4 +1,4 @@
-import { langModule, minimalPairOf, type LangModule, type LangPair, type LangRole } from '../../lang';
+import { langModule, minimalPairOf, type LangCode, type LangModule, type LangPair, type LangRole } from '../../lang';
 import type { Exercise } from '../content/schema';
 import { editDistance } from './editDistance';
 import { feedbackFor } from './feedback';
@@ -18,12 +18,26 @@ export const answerRole = (direction: TypeAnswer['direction']): LangRole => (dir
 
 const markedLetters = (lang: LangModule, s: string) => (lang.fold ? (s.match(lang.fold.letters)?.length ?? 0) : 0);
 
+// Course words without their marks: typed words are compared folded, so a
+// course word with marks (española) must be found as "espanola" too.
+const foldedWords = new WeakMap<ReadonlySet<string>, Map<LangCode, ReadonlySet<string>>>();
+function foldedCourseWords(words: ReadonlySet<string>, code: LangCode): ReadonlySet<string> {
+  const byLang = foldedWords.get(words) ?? new Map<LangCode, ReadonlySet<string>>();
+  foldedWords.set(words, byLang);
+  let folded = byLang.get(code);
+  if (!folded) {
+    folded = new Set([...words].map((w) => foldAnswer(w, code)));
+    byLang.set(code, folded);
+  }
+  return folded;
+}
+
 // Is `typed` an acceptable typo of `expected`? Learning targets of the
 // answer's language are always strict (§6.4, §2.7).
 function isTypo(typed: string, expected: string, lang: LangModule, words: ReadonlySet<string>): boolean {
   if (lang.isLearningTarget?.(typed, expected)) return false;
   if ([...expected].length < MIN_TYPO_WORD_LENGTH) return false;
-  if (words.has(typed)) return false; // another real word, e.g. horse/house
+  if (words.has(typed)) return false; // another real word, e.g. horse/house (both folded)
   return editDistance(typed, expected) <= 1;
 }
 
@@ -92,7 +106,7 @@ export function gradeTypeAnswer(
         if (hits.some((h) => h.expected === expected && typedRaw[i] !== expected)) typoWords.push(expected);
         return;
       }
-      if (isTypo(t, comparable(expected), lang, options.courseWords[role])) typoWords.push(expected);
+      if (isTypo(t, comparable(expected), lang, foldedCourseWords(options.courseWords[role], code))) typoWords.push(expected);
       else ok = false;
     });
     if (ok && typoWords.length <= MAX_TYPO_WORDS && (!best || typoWords.length < best.typoWords.length)) {

@@ -15,7 +15,7 @@ const toSpanish = (answers: string[]): TypeAnswer => ({
   answers,
 });
 const courseWords = {
-  target: new Set(['está', 'esta', 'bonito', 'bonita', 'chico', 'chicos', 'hablan', 'habla', 'casa', 'perro', 'pero']),
+  target: new Set(['está', 'esta', 'bonito', 'bonita', 'chico', 'chicos', 'hablan', 'habla', 'casa', 'perro', 'pero', 'español', 'española']),
   source: new Set<string>(),
 };
 const grade = (answers: string[], typed: string) => gradeTypeAnswer(toSpanish(answers), typed, { courseWords, usedHint: false, languages });
@@ -90,5 +90,12 @@ describe('Spanish typed answers: learning targets are never typos', () => {
 
   it('still forgives a real typo in a longer word', () => {
     expect(grade(['Trabajo en Madrid.'], 'Trabjo en Madrid')).toMatchObject({ result: 'correctWithTypo', typoWords: ['trabajo'] });
+  });
+});
+
+describe('Spanish typed answers: course words with marks', () => {
+  it('never takes a course word written without its marks for a typo of another (española for español)', () => {
+    expect(grade(['No soy español.'], 'No soy española')).toMatchObject({ result: 'wrong' });
+    expect(grade(['No soy español.'], 'No soy espanola')).toMatchObject({ result: 'wrong' });
   });
 });
