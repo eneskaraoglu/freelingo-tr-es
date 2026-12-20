@@ -99,6 +99,7 @@ phone (the LG V30 runs Android 9).
 
 | Date | What | Result |
 |---|---|---|
+| 2026-12-20 | 1.1.0 (3) built: Section 1 (units 1–4); listing updated | Ready for upload (owner) |
 
 Rules learned from the reference app's reviews (kept in `store/listing.md`,
 the app name is checked by `npx tsx store/check-listing.ts`):
