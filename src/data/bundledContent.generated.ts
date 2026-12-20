@@ -3,9 +3,11 @@
 import course from '../../content/tr-es/course.json';
 import items from '../../content/tr-es/items.json';
 import unitU01 from '../../content/tr-es/units/u01.json';
+import unitU02 from '../../content/tr-es/units/u02.json';
 
 export const bundledUnits = {
   'u01.json': unitU01,
+  'u02.json': unitU02,
 };
 export const bundledSheets: Record<string, unknown> = {};
 export const bundledFiles = { course, items, units: bundledUnits, sheets: bundledSheets };

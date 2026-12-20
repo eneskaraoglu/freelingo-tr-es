@@ -1,0 +1,161 @@
+{
+  "id": "tr-es.u02",
+  "sectionId": "tr-es.s1",
+  "order": 2,
+  "title": "Yo, tú, él",
+  "canDo": "Kim olduğumu ve nereli olduğumu söyleyebilir, başkalarına sorabilirim.",
+  "guidebook": "## Şahıs zamirleri\n\n- **yo** = ben\n- **tú** = sen\n- **él** = o (erkek), **ella** = o (kadın)\n- **usted** = siz (tek kişiye, nezaketle)\n- **nosotros / nosotras** = biz\n- **vosotros / vosotras** = siz (arkadaşlara, samimi)\n- **ellos / ellas** = onlar\n- **ustedes** = siz (birden fazla kişiye, nezaketle)\n\nTürkçede \"o\" tek kelimedir; İspanyolcada erkek için **él**, kadın için **ella** denir. Çoğulda da aynı ayrım var: grupta yalnızca kadınlar varsa **nosotras, vosotras, ellas**; en az bir erkek varsa **nosotros, vosotros, ellos**.\n\n## Ser: olmak\n\n**ser** kim ya da ne olduğunu, nereli olduğunu söyler. Türkçedeki -(y)ım, -sın, -dır eklerinin işini görür:\n\n- **yo soy** = ben -(y)ım\n- **tú eres** = sen -sın\n- **él / ella / usted es** = o -dır, siz -sınız\n- **nosotros somos** = biz -(y)ız\n- **vosotros sois** = siz -sınız\n- **ellos / ellas / ustedes son** = onlar -dır, siz -sınız\n\n*Soy Ana.* = Ana'yım. *Ella es Elena.* = O Elena. *Somos Ana y Pablo.* = Biz Ana ve Pablo'yuz.\n\n## Usted ve ustedes\n\n**usted** \"siz\" demektir ama fiil \"o\" biçimini alır: *Usted es el señor García.* = Siz García Beysiniz. Çoğulu **ustedes**'in fiili de \"onlar\" biçimindedir: *Ustedes son…*\n\nİspanya'da arkadaş grubuna **vosotros** denir: *Vosotros sois Pablo y Juan.* Latin Amerika'da vosotros kullanılmaz; orada her durumda **ustedes** denir.\n\n## Nerelisin?\n\n- **¿De dónde eres?** = Nerelisin?\n- **Soy de Turquía.** = Türkiye'denim.\n- **Soy turco / turca.** = Türk'üm.\n\nÜlke adları büyük harfle yazılır (**Turquía, España**); milliyet ve dil adları küçük harfle (**turco, español, inglés, alemán**).\n\nMilliyet sıfatı kişiye göre değişir:\n\n- **turco** (erkek), **turca** (kadın)\n- **español / española**, **inglés / inglesa**, **alemán / alemana**\n- Çoğulu: **turcos, españoles**; yalnızca kadınlar için **turcas, españolas**.\n\n*Todos somos turcos.* = Hepimiz Türk'üz.\n\n## Olumsuz cümle\n\n**no** fiilden önce gelir: *No soy inglés.* = İngiliz değilim. *Ella no es Ana.* = O Ana değil.\n\n## Türkçe konuşanlar için dikkat\n\n- Türkçede olduğu gibi fiilin sonu kişiyi gösterir, bu yüzden **yo, tú** çoğu zaman söylenmez: *Soy Elif* (Elif'im), *Eres Pablo* (Pablo'sun).\n- Türkçedeki **-den** ve **-li** ekleri İspanyolcada kelimeden önce gelir: **de** Turquía = Türkiye'**den**.\n- *Soy de turco* denmez: **de** + ülke adı (*Soy de Turquía*) ya da yalnızca milliyet (*Soy turco*).\n- **ellos** çoğuldur, fiili **son**'dur: *ellos son*, *ellos es* değil.\n- **tú** (sen) ile **tu** (senin), **él** (o) ile **el** (artikel) farklı kelimelerdir. Aksanı unutursan cevabın kabul edilir ama farkı sana hatırlatılır.",
+  "lessons": [
+    {
+      "id": "tr-es.u02.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.yo", "item.tu", "item.el", "item.ella", "item.ser", "item.y", "item.nombre"],
+      "exercises": [
+        { "id": "tr-es.u02.l01.e01", "type": "selectMeaning", "itemIds": ["item.yo"], "targetItemIds": ["item.yo"], "direction": "toSource", "prompt": "yo", "choices": ["ben", "sen", "o (erkek)"], "answerIndex": 0 },
+        { "id": "tr-es.u02.l01.e02", "type": "selectMeaning", "itemIds": ["item.tu"], "targetItemIds": ["item.tu"], "direction": "toSource", "prompt": "tú", "choices": ["ben", "sen", "evet"], "answerIndex": 1 },
+        { "id": "tr-es.u02.l01.e03", "type": "selectMeaning", "itemIds": ["item.ella"], "targetItemIds": ["item.ella"], "direction": "toTarget", "prompt": "o (kadın)", "choices": ["él", "ella", "yo"], "answerIndex": 1, "note": "él = o (erkek), ella = o (kadın)." },
+        { "id": "tr-es.u02.l01.e04", "type": "matchPairs", "itemIds": ["item.yo", "item.tu", "item.el", "item.ella", "item.y"], "targetItemIds": ["item.yo", "item.tu", "item.el", "item.ella", "item.y"], "pairs": [
+          { "itemId": "item.yo", "target": "yo", "source": "ben" },
+          { "itemId": "item.tu", "target": "tú", "source": "sen" },
+          { "itemId": "item.el", "target": "él", "source": "o (erkek)" },
+          { "itemId": "item.ella", "target": "ella", "source": "o (kadın)" },
+          { "itemId": "item.y", "target": "y", "source": "ve" }
+        ] },
+        { "id": "tr-es.u02.l01.e05", "type": "selectMeaning", "itemIds": ["item.ser"], "targetItemIds": ["item.ser"], "direction": "toSource", "prompt": "ser", "choices": ["olmak", "ve", "ad"], "answerIndex": 0 },
+        { "id": "tr-es.u02.l01.e06", "type": "selectMeaning", "itemIds": ["item.nombre"], "targetItemIds": ["item.nombre"], "direction": "toSource", "prompt": "el nombre", "choices": ["ben", "ad", "ve"], "answerIndex": 1 },
+        { "id": "tr-es.u02.l01.e07", "type": "wordBank", "itemIds": ["item.ser"], "targetItemIds": ["item.ser"], "direction": "toTarget", "prompt": "Ana'yım.", "answer": "Soy Ana.", "distractors": ["eres", "es", "él"], "feedback": [{ "answer": "Es Ana.", "note": "es = o -dır. Ben ... -(y)ım = soy." }] },
+        { "id": "tr-es.u02.l01.e08", "type": "wordBank", "itemIds": ["item.ser"], "targetItemIds": ["item.ser"], "direction": "toTarget", "prompt": "Pablo'sun.", "answer": "Eres Pablo.", "distractors": ["soy", "es", "yo"], "feedback": [{ "answer": "Es Pablo.", "note": "es = o -dır. Sen ... -sın = eres." }] },
+        { "id": "tr-es.u02.l01.e09", "type": "fillBlank", "itemIds": ["item.yo", "item.ser"], "targetItemIds": ["item.ser"], "sentence": "Yo ___ Elif.", "translation": "Ben Elif'im.", "choices": ["soy", "eres", "es"], "answers": ["soy"], "feedback": [{ "answer": "es", "note": "yo ile soy kullanılır: yo soy. es = o (él, ella) -dır." }] },
+        { "id": "tr-es.u02.l01.e10", "type": "listenTap", "itemIds": ["item.ella", "item.ser", "item.y", "item.el"], "targetItemIds": ["item.ella", "item.el"], "answer": "Ella es Ana y él es Pablo.", "distractors": ["soy", "eres", "yo"], "slowAudio": true },
+        { "id": "tr-es.u02.l01.e11", "type": "speak", "itemIds": ["item.ella", "item.ser", "item.y", "item.el"], "targetItemIds": ["item.ella", "item.el"], "text": "Ella es Ana y él es Pablo.", "translation": "O Ana, o da Pablo." },
+        { "id": "tr-es.u02.l01.e12", "type": "typeAnswer", "itemIds": ["item.ser"], "targetItemIds": ["item.ser"], "direction": "toTarget", "prompt": "Ben Ana'yım.", "answers": ["Soy Ana.", "Yo soy Ana.", "Me llamo Ana."], "feedback": [{ "answer": "Yo es Ana", "note": "yo ile soy kullanılır: Yo soy Ana. es = o -dır." }] },
+        { "id": "tr-es.u02.l01.e13", "type": "typeAnswer", "itemIds": ["item.ella", "item.ser"], "targetItemIds": ["item.ella"], "direction": "toSource", "prompt": "Ella es Ana.", "answers": ["O Ana.", "O Ana'dır."] },
+        { "id": "tr-es.u02.l01.e14", "type": "typeAnswer", "itemIds": ["item.nombre"], "targetItemIds": ["item.nombre"], "direction": "toSource", "prompt": "el nombre", "answers": ["ad", "isim", "adı", "ismi"] }
+      ]
+    },
+    {
+      "id": "tr-es.u02.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.usted", "item.nosotros", "item.nosotras", "item.vosotros", "item.vosotras", "item.todos"],
+      "exercises": [
+        { "id": "tr-es.u02.l02.e01", "type": "selectMeaning", "itemIds": ["item.nosotros"], "targetItemIds": ["item.nosotros"], "direction": "toSource", "prompt": "nosotros", "choices": ["ben", "biz", "sen"], "answerIndex": 1 },
+        { "id": "tr-es.u02.l02.e02", "type": "selectMeaning", "itemIds": ["item.usted"], "targetItemIds": ["item.usted"], "direction": "toSource", "prompt": "usted", "choices": ["siz (nezaket)", "sen", "biz"], "answerIndex": 0 },
+        { "id": "tr-es.u02.l02.e03", "type": "selectMeaning", "itemIds": ["item.vosotros"], "targetItemIds": ["item.vosotros"], "direction": "toTarget", "prompt": "siz (samimi)", "choices": ["vosotros", "nosotros", "usted"], "answerIndex": 0, "note": "vosotros = siz (arkadaşlara); usted = siz (nezaketle, tek kişiye)." },
+        { "id": "tr-es.u02.l02.e04", "type": "matchPairs", "itemIds": ["item.nosotros", "item.nosotras", "item.vosotros", "item.vosotras", "item.usted"], "targetItemIds": ["item.nosotros", "item.nosotras", "item.vosotros", "item.vosotras", "item.usted"], "pairs": [
+          { "itemId": "item.nosotros", "target": "nosotros", "source": "biz" },
+          { "itemId": "item.nosotras", "target": "nosotras", "source": "biz (kadınlar)" },
+          { "itemId": "item.vosotros", "target": "vosotros", "source": "siz (samimi)" },
+          { "itemId": "item.vosotras", "target": "vosotras", "source": "siz (samimi, kadınlar)" },
+          { "itemId": "item.usted", "target": "usted", "source": "siz (nezaket)" }
+        ] },
+        { "id": "tr-es.u02.l02.e05", "type": "selectMeaning", "itemIds": ["item.todos"], "targetItemIds": ["item.todos"], "direction": "toSource", "prompt": "todos", "choices": ["hepsi", "ben", "ve"], "answerIndex": 0 },
+        { "id": "tr-es.u02.l02.e06", "type": "fillBlank", "itemIds": ["item.nosotros", "item.ser", "item.y"], "targetItemIds": ["item.nosotros", "item.ser"], "sentence": "Nosotros ___ Ana y Pablo.", "translation": "Biz Ana ve Pablo'yuz.", "choices": ["somos", "sois", "es"], "answers": ["somos"], "feedback": [{ "answer": "sois", "note": "sois = siz -sınız (vosotros). Biz ... -(y)ız = somos." }] },
+        { "id": "tr-es.u02.l02.e07", "type": "fillBlank", "itemIds": ["item.vosotras", "item.ser", "item.y"], "targetItemIds": ["item.vosotras", "item.ser"], "sentence": "Vosotras ___ Elena y Marta.", "translation": "Siz Elena ve Marta'sınız.", "choices": ["somos", "sois", "son"], "answers": ["sois"], "feedback": [{ "answer": "son", "note": "son: ellos, ellas, ustedes. vosotros / vosotras ile sois kullanılır." }] },
+        { "id": "tr-es.u02.l02.e08", "type": "wordBank", "itemIds": ["item.usted", "item.ser", "item.senyor"], "targetItemIds": ["item.usted"], "direction": "toTarget", "prompt": "Siz García Beysiniz.", "answer": "Usted es el señor García.", "distractors": ["eres", "tú", "la"], "feedback": [{ "answer": "Usted eres el señor García.", "note": "usted ile fiil o (él, ella) biçimindedir: usted es." }] },
+        { "id": "tr-es.u02.l02.e09", "type": "listenTap", "itemIds": ["item.nosotras", "item.ser", "item.y"], "targetItemIds": ["item.nosotras"], "answer": "Nosotras somos Ana y Marta.", "distractors": ["sois", "son", "vosotras"], "slowAudio": true },
+        { "id": "tr-es.u02.l02.e10", "type": "speak", "itemIds": ["item.nosotras", "item.ser", "item.y"], "targetItemIds": ["item.nosotras"], "text": "Nosotras somos Ana y Marta.", "translation": "Biz Ana ve Marta'yız." },
+        { "id": "tr-es.u02.l02.e11", "type": "wordBank", "itemIds": ["item.vosotros", "item.ser", "item.y"], "targetItemIds": ["item.vosotros"], "direction": "toSource", "prompt": "Vosotros sois Pablo y Juan.", "answer": "Siz Pablo ve Juan'sınız.", "distractors": ["biz", "onlar", "ben"] },
+        { "id": "tr-es.u02.l02.e12", "type": "typeAnswer", "itemIds": ["item.nosotras", "item.ser", "item.y"], "targetItemIds": ["item.nosotras"], "direction": "toTarget", "prompt": "Biz Ana ve Elif'iz. (İkisi de kadın.)", "answers": ["Somos Ana y Elif.", "Nosotras somos Ana y Elif."], "feedback": [{ "answer": "Nosotros somos Ana y Elif", "note": "Grupta yalnızca kadınlar varsa nosotras denir." }] },
+        { "id": "tr-es.u02.l02.e13", "type": "typeAnswer", "itemIds": ["item.hola", "item.todos"], "targetItemIds": ["item.todos"], "direction": "toSource", "prompt": "¡Hola a todos!", "answers": ["Herkese merhaba!", "Hepinize merhaba!", "Herkese selam!", "Hepinize selam!"] }
+      ]
+    },
+    {
+      "id": "tr-es.u02.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.ellos", "item.ellas", "item.ustedes", "item.pero", "item.verdad", "item.claro"],
+      "exercises": [
+        { "id": "tr-es.u02.l03.e01", "type": "selectMeaning", "itemIds": ["item.ellos"], "targetItemIds": ["item.ellos"], "direction": "toSource", "prompt": "ellos", "choices": ["onlar", "biz", "siz (samimi)"], "answerIndex": 0 },
+        { "id": "tr-es.u02.l03.e02", "type": "selectMeaning", "itemIds": ["item.ustedes"], "targetItemIds": ["item.ustedes"], "direction": "toSource", "prompt": "ustedes", "choices": ["onlar", "siz (çoğul, nezaket)", "biz"], "answerIndex": 1 },
+        { "id": "tr-es.u02.l03.e03", "type": "selectMeaning", "itemIds": ["item.ellas"], "targetItemIds": ["item.ellas"], "direction": "toTarget", "prompt": "onlar (kadınlar)", "choices": ["ellos", "ellas", "nosotras"], "answerIndex": 1 },
+        { "id": "tr-es.u02.l03.e04", "type": "matchPairs", "itemIds": ["item.ellos", "item.ellas", "item.ustedes", "item.vosotros", "item.nosotros"], "targetItemIds": ["item.ellos", "item.ellas", "item.ustedes"], "pairs": [
+          { "itemId": "item.ellos", "target": "ellos", "source": "onlar" },
+          { "itemId": "item.ellas", "target": "ellas", "source": "onlar (kadınlar)" },
+          { "itemId": "item.ustedes", "target": "ustedes", "source": "siz (çoğul, nezaket)" },
+          { "itemId": "item.vosotros", "target": "vosotros", "source": "siz (samimi)" },
+          { "itemId": "item.nosotros", "target": "nosotros", "source": "biz" }
+        ] },
+        { "id": "tr-es.u02.l03.e05", "type": "selectMeaning", "itemIds": ["item.pero"], "targetItemIds": ["item.pero"], "direction": "toSource", "prompt": "pero", "choices": ["ve", "ama", "de, da"], "answerIndex": 1 },
+        { "id": "tr-es.u02.l03.e06", "type": "selectMeaning", "itemIds": ["item.claro"], "targetItemIds": ["item.claro"], "direction": "toSource", "prompt": "claro", "choices": ["tabii", "hayır", "pardon"], "answerIndex": 0 },
+        { "id": "tr-es.u02.l03.e07", "type": "fillBlank", "itemIds": ["item.ellos", "item.ser", "item.y"], "targetItemIds": ["item.ellos", "item.ser"], "sentence": "Ellos ___ Pablo y Juan.", "translation": "Onlar Pablo ve Juan.", "choices": ["es", "son", "somos"], "answers": ["son"], "feedback": [{ "answer": "es", "note": "ellos çoğuldur: ellos son. es tekildir: él es, ella es." }] },
+        { "id": "tr-es.u02.l03.e08", "type": "wordBank", "itemIds": ["item.el", "item.ser", "item.verdad"], "targetItemIds": ["item.verdad"], "direction": "toTarget", "prompt": "O Pablo, değil mi?", "answer": "Él es Pablo, ¿verdad?", "distractors": ["ella", "son", "claro"] },
+        { "id": "tr-es.u02.l03.e09", "type": "wordBank", "itemIds": ["item.ella", "item.ser", "item.pero", "item.el", "item.no"], "targetItemIds": ["item.pero"], "direction": "toSource", "prompt": "Ella es Ana, pero él no es Pablo.", "answer": "O Ana, ama o Pablo değil.", "distractors": ["ve", "evet", "biz"] },
+        { "id": "tr-es.u02.l03.e10", "type": "listenTap", "itemIds": ["item.ellas", "item.ser", "item.y", "item.verdad"], "targetItemIds": ["item.ellas"], "answer": "Ellas son Ana y Marta, ¿verdad?", "distractors": ["ellos", "sois", "claro"], "slowAudio": true },
+        { "id": "tr-es.u02.l03.e11", "type": "speak", "itemIds": ["item.claro", "item.ellas", "item.ser", "item.y"], "targetItemIds": ["item.claro"], "text": "¡Claro! Ellas son Ana y Marta.", "translation": "Tabii! Onlar Ana ve Marta." },
+        { "id": "tr-es.u02.l03.e12", "type": "wordBank", "itemIds": ["item.ustedes", "item.ser", "item.senyor", "item.senyora"], "targetItemIds": ["item.ustedes"], "direction": "toTarget", "prompt": "Siz García Bey ve García Hanımsınız.", "answer": "Ustedes son el señor y la señora García.", "distractors": ["sois", "es", "vosotros"], "feedback": [{ "answer": "Ustedes sois el señor y la señora García.", "note": "ustedes ile fiil onlar (ellos) biçimindedir: ustedes son." }] },
+        { "id": "tr-es.u02.l03.e13", "type": "typeAnswer", "itemIds": ["item.ellos", "item.ser", "item.y"], "targetItemIds": ["item.ellos"], "direction": "toTarget", "prompt": "Onlar Pablo ve Juan.", "answers": ["Son Pablo y Juan.", "Ellos son Pablo y Juan."], "feedback": [{ "answer": "Ellos es Pablo y Juan", "note": "ellos çoğuldur: ellos son." }] },
+        { "id": "tr-es.u02.l03.e14", "type": "typeAnswer", "itemIds": ["item.claro", "item.gracias"], "targetItemIds": ["item.claro"], "direction": "toSource", "prompt": "¡Claro! Gracias.", "answers": ["Tabii! Teşekkürler.", "Tabii! Teşekkür ederim.", "Tabii ki! Teşekkürler.", "Elbette! Teşekkürler.", "Elbette! Teşekkür ederim.", "Tabii! Sağ ol."] }
+      ]
+    },
+    {
+      "id": "tr-es.u02.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.de", "item.de_donde_eres", "item.turquia", "item.espanya", "item.turco", "item.espanyol", "item.ingles", "item.aleman"],
+      "exercises": [
+        { "id": "tr-es.u02.l04.e01", "type": "selectMeaning", "itemIds": ["item.de_donde_eres"], "targetItemIds": ["item.de_donde_eres"], "direction": "toSource", "prompt": "¿de dónde eres?", "choices": ["nerelisin?", "adın ne?", "nasılsın?"], "answerIndex": 0 },
+        { "id": "tr-es.u02.l04.e02", "type": "selectMeaning", "itemIds": ["item.turquia"], "targetItemIds": ["item.turquia"], "direction": "toSource", "prompt": "Turquía", "choices": ["İspanya", "Türkiye", "Almanya"], "answerIndex": 1 },
+        { "id": "tr-es.u02.l04.e03", "type": "selectMeaning", "itemIds": ["item.espanyol"], "targetItemIds": ["item.espanyol"], "direction": "toTarget", "prompt": "İspanyol", "choices": ["español", "España", "inglés"], "answerIndex": 0, "note": "España = İspanya (ülke), español = İspanyol." },
+        { "id": "tr-es.u02.l04.e04", "type": "matchPairs", "itemIds": ["item.turco", "item.espanyol", "item.ingles", "item.aleman", "item.espanya"], "targetItemIds": ["item.turco", "item.espanyol", "item.ingles", "item.aleman", "item.espanya"], "pairs": [
+          { "itemId": "item.turco", "target": "turco", "source": "Türk" },
+          { "itemId": "item.espanyol", "target": "español", "source": "İspanyol" },
+          { "itemId": "item.ingles", "target": "inglés", "source": "İngiliz" },
+          { "itemId": "item.aleman", "target": "alemán", "source": "Alman" },
+          { "itemId": "item.espanya", "target": "España", "source": "İspanya" }
+        ] },
+        { "id": "tr-es.u02.l04.e05", "type": "fillBlank", "itemIds": ["item.ser", "item.de", "item.turquia"], "targetItemIds": ["item.de"], "sentence": "Soy ___ Turquía.", "translation": "Türkiye'denim.", "choices": ["de", "y", "es"], "answers": ["de"] },
+        { "id": "tr-es.u02.l04.e06", "type": "wordBank", "itemIds": ["item.ser", "item.de", "item.turquia"], "targetItemIds": ["item.de", "item.turquia"], "direction": "toTarget", "prompt": "Türkiye'denim.", "answer": "Soy de Turquía.", "distractors": ["turco", "eres", "España"], "feedback": [{ "answer": "Soy de turco.", "note": "de + ülke adı: Soy de Turquía. Ya da yalnızca milliyet: Soy turco (Türk'üm)." }] },
+        { "id": "tr-es.u02.l04.e07", "type": "wordBank", "itemIds": ["item.ser", "item.espanyol"], "targetItemIds": ["item.espanyol"], "direction": "toTarget", "prompt": "Ana İspanyol.", "answer": "Ana es española.", "distractors": ["español", "de", "eres"], "feedback": [{ "answer": "Ana es español.", "note": "Ana bir kadın: española. Erkek için español." }] },
+        { "id": "tr-es.u02.l04.e08", "type": "listenTap", "itemIds": ["item.de_donde_eres", "item.ser", "item.de", "item.espanya"], "targetItemIds": ["item.de_donde_eres", "item.espanya"], "answer": "¿De dónde eres? Soy de España.", "distractors": ["Turquía", "es", "turco"], "slowAudio": true },
+        { "id": "tr-es.u02.l04.e09", "type": "speak", "itemIds": ["item.de_donde_eres", "item.ser", "item.de", "item.espanya"], "targetItemIds": ["item.de_donde_eres"], "text": "¿De dónde eres? Soy de España.", "translation": "Nerelisin? İspanya'danım." },
+        { "id": "tr-es.u02.l04.e10", "type": "fillBlank", "itemIds": ["item.ella", "item.ser", "item.turco"], "targetItemIds": ["item.turco"], "sentence": "Ella es ___.", "translation": "O Türk.", "choices": ["turco", "turca", "Turquía"], "answers": ["turca"], "feedback": [{ "answer": "turco", "note": "ella bir kadın: turca. Erkek için turco." }, { "answer": "Turquía", "note": "Turquía ülkenin adıdır (Türkiye). Türk = turco / turca." }] },
+        { "id": "tr-es.u02.l04.e11", "type": "typeAnswer", "itemIds": ["item.de_donde_eres"], "targetItemIds": ["item.de_donde_eres"], "direction": "toTarget", "prompt": "Nerelisin?", "answers": ["¿De dónde eres?", "¿De dónde eres tú?", "¿Tú de dónde eres?"] },
+        { "id": "tr-es.u02.l04.e12", "type": "typeAnswer", "itemIds": ["item.ser", "item.turco"], "targetItemIds": ["item.turco"], "direction": "toTarget", "prompt": "Türk'üm. (Bir kadın söylüyor.)", "answers": ["Soy turca.", "Yo soy turca."], "feedback": [{ "answer": "Soy turco", "note": "Konuşan kadın: turca. Erkekler turco der." }, { "answer": "Soy de turca", "note": "Milliyetten önce de gelmez: Soy turca. de ülke adıyla gelir: Soy de Turquía." }] },
+        { "id": "tr-es.u02.l04.e13", "type": "wordBank", "itemIds": ["item.el", "item.ser", "item.aleman", "item.y", "item.ella", "item.ingles"], "targetItemIds": ["item.aleman", "item.ingles"], "direction": "toSource", "prompt": "Él es alemán y ella es inglesa.", "answer": "O Alman, o da İngiliz.", "distractors": ["Türk", "İspanyol", "ve"] }
+      ]
+    },
+    {
+      "id": "tr-es.u02.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u02.l05.e01", "type": "matchPairs", "itemIds": ["item.yo", "item.tu", "item.el", "item.ella", "item.ser"], "targetItemIds": ["item.yo", "item.tu", "item.el", "item.ella", "item.ser"], "pairs": [
+          { "itemId": "item.yo", "target": "yo", "source": "ben" },
+          { "itemId": "item.tu", "target": "tú", "source": "sen" },
+          { "itemId": "item.el", "target": "él", "source": "o (erkek)" },
+          { "itemId": "item.ella", "target": "ella", "source": "o (kadın)" },
+          { "itemId": "item.ser", "target": "ser", "source": "olmak" }
+        ] },
+        { "id": "tr-es.u02.l05.e02", "type": "matchPairs", "itemIds": ["item.nosotros", "item.vosotros", "item.ellos", "item.usted", "item.ustedes"], "targetItemIds": ["item.nosotros", "item.vosotros", "item.ellos", "item.usted", "item.ustedes"], "pairs": [
+          { "itemId": "item.nosotros", "target": "nosotros", "source": "biz" },
+          { "itemId": "item.vosotros", "target": "vosotros", "source": "siz (samimi)" },
+          { "itemId": "item.ellos", "target": "ellos", "source": "onlar" },
+          { "itemId": "item.usted", "target": "usted", "source": "siz (nezaket)" },
+          { "itemId": "item.ustedes", "target": "ustedes", "source": "siz (çoğul, nezaket)" }
+        ] },
+        { "id": "tr-es.u02.l05.e03", "type": "matchPairs", "itemIds": ["item.turquia", "item.espanya", "item.turco", "item.ingles", "item.aleman"], "targetItemIds": ["item.turquia", "item.espanya", "item.turco", "item.ingles", "item.aleman"], "pairs": [
+          { "itemId": "item.turquia", "target": "Turquía", "source": "Türkiye" },
+          { "itemId": "item.espanya", "target": "España", "source": "İspanya" },
+          { "itemId": "item.turco", "target": "turco", "source": "Türk" },
+          { "itemId": "item.ingles", "target": "inglés", "source": "İngiliz" },
+          { "itemId": "item.aleman", "target": "alemán", "source": "Alman" }
+        ] },
+        { "id": "tr-es.u02.l05.e04", "type": "selectMeaning", "itemIds": ["item.verdad"], "targetItemIds": ["item.verdad"], "direction": "toSource", "prompt": "¿verdad?", "choices": ["değil mi?", "nerelisin?", "tabii"], "answerIndex": 0 },
+        { "id": "tr-es.u02.l05.e05", "type": "fillBlank", "itemIds": ["item.tu", "item.ser", "item.verdad"], "targetItemIds": ["item.tu", "item.ser"], "sentence": "Tú ___ Pablo, ¿verdad?", "translation": "Sen Pablo'sun, değil mi?", "choices": ["eres", "es", "soy"], "answers": ["eres"], "feedback": [{ "answer": "es", "note": "tú ile eres kullanılır. es = o (él, ella, usted)." }] },
+        { "id": "tr-es.u02.l05.e06", "type": "fillBlank", "itemIds": ["item.vosotros", "item.ser", "item.de", "item.espanya"], "targetItemIds": ["item.vosotros", "item.ser"], "sentence": "Vosotros ___ de España.", "translation": "Siz İspanya'dansınız.", "choices": ["sois", "son", "somos"], "answers": ["sois"], "feedback": [{ "answer": "son", "note": "son: ellos, ellas, ustedes. vosotros ile sois kullanılır." }] },
+        { "id": "tr-es.u02.l05.e07", "type": "fillBlank", "itemIds": ["item.usted", "item.ser", "item.de", "item.turquia", "item.verdad"], "targetItemIds": ["item.usted"], "sentence": "Usted ___ de Turquía, ¿verdad?", "translation": "Siz Türkiye'densiniz, değil mi?", "choices": ["es", "eres", "sois"], "answers": ["es"], "feedback": [{ "answer": "eres", "note": "usted ile fiil o (él, ella) biçimindedir: usted es." }, { "answer": "sois", "note": "sois vosotros ile kullanılır. usted tek kişidir ve fiili es'tir." }] },
+        { "id": "tr-es.u02.l05.e08", "type": "wordBank", "itemIds": ["item.ser", "item.de", "item.turquia", "item.pero", "item.el", "item.espanyol"], "targetItemIds": ["item.pero", "item.espanyol"], "direction": "toTarget", "prompt": "Türkiye'deniz ama o İspanyol.", "answer": "Somos de Turquía, pero él es español.", "distractors": ["sois", "española", "y"] },
+        { "id": "tr-es.u02.l05.e09", "type": "wordBank", "itemIds": ["item.todos", "item.ser", "item.turco"], "targetItemIds": ["item.todos", "item.turco"], "direction": "toTarget", "prompt": "Hepimiz Türk'üz.", "answer": "Todos somos turcos.", "distractors": ["sois", "turco", "de"], "feedback": [{ "answer": "Todos somos turco.", "note": "Birden fazla kişi: turcos." }] },
+        { "id": "tr-es.u02.l05.e10", "type": "listenTap", "itemIds": ["item.no", "item.ser", "item.ingles", "item.aleman"], "targetItemIds": ["item.ingles", "item.aleman"], "answer": "No soy inglés, soy alemán.", "distractors": ["español", "eres", "de"], "slowAudio": true },
+        { "id": "tr-es.u02.l05.e11", "type": "listenTap", "itemIds": ["item.ellos", "item.ser", "item.de", "item.espanya", "item.verdad"], "targetItemIds": ["item.ellos", "item.verdad"], "answer": "Ellos son de España, ¿verdad?", "distractors": ["sois", "Turquía", "ellas"], "slowAudio": true },
+        { "id": "tr-es.u02.l05.e12", "type": "typeAnswer", "itemIds": ["item.no", "item.ser", "item.espanyol"], "targetItemIds": ["item.espanyol"], "direction": "toTarget", "prompt": "İspanyol değilim. (Bir erkek söylüyor.)", "answers": ["No soy español.", "Yo no soy español."], "feedback": [{ "answer": "Soy no español", "note": "no fiilden önce gelir: No soy español." }, { "answer": "No soy española", "note": "Konuşan erkek: español. Kadınlar española der." }] },
+        { "id": "tr-es.u02.l05.e13", "type": "typeAnswer", "itemIds": ["item.tambien", "item.ser", "item.de", "item.turquia"], "targetItemIds": ["item.de", "item.turquia"], "direction": "toTarget", "prompt": "Ben de Türkiye'denim.", "answers": ["Yo también soy de Turquía.", "También soy de Turquía.", "Yo soy de Turquía también."] },
+        { "id": "tr-es.u02.l05.e14", "type": "typeAnswer", "itemIds": ["item.ella", "item.no", "item.ser", "item.de", "item.espanya"], "targetItemIds": ["item.ella"], "direction": "toSource", "prompt": "Ella no es de España.", "answers": ["O İspanya'dan değil.", "O İspanyalı değil."] },
+        { "id": "tr-es.u02.l05.e15", "type": "typeAnswer", "itemIds": ["item.ser", "item.de"], "targetItemIds": ["item.de"], "direction": "toSource", "prompt": "¿De dónde sois?", "answers": ["Nerelisiniz?", "Siz nerelisiniz?", "Nereden geliyorsunuz?"] }
+      ]
+    }
+  ]
+}
