@@ -100,6 +100,8 @@ phone (the LG V30 runs Android 9).
 | Date | What | Result |
 |---|---|---|
 | 2026-12-20 | 1.1.0 (3) built: Section 1 (units 1–4); listing updated | Ready for upload (owner) |
+| 2026-12-20 | 1.1.0 (3) on Closed testing - Alpha (AAB uploaded by the owner), tr-TR release notes added | In review |
+| 2026-12-20 | tr-TR full description "Şu an uygulamada" updated | Saved, not yet sent: sending it while 1.1.0 is in review would restart that review |
 
 Rules learned from the reference app's reviews (kept in `store/listing.md`,
 the app name is checked by `npx tsx store/check-listing.ts`):
@@ -118,3 +120,7 @@ Resubmitting after a rejection:
    `versionCode` (§5, `docs/BUILD.md`) and upload it to the same track.
 3. **Publishing overview → Send changes for review.** Listing changes are
    not live until that review passes.
+
+Sending a change while another is in review cancels and restarts that
+review (Play asks "Do you want to restart your review?"); send listing
+changes after the release review has finished, or together with it.
