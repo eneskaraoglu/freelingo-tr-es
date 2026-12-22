@@ -1,0 +1,168 @@
+{
+  "id": "tr-es.u06",
+  "sectionId": "tr-es.s2",
+  "order": 2,
+  "title": "Adjetivos y colores",
+  "canDo": "İnsanları ve eşyaları renkleriyle ve özellikleriyle anlatabilirim.",
+  "guidebook": "## Sıfat ismin arkasına gelir\n\nTürkçede \"büyük ev\", İspanyolcada **una casa grande** denir: önce isim, sonra sıfat. Renkler hep ismin arkasındadır: *el coche rojo* = kırmızı araba.\n\n## Sıfat isme uyar\n\n**-o** ile biten sıfatların dört biçimi vardır:\n\n- eril: *el coche rojo*, çoğulu *los coches rojos*\n- dişil: *la casa roja*, çoğulu *las casas rojas*\n\n**-e** ile ya da ünsüzle biten sıfatların çoğunda eril ve dişil aynıdır; yalnızca çoğul değişir:\n\n- *el libro verde, la mesa verde; los libros verdes, las mesas verdes*\n- *el bolso azul, la camisa azul; los bolsos azules*\n- *gris → grises, grande → grandes, fácil → fáciles, difícil → difíciles*\n\nCümlede de uyum gerekir: *Las casas son blancas.* = Evler beyaz.\n\n## bueno, malo, grande\n\n- Tekil eril ismin önünde **bueno → buen**, **malo → mal**: *un buen amigo* = iyi bir arkadaş, *un mal día* = kötü bir gün.\n- Dişil isimle kısalmaz: *una buena amiga*.\n- **grande**, ismin önünde **gran** olur ve anlamı değişir: *una casa grande* = büyük bir ev, *una gran ciudad* = harika, önemli bir şehir.\n\n## bien mi, bueno mu?\n\n- **bueno** (iyi) bir ismi niteler: *El libro es bueno.* = Kitap iyi.\n- **bien** (iyi, iyi biçimde) \"nasıl?\" sorusuna cevap verir: *¿Qué tal? Muy bien.*\n\n*Es muy bien* denmez: **Es muy bueno.**\n\n## muy\n\nSıfatın önündeki \"çok\" **muy**dur ve hiç değişmez: *muy grande, muy caras*.\n\n## Türkçe konuşanlar için dikkat\n\n- Sırayı ters çevir: \"beyaz gömlek\" → **la camisa blanca**.\n- Türkçede sıfat hiç değişmez; İspanyolcada hem cinsiyete hem sayıya uyar: *kırmızı arabalar* → **los coches rojos**.\n- \"Uzun\" iki kelimedir: insan ve bina için **alto**, eşya ve süre için **largo**. \"Kısa\" da öyle: **bajo** (boyu kısa), **corto** (uzunluğu az).",
+  "lessons": [
+    {
+      "id": "tr-es.u06.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.rojo", "item.blanco", "item.negro", "item.amarillo", "item.azul", "item.verde", "item.gris", "item.color"],
+      "exercises": [
+        { "id": "tr-es.u06.l01.e01", "type": "selectMeaning", "itemIds": ["item.rojo"], "targetItemIds": ["item.rojo"], "direction": "toSource", "prompt": "rojo", "choices": ["siyah", "yeşil", "kırmızı"], "answerIndex": 2 },
+        { "id": "tr-es.u06.l01.e02", "type": "selectMeaning", "itemIds": ["item.amarillo"], "targetItemIds": ["item.amarillo"], "direction": "toSource", "prompt": "amarillo", "choices": ["sarı", "mavi", "beyaz"], "answerIndex": 0 },
+        { "id": "tr-es.u06.l01.e03", "type": "selectMeaning", "itemIds": ["item.negro"], "targetItemIds": ["item.negro"], "direction": "toTarget", "prompt": "siyah", "choices": ["blanco", "negro", "gris"], "answerIndex": 1 },
+        { "id": "tr-es.u06.l01.e04", "type": "matchPairs", "itemIds": ["item.rojo", "item.blanco", "item.negro", "item.amarillo", "item.azul"], "targetItemIds": ["item.rojo", "item.blanco", "item.negro", "item.amarillo", "item.azul"], "pairs": [
+          { "itemId": "item.rojo", "target": "rojo", "source": "kırmızı" },
+          { "itemId": "item.blanco", "target": "blanco", "source": "beyaz" },
+          { "itemId": "item.negro", "target": "negro", "source": "siyah" },
+          { "itemId": "item.amarillo", "target": "amarillo", "source": "sarı" },
+          { "itemId": "item.azul", "target": "azul", "source": "mavi" }
+        ] },
+        { "id": "tr-es.u06.l01.e05", "type": "selectMeaning", "itemIds": ["item.verde"], "targetItemIds": ["item.verde"], "direction": "toSource", "prompt": "verde", "choices": ["yeşil", "gri", "kırmızı"], "answerIndex": 0 },
+        { "id": "tr-es.u06.l01.e06", "type": "fillBlank", "itemIds": ["item.coche", "item.ser", "item.rojo", "item.y", "item.moto"], "targetItemIds": ["item.rojo"], "sentence": "El coche es rojo y la moto es ___.", "translation": "Araba kırmızı, motosiklet de kırmızı.", "choices": ["rojo", "roja", "rojas"], "answers": ["roja"], "feedback": [{ "answer": "rojo", "note": "moto dişildir (la moto): roja." }, { "answer": "rojas", "note": "Tek motosiklet: roja." }] },
+        { "id": "tr-es.u06.l01.e07", "type": "fillBlank", "itemIds": ["item.silla", "item.ser", "item.gris"], "targetItemIds": ["item.gris"], "sentence": "Las sillas son ___.", "translation": "Sandalyeler gri.", "choices": ["gris", "grises", "grisas"], "answers": ["grises"], "feedback": [{ "answer": "gris", "note": "sillas çoğul: grises." }, { "answer": "grisas", "note": "gris sıfatının dişili ayrı değildir; çoğulu grises." }] },
+        { "id": "tr-es.u06.l01.e08", "type": "wordBank", "itemIds": ["item.ser", "item.un", "item.coche", "item.verde"], "targetItemIds": ["item.verde"], "direction": "toTarget", "prompt": "Bu yeşil bir araba.", "answer": "Es un coche verde.", "distractors": ["una", "verdes", "la"], "feedback": [{ "answer": "Es un verde coche.", "note": "Sıfat ismin arkasına gelir: un coche verde." }] },
+        { "id": "tr-es.u06.l01.e09", "type": "listenTap", "itemIds": ["item.casa", "item.blanco", "item.y", "item.puerta", "item.azul"], "targetItemIds": ["item.blanco", "item.azul"], "answer": "La casa blanca y la puerta azul.", "distractors": ["blanco", "azules", "el"], "slowAudio": true },
+        { "id": "tr-es.u06.l01.e10", "type": "speak", "itemIds": ["item.casa", "item.blanco", "item.y", "item.puerta", "item.azul"], "targetItemIds": ["item.blanco", "item.azul"], "text": "La casa blanca y la puerta azul.", "translation": "Beyaz ev ve mavi kapı." },
+        { "id": "tr-es.u06.l01.e11", "type": "wordBank", "itemIds": ["item.de", "item.color", "item.ser", "item.amarillo"], "targetItemIds": ["item.color", "item.amarillo"], "direction": "toTarget", "prompt": "Ne renk? Sarı.", "answer": "¿De qué color es? Es amarillo.", "distractors": ["colores", "son", "dónde"] },
+        { "id": "tr-es.u06.l01.e12", "type": "typeAnswer", "itemIds": ["item.perro", "item.negro"], "targetItemIds": ["item.negro"], "direction": "toTarget", "prompt": "siyah köpek", "answers": ["el perro negro", "un perro negro"], "feedback": [{ "answer": "el negro perro", "note": "Sıfat ismin arkasına gelir: el perro negro." }, { "answer": "el perro negra", "note": "perro erildir: negro." }] },
+        { "id": "tr-es.u06.l01.e13", "type": "typeAnswer", "itemIds": ["item.casa", "item.blanco"], "targetItemIds": ["item.blanco"], "direction": "toTarget", "prompt": "beyaz evler", "answers": ["las casas blancas", "unas casas blancas"], "feedback": [{ "answer": "las casas blanca", "note": "Sıfat da çoğul olur: las casas blancas." }, { "answer": "las casas blancos", "note": "casa dişildir: las casas blancas." }, { "answer": "las blancas casas", "note": "Sıfat ismin arkasına gelir: las casas blancas." }] },
+        { "id": "tr-es.u06.l01.e14", "type": "typeAnswer", "itemIds": ["item.flor", "item.amarillo"], "targetItemIds": ["item.amarillo"], "direction": "toSource", "prompt": "las flores amarillas", "answers": ["sarı çiçekler"] }
+      ]
+    },
+    {
+      "id": "tr-es.u06.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.grande", "item.pequenyo", "item.nuevo", "item.viejo", "item.alto", "item.bajo", "item.largo", "item.corto"],
+      "exercises": [
+        { "id": "tr-es.u06.l02.e01", "type": "selectMeaning", "itemIds": ["item.grande"], "targetItemIds": ["item.grande"], "direction": "toSource", "prompt": "grande", "choices": ["büyük", "küçük", "yeni"], "answerIndex": 0 },
+        { "id": "tr-es.u06.l02.e02", "type": "selectMeaning", "itemIds": ["item.viejo"], "targetItemIds": ["item.viejo"], "direction": "toSource", "prompt": "viejo", "choices": ["yeni", "eski", "kısa boylu"], "answerIndex": 1 },
+        { "id": "tr-es.u06.l02.e03", "type": "selectMeaning", "itemIds": ["item.pequenyo"], "targetItemIds": ["item.pequenyo"], "direction": "toTarget", "prompt": "küçük", "choices": ["grande", "corto", "pequeño"], "answerIndex": 2 },
+        { "id": "tr-es.u06.l02.e04", "type": "matchPairs", "itemIds": ["item.grande", "item.nuevo", "item.viejo", "item.alto", "item.bajo"], "targetItemIds": ["item.grande", "item.nuevo", "item.viejo", "item.alto", "item.bajo"], "pairs": [
+          { "itemId": "item.grande", "target": "grande", "source": "büyük" },
+          { "itemId": "item.nuevo", "target": "nuevo", "source": "yeni" },
+          { "itemId": "item.viejo", "target": "viejo", "source": "eski" },
+          { "itemId": "item.alto", "target": "alto", "source": "uzun boylu" },
+          { "itemId": "item.bajo", "target": "bajo", "source": "kısa boylu" }
+        ] },
+        { "id": "tr-es.u06.l02.e05", "type": "selectMeaning", "itemIds": ["item.largo"], "targetItemIds": ["item.largo"], "direction": "toTarget", "prompt": "uzun", "choices": ["corto", "largo", "viejo"], "answerIndex": 1, "note": "Eşya ve süre için largo, insan boyu için alto." },
+        { "id": "tr-es.u06.l02.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.muy", "item.alto"], "targetItemIds": ["item.alto"], "sentence": "Mario es muy ___.", "translation": "Mario'nun boyu çok uzun.", "choices": ["alto", "largo", "alta"], "answers": ["alto"], "feedback": [{ "answer": "largo", "note": "İnsan boyu için alto kullanılır; largo eşya ve süre içindir." }, { "answer": "alta", "note": "Mario bir erkek: alto." }] },
+        { "id": "tr-es.u06.l02.e07", "type": "fillBlank", "itemIds": ["item.clase", "item.ser", "item.corto"], "targetItemIds": ["item.corto"], "sentence": "La clase es ___.", "translation": "Ders kısa.", "choices": ["baja", "corta", "corto"], "answers": ["corta"], "feedback": [{ "answer": "baja", "note": "baja \"kısa boylu\" demektir; süre için corta." }, { "answer": "corto", "note": "clase dişildir: corta." }] },
+        { "id": "tr-es.u06.l02.e08", "type": "wordBank", "itemIds": ["item.ser", "item.una", "item.casa", "item.grande"], "targetItemIds": ["item.grande"], "direction": "toTarget", "prompt": "Bu büyük bir ev.", "answer": "Es una casa grande.", "distractors": ["gran", "un", "grandes"], "feedback": [{ "answer": "Es una gran casa.", "note": "una gran casa \"harika bir ev\" demektir; büyük bir ev: una casa grande." }] },
+        { "id": "tr-es.u06.l02.e09", "type": "listenTap", "itemIds": ["item.museo", "item.ser", "item.viejo", "item.pero", "item.estacion", "item.nuevo"], "targetItemIds": ["item.viejo", "item.nuevo"], "answer": "El museo es viejo, pero la estación es nueva.", "distractors": ["nuevo", "vieja", "y"], "slowAudio": true },
+        { "id": "tr-es.u06.l02.e10", "type": "speak", "itemIds": ["item.museo", "item.ser", "item.viejo", "item.pero", "item.estacion", "item.nuevo"], "targetItemIds": ["item.viejo", "item.nuevo"], "text": "El museo es viejo, pero la estación es nueva.", "translation": "Müze eski ama istasyon yeni." },
+        { "id": "tr-es.u06.l02.e11", "type": "wordBank", "itemIds": ["item.ser", "item.bajo", "item.y", "item.amigo", "item.de", "item.alto"], "targetItemIds": ["item.bajo", "item.alto"], "direction": "toTarget", "prompt": "Ana kısa boylu, Ana'nın arkadaşları uzun boylu.", "answer": "Ana es baja y los amigos de Ana son altos.", "distractors": ["corta", "largos", "alto"] },
+        { "id": "tr-es.u06.l02.e12", "type": "typeAnswer", "itemIds": ["item.una", "item.mesa", "item.pequenyo"], "targetItemIds": ["item.pequenyo"], "direction": "toTarget", "prompt": "küçük bir masa", "answers": ["una mesa pequeña", "una pequeña mesa"], "feedback": [{ "answer": "una mesa pequeño", "note": "mesa dişildir: pequeña." }] },
+        { "id": "tr-es.u06.l02.e13", "type": "typeAnswer", "itemIds": ["item.coche", "item.nuevo"], "targetItemIds": ["item.nuevo"], "direction": "toTarget", "prompt": "yeni arabalar", "answers": ["los coches nuevos", "unos coches nuevos", "los nuevos coches"], "feedback": [{ "answer": "los coches nuevo", "note": "Sıfat da çoğul olur: los coches nuevos." }] },
+        { "id": "tr-es.u06.l02.e14", "type": "typeAnswer", "itemIds": ["item.una", "item.calle", "item.largo"], "targetItemIds": ["item.largo"], "direction": "toSource", "prompt": "una calle larga", "answers": ["uzun bir sokak", "uzun bir cadde", "bir uzun sokak"] }
+      ]
+    },
+    {
+      "id": "tr-es.u06.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.bueno", "item.malo", "item.bonito", "item.feo", "item.caro", "item.barato", "item.facil", "item.dificil"],
+      "exercises": [
+        { "id": "tr-es.u06.l03.e01", "type": "selectMeaning", "itemIds": ["item.bonito"], "targetItemIds": ["item.bonito"], "direction": "toSource", "prompt": "bonito", "choices": ["çirkin", "güzel", "kötü"], "answerIndex": 1 },
+        { "id": "tr-es.u06.l03.e02", "type": "selectMeaning", "itemIds": ["item.barato"], "targetItemIds": ["item.barato"], "direction": "toSource", "prompt": "barato", "choices": ["pahalı", "kolay", "ucuz"], "answerIndex": 2 },
+        { "id": "tr-es.u06.l03.e03", "type": "selectMeaning", "itemIds": ["item.dificil"], "targetItemIds": ["item.dificil"], "direction": "toTarget", "prompt": "zor", "choices": ["difícil", "fácil", "malo"], "answerIndex": 0 },
+        { "id": "tr-es.u06.l03.e04", "type": "matchPairs", "itemIds": ["item.bueno", "item.malo", "item.feo", "item.caro", "item.facil"], "targetItemIds": ["item.bueno", "item.malo", "item.feo", "item.caro", "item.facil"], "pairs": [
+          { "itemId": "item.bueno", "target": "bueno", "source": "iyi" },
+          { "itemId": "item.malo", "target": "malo", "source": "kötü" },
+          { "itemId": "item.feo", "target": "feo", "source": "çirkin" },
+          { "itemId": "item.caro", "target": "caro", "source": "pahalı" },
+          { "itemId": "item.facil", "target": "fácil", "source": "kolay" }
+        ] },
+        { "id": "tr-es.u06.l03.e05", "type": "fillBlank", "itemIds": ["item.libro", "item.ser", "item.muy", "item.bueno"], "targetItemIds": ["item.bueno"], "sentence": "El libro es muy ___.", "translation": "Kitap çok iyi.", "choices": ["bien", "bueno", "buena"], "answers": ["bueno"], "feedback": [{ "answer": "bien", "note": "Bir ismi nitelerken bueno kullanılır; bien \"iyi biçimde\" demektir." }, { "answer": "buena", "note": "libro erildir: bueno." }] },
+        { "id": "tr-es.u06.l03.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.un", "item.malo", "item.dia"], "targetItemIds": ["item.malo"], "sentence": "Es un ___ día.", "translation": "Kötü bir gün.", "choices": ["malo", "mal", "mala"], "answers": ["mal"], "feedback": [{ "answer": "malo", "note": "Tekil eril ismin önünde malo kısalır: un mal día." }, { "answer": "mala", "note": "día erildir: un mal día." }] },
+        { "id": "tr-es.u06.l03.e07", "type": "wordBank", "itemIds": ["item.ser", "item.una", "item.bueno", "item.amiga"], "targetItemIds": ["item.bueno"], "direction": "toTarget", "prompt": "Ana iyi bir arkadaş.", "answer": "Ana es una buena amiga.", "distractors": ["bien", "buen", "un"], "note": "bueno ismin önüne de gelebilir; dişil isimle kısalmaz: una buena amiga." },
+        { "id": "tr-es.u06.l03.e08", "type": "listenTap", "itemIds": ["item.coche", "item.ser", "item.bonito", "item.pero", "item.muy", "item.caro"], "targetItemIds": ["item.bonito", "item.caro"], "answer": "El coche es bonito, pero es muy caro.", "distractors": ["barato", "bonita", "mucho"], "slowAudio": true },
+        { "id": "tr-es.u06.l03.e09", "type": "speak", "itemIds": ["item.coche", "item.ser", "item.bonito", "item.pero", "item.muy", "item.caro"], "targetItemIds": ["item.bonito", "item.caro"], "text": "El coche es bonito, pero es muy caro.", "translation": "Araba güzel ama çok pahalı." },
+        { "id": "tr-es.u06.l03.e10", "type": "wordBank", "itemIds": ["item.aleman", "item.ser", "item.dificil", "item.y", "item.espanyol", "item.facil"], "targetItemIds": ["item.dificil", "item.facil"], "direction": "toTarget", "prompt": "Almanca zor, İspanyolca kolay.", "answer": "El alemán es difícil y el español es fácil.", "distractors": ["difíciles", "muy", "la"] },
+        { "id": "tr-es.u06.l03.e11", "type": "typeAnswer", "itemIds": ["item.coche", "item.ser", "item.barato"], "targetItemIds": ["item.barato"], "direction": "toTarget", "prompt": "Araba ucuz.", "answers": ["El coche es barato."], "feedback": [{ "answer": "El coche es barata.", "note": "coche erildir: barato." }, { "answer": "El coche barato.", "note": "Türkçede söylenmese de \"-dır\" için es gerekir: El coche es barato." }] },
+        { "id": "tr-es.u06.l03.e12", "type": "typeAnswer", "itemIds": ["item.una", "item.ciudad", "item.feo"], "targetItemIds": ["item.feo"], "direction": "toTarget", "prompt": "çirkin bir şehir", "answers": ["una ciudad fea"], "feedback": [{ "answer": "una ciudad feo", "note": "ciudad dişildir: fea." }, { "answer": "una fea ciudad", "note": "Sıfat ismin arkasına gelir: una ciudad fea." }] },
+        { "id": "tr-es.u06.l03.e13", "type": "typeAnswer", "itemIds": ["item.unas", "item.flor", "item.bonito"], "targetItemIds": ["item.bonito"], "direction": "toSource", "prompt": "unas flores bonitas", "answers": ["birkaç güzel çiçek", "güzel çiçekler", "bazı güzel çiçekler", "birkaç hoş çiçek"] }
+      ]
+    },
+    {
+      "id": "tr-es.u06.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.interesante", "item.importante", "item.gato", "item.camisa", "item.vestido", "item.bolso", "item.cosa"],
+      "exercises": [
+        { "id": "tr-es.u06.l04.e01", "type": "selectMeaning", "itemIds": ["item.gato"], "targetItemIds": ["item.gato"], "direction": "toSource", "prompt": "el gato", "choices": ["köpek", "hayvan", "kedi"], "answerIndex": 2 },
+        { "id": "tr-es.u06.l04.e02", "type": "selectMeaning", "itemIds": ["item.camisa"], "targetItemIds": ["item.camisa"], "direction": "toSource", "prompt": "la camisa", "choices": ["gömlek", "elbise", "çanta"], "answerIndex": 0 },
+        { "id": "tr-es.u06.l04.e03", "type": "selectMeaning", "itemIds": ["item.importante"], "targetItemIds": ["item.importante"], "direction": "toTarget", "prompt": "önemli", "choices": ["interesante", "importante", "grande"], "answerIndex": 1 },
+        { "id": "tr-es.u06.l04.e04", "type": "matchPairs", "itemIds": ["item.camisa", "item.vestido", "item.bolso", "item.cosa", "item.gato"], "targetItemIds": ["item.camisa", "item.vestido", "item.bolso", "item.cosa", "item.gato"], "pairs": [
+          { "itemId": "item.camisa", "target": "la camisa", "source": "gömlek" },
+          { "itemId": "item.vestido", "target": "el vestido", "source": "elbise" },
+          { "itemId": "item.bolso", "target": "el bolso", "source": "çanta" },
+          { "itemId": "item.cosa", "target": "la cosa", "source": "şey" },
+          { "itemId": "item.gato", "target": "el gato", "source": "kedi" }
+        ] },
+        { "id": "tr-es.u06.l04.e05", "type": "fillBlank", "itemIds": ["item.camisa", "item.ser", "item.blanco"], "targetItemIds": ["item.camisa"], "sentence": "La camisa es ___.", "translation": "Gömlek beyaz.", "choices": ["blanco", "blanca", "blancas"], "answers": ["blanca"], "feedback": [{ "answer": "blanco", "note": "camisa dişildir (la camisa): blanca." }, { "answer": "blancas", "note": "Tek gömlek: blanca." }] },
+        { "id": "tr-es.u06.l04.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.dos", "item.libro", "item.interesante"], "targetItemIds": ["item.interesante"], "sentence": "Son dos libros ___.", "translation": "Bunlar iki ilginç kitap.", "choices": ["interesante", "interesantes", "interesantos"], "answers": ["interesantes"], "feedback": [{ "answer": "interesante", "note": "libros çoğul: interesantes." }, { "answer": "interesantos", "note": "-e ile biten sıfata yalnızca -s eklenir: interesantes." }] },
+        { "id": "tr-es.u06.l04.e07", "type": "wordBank", "itemIds": ["item.vestido", "item.rojo", "item.ser", "item.muy", "item.caro"], "targetItemIds": ["item.vestido"], "direction": "toTarget", "prompt": "Kırmızı elbise çok pahalı.", "answer": "El vestido rojo es muy caro.", "distractors": ["roja", "mucho", "cara"], "feedback": [{ "answer": "El rojo vestido es muy caro.", "note": "Sıfat ismin arkasına gelir: el vestido rojo." }] },
+        { "id": "tr-es.u06.l04.e08", "type": "listenTap", "itemIds": ["item.ser", "item.una", "item.cosa", "item.muy", "item.importante"], "targetItemIds": ["item.cosa", "item.importante"], "answer": "Es una cosa muy importante.", "distractors": ["cosas", "mucho", "un"], "slowAudio": true },
+        { "id": "tr-es.u06.l04.e09", "type": "speak", "itemIds": ["item.ser", "item.una", "item.cosa", "item.muy", "item.importante"], "targetItemIds": ["item.cosa", "item.importante"], "text": "Es una cosa muy importante.", "translation": "Bu çok önemli bir şey." },
+        { "id": "tr-es.u06.l04.e10", "type": "wordBank", "itemIds": ["item.gato", "item.negro", "item.ser", "item.pequenyo", "item.y", "item.gris", "item.grande"], "targetItemIds": ["item.gato"], "direction": "toTarget", "prompt": "Siyah kedi küçük, gri kedi büyük.", "answer": "El gato negro es pequeño y el gato gris es grande.", "distractors": ["negra", "pequeña", "los"] },
+        { "id": "tr-es.u06.l04.e11", "type": "wordBank", "itemIds": ["item.bolso", "item.ser", "item.bonito", "item.y", "item.barato"], "targetItemIds": ["item.bolso"], "direction": "toTarget", "prompt": "Çantalar güzel ve ucuz.", "answer": "Los bolsos son bonitos y baratos.", "distractors": ["bonitas", "barato", "es"] },
+        { "id": "tr-es.u06.l04.e12", "type": "typeAnswer", "itemIds": ["item.camisa", "item.azul"], "targetItemIds": ["item.camisa"], "direction": "toTarget", "prompt": "mavi gömlek", "answers": ["la camisa azul", "una camisa azul"], "feedback": [{ "answer": "la camisa azula", "note": "azul sıfatının dişili ayrı değildir: la camisa azul." }, { "answer": "la azul camisa", "note": "Sıfat ismin arkasına gelir: la camisa azul." }] },
+        { "id": "tr-es.u06.l04.e13", "type": "typeAnswer", "itemIds": ["item.bolso"], "targetItemIds": ["item.bolso"], "direction": "toTarget", "prompt": "çanta", "answers": ["el bolso", "un bolso"], "feedback": [{ "answer": "bolso", "note": "İspanyolcada isim artikelsiz kullanılmaz: el bolso ya da un bolso." }, { "answer": "la mochila", "note": "la mochila sırt çantasıdır; el çantası: el bolso." }] },
+        { "id": "tr-es.u06.l04.e14", "type": "typeAnswer", "itemIds": ["item.unas", "item.cosa", "item.interesante"], "targetItemIds": ["item.cosa", "item.interesante"], "direction": "toSource", "prompt": "unas cosas interesantes", "answers": ["birkaç ilginç şey", "ilginç şeyler", "bazı ilginç şeyler"] }
+      ]
+    },
+    {
+      "id": "tr-es.u06.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u06.l05.e01", "type": "matchPairs", "itemIds": ["item.rojo", "item.azul", "item.verde", "item.gris", "item.color"], "targetItemIds": ["item.rojo", "item.azul", "item.verde", "item.gris", "item.color"], "pairs": [
+          { "itemId": "item.rojo", "target": "rojo", "source": "kırmızı" },
+          { "itemId": "item.azul", "target": "azul", "source": "mavi" },
+          { "itemId": "item.verde", "target": "verde", "source": "yeşil" },
+          { "itemId": "item.gris", "target": "gris", "source": "gri" },
+          { "itemId": "item.color", "target": "el color", "source": "renk" }
+        ] },
+        { "id": "tr-es.u06.l05.e02", "type": "matchPairs", "itemIds": ["item.nuevo", "item.viejo", "item.largo", "item.corto", "item.pequenyo"], "targetItemIds": ["item.nuevo", "item.viejo", "item.largo", "item.corto", "item.pequenyo"], "pairs": [
+          { "itemId": "item.nuevo", "target": "nuevo", "source": "yeni" },
+          { "itemId": "item.viejo", "target": "viejo", "source": "eski" },
+          { "itemId": "item.largo", "target": "largo", "source": "uzun" },
+          { "itemId": "item.corto", "target": "corto", "source": "kısa" },
+          { "itemId": "item.pequenyo", "target": "pequeño", "source": "küçük" }
+        ] },
+        { "id": "tr-es.u06.l05.e03", "type": "matchPairs", "itemIds": ["item.caro", "item.barato", "item.facil", "item.dificil", "item.feo"], "targetItemIds": ["item.caro", "item.barato", "item.facil", "item.dificil", "item.feo"], "pairs": [
+          { "itemId": "item.caro", "target": "caro", "source": "pahalı" },
+          { "itemId": "item.barato", "target": "barato", "source": "ucuz" },
+          { "itemId": "item.facil", "target": "fácil", "source": "kolay" },
+          { "itemId": "item.dificil", "target": "difícil", "source": "zor" },
+          { "itemId": "item.feo", "target": "feo", "source": "çirkin" }
+        ] },
+        { "id": "tr-es.u06.l05.e04", "type": "matchPairs", "itemIds": ["item.camisa", "item.vestido", "item.bolso", "item.gato", "item.importante"], "targetItemIds": ["item.camisa", "item.vestido", "item.bolso", "item.gato", "item.importante"], "pairs": [
+          { "itemId": "item.camisa", "target": "la camisa", "source": "gömlek" },
+          { "itemId": "item.vestido", "target": "el vestido", "source": "elbise" },
+          { "itemId": "item.bolso", "target": "el bolso", "source": "çanta" },
+          { "itemId": "item.gato", "target": "el gato", "source": "kedi" },
+          { "itemId": "item.importante", "target": "importante", "source": "önemli" }
+        ] },
+        { "id": "tr-es.u06.l05.e05", "type": "fillBlank", "itemIds": ["item.flor", "item.ser", "item.amarillo"], "targetItemIds": ["item.amarillo"], "sentence": "Las flores son ___.", "translation": "Çiçekler sarı.", "choices": ["amarilla", "amarillos", "amarillas"], "answers": ["amarillas"], "feedback": [{ "answer": "amarilla", "note": "flores çoğul: amarillas." }, { "answer": "amarillos", "note": "flor dişildir: amarillas." }] },
+        { "id": "tr-es.u06.l05.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.un", "item.bueno", "item.amigo"], "targetItemIds": ["item.bueno"], "sentence": "Mario es un ___ amigo.", "translation": "Mario iyi bir arkadaş.", "choices": ["bueno", "buen", "bien"], "answers": ["buen"], "feedback": [{ "answer": "bueno", "note": "Tekil eril ismin önünde bueno kısalır: un buen amigo." }, { "answer": "bien", "note": "bien \"iyi biçimde\" demektir: un buen amigo." }] },
+        { "id": "tr-es.u06.l05.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.una", "item.grande", "item.ciudad"], "targetItemIds": ["item.grande"], "sentence": "Madrid es una ___ ciudad.", "translation": "Madrid harika bir şehir.", "choices": ["grande", "gran", "grandes"], "answers": ["gran"], "feedback": [{ "answer": "grande", "note": "İsmin önünde grande kısalır: una gran ciudad." }, { "answer": "grandes", "note": "Tek şehir: una gran ciudad." }] },
+        { "id": "tr-es.u06.l05.e08", "type": "wordBank", "itemIds": ["item.ser", "item.alto", "item.y", "item.bajo"], "targetItemIds": ["item.alto", "item.bajo"], "direction": "toTarget", "prompt": "Ana uzun boylu, Mario kısa boylu.", "answer": "Ana es alta y Mario es bajo.", "distractors": ["larga", "alto", "corto"] },
+        { "id": "tr-es.u06.l05.e09", "type": "wordBank", "itemIds": ["item.dos", "item.camisa", "item.blanco", "item.y", "item.un", "item.bolso", "item.negro", "item.por_favor"], "targetItemIds": ["item.blanco", "item.negro"], "direction": "toTarget", "prompt": "İki beyaz gömlek ve siyah bir çanta, lütfen.", "answer": "Dos camisas blancas y un bolso negro, por favor.", "distractors": ["blancos", "negra", "una"] },
+        { "id": "tr-es.u06.l05.e10", "type": "listenTap", "itemIds": ["item.casa", "item.viejo", "item.ser", "item.bonito"], "targetItemIds": ["item.viejo", "item.bonito"], "answer": "Las casas viejas son bonitas.", "distractors": ["viejos", "bonitos", "casa"], "slowAudio": true },
+        { "id": "tr-es.u06.l05.e11", "type": "listenTap", "itemIds": ["item.vestido", "item.azul", "item.ser", "item.barato"], "targetItemIds": ["item.azul", "item.barato"], "answer": "El vestido azul es barato.", "distractors": ["caro", "azules", "barata"], "slowAudio": true },
+        { "id": "tr-es.u06.l05.e12", "type": "typeAnswer", "itemIds": ["item.vestido", "item.verde"], "targetItemIds": ["item.verde", "item.vestido"], "direction": "toTarget", "prompt": "yeşil elbiseler", "answers": ["los vestidos verdes", "unos vestidos verdes"], "feedback": [{ "answer": "los vestidos verde", "note": "Sıfat da çoğul olur: los vestidos verdes." }, { "answer": "los verdes vestidos", "note": "Sıfat ismin arkasına gelir: los vestidos verdes." }] },
+        { "id": "tr-es.u06.l05.e13", "type": "typeAnswer", "itemIds": ["item.ser", "item.muy", "item.interesante"], "targetItemIds": ["item.interesante"], "direction": "toTarget", "prompt": "Bu çok ilginç.", "answers": ["Es muy interesante.", "Esto es muy interesante."], "feedback": [{ "answer": "Es mucho interesante.", "note": "Sıfatın önünde muy kullanılır: muy interesante." }] },
+        { "id": "tr-es.u06.l05.e14", "type": "typeAnswer", "itemIds": ["item.un", "item.malo", "item.dia"], "targetItemIds": ["item.malo"], "direction": "toTarget", "prompt": "kötü bir gün", "answers": ["un mal día", "un día malo"], "feedback": [{ "answer": "un malo día", "note": "Tekil eril ismin önünde malo kısalır: un mal día." }] },
+        { "id": "tr-es.u06.l05.e15", "type": "typeAnswer", "itemIds": ["item.una", "item.cosa", "item.dificil"], "targetItemIds": ["item.cosa", "item.dificil"], "direction": "toSource", "prompt": "una cosa difícil", "answers": ["zor bir şey", "bir zor şey"] }
+      ]
+    }
+  ]
+}

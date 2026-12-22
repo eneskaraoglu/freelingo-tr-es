@@ -54,7 +54,7 @@ Phase 1 – language-pair abstraction.
 - [x] `docs/curriculum-tr-es-a1.md`: units, lessons, word plan, Turkish-speaker pitfalls (owner, 2026-12-20: proceed as Claude sees fit; §10 settled with defaults)
 - [x] Section 1 Başlangıç: units 1–4 and the section review
 - [x] Unit 5 Los plurales (opens section 2, Temel 1)
-- [ ] Unit 6 Adjetivos y colores
+- [x] Unit 6 Adjetivos y colores
 - [ ] Unit 7 Ser: ¿Quién eres?
 - [ ] Unit 8 Estar; ¿ser o estar?
 - [ ] Unit 9 La familia: tener, mi, tu, su (with the numbers 11–16, 20, 30)
@@ -109,3 +109,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-22 – Reference sheet "Telaffuz ve vurgu" – the first sheet of the course (`sheets/pronunciation.json`): letters read differently from Turkish, c/z, j, r/rr, stress and the written accent, 32 rows with a meaning drill; the example word is the first column because the 🔊 button reads that one.
 - 2026-12-22 – Unit 5 and section 2 – `u05` "Los plurales" opens section 2 "Temel 1" (A1): plurals of nouns and articles (-s, -es, z → c, accents that drop), unos/unas, mucho/poco, ¿cuántos?, nouns for both genders (el/la estudiante, turista) and la gente as a singular; 28 new items; feedback for a singular noun after a number (dos libro), muy before a noun and "la gente son".
 - 2026-12-22 – Reference sheet "Artikeller ve cinsiyet" – `sheets/articles-gender.json`: gender rules, endings, exceptions, nouns for both genders and plurals, 33 rows; the drill blanks the article and accepts both the definite and the indefinite one, so no choice is ambiguous.
+- 2026-12-22 – Unit 6 – `u06` "Adjetivos y colores": adjectives after the noun and their agreement, colours, buen/mal/gran before a noun, bueno vs bien, alto/largo and bajo/corto; 31 new items; feedback for "una grande casa" order mistakes, missing agreement and "Es muy bien".
