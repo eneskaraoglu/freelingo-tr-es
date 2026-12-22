@@ -1078,7 +1078,9 @@ This app's target language (`src/lang/es/`). Owner decisions of 2026-12-13
   and a final `-s`/`-n` (plural, conjugation).
 - **Grammar data (`items.json` → `grammar`, `src/lang/es/grammarSchema.ts`):**
   - `noun`: `gender` (`m`/`f`/`mf`), `plural` with its article,
-    `irregularPlural`, `genderException` (el día, la mano).
+    `irregularPlural`, `genderException` (el día, la mano), `feminine` of a
+    noun for a person (el médico → `la médica`), `irregularFeminine`
+    (el actor → la actriz).
   - `adj`: `forms` {ms, fs, mp, fp}, `irregularForms`, `apocope` (buen).
   - `verb`: `conj` (`ar`/`er`/`ir`), `irregular`, `stemChange`
     (`e>ie`, `o>ue`, `e>i`, `u>ue`), `reflexive`, `present` (yo … ellos,
@@ -1088,7 +1090,8 @@ This app's target language (`src/lang/es/`). Owner decisions of 2026-12-13
     rule (`habláis`, `coméis`, `vivís`); irregular and stem-changing verbs
     need `present`; the article matches the gender (feminine nouns with a
     stressed a- take `el`: el agua); a plural the rules cannot produce
-    (joven → jóvenes) needs `irregularPlural`; adjective forms follow
+    (joven → jóvenes) needs `irregularPlural`; a `feminine` follows -o/-e → -a
+    or consonant + -a and is only given for masculine nouns; adjective forms follow
     agreement or carry `irregularForms`. Warnings: a noun without grammar,
     a gender against the ending without `genderException`.
 - **Typing help:** a bar of special characters (`á é í ó ú ñ ü ¿ ¡`) above

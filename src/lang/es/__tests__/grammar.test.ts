@@ -1,4 +1,4 @@
-import { adjectiveForms, pluralCandidates, presentOf } from '../morphology';
+import { adjectiveForms, feminineCandidates, pluralCandidates, presentOf } from '../morphology';
 import { validateEsItem } from '../validateItem';
 
 describe('presentOf: regular present tense, vosotros included', () => {
@@ -45,6 +45,21 @@ describe('pluralCandidates', () => {
   it('does not guess plurals that need a person to check them', () => {
     expect(pluralCandidates('joven')).not.toContain('jóvenes');
     expect(pluralCandidates('lunes')).not.toContain('lunes');
+  });
+});
+
+describe('feminineCandidates: the feminine of a noun for a person', () => {
+  it.each([
+    ['médico', 'médica'],
+    ['profesor', 'profesora'],
+    ['jefe', 'jefa'],
+    ['alemán', 'alemana'],
+  ])('%s → %s', (masculine, feminine) => {
+    expect(feminineCandidates(masculine)).toEqual([feminine]);
+  });
+
+  it('does not guess for nouns in -a (el policía / la policía is gender mf)', () => {
+    expect(feminineCandidates('policía')).toEqual([]);
   });
 });
 
@@ -121,6 +136,18 @@ describe('validateEsItem', () => {
     expect(validateEsItem({ text: 'el día', grammar: { lang: 'es', kind: 'noun', gender: 'm', plural: 'los días', genderException: true } })).toEqual([]);
     // Feminine nouns with a stressed a- take "el".
     expect(validateEsItem({ text: 'el agua', grammar: { lang: 'es', kind: 'noun', gender: 'f', plural: 'las aguas' } })).toEqual([]);
+  });
+
+  it('checks the feminine of a noun: article, form and gender', () => {
+    const noun = (text: string, feminine: string, extra = {}) =>
+      ({ text, grammar: { lang: 'es', kind: 'noun', gender: 'm', feminine, ...extra } }) as Parameters<typeof validateEsItem>[0];
+    expect(validateEsItem(noun('el médico', 'la médica'))).toEqual([]);
+    expect(validateEsItem(noun('el profesor', 'la profesora'))).toEqual([]);
+    expect(errors(noun('el médico', 'el médica'))).toEqual([expect.stringContaining('feminine "el médica"')]);
+    expect(errors(noun('el médico', 'médica'))).toEqual([expect.stringContaining('la médica')]);
+    expect(errors(noun('el actor', 'la actriz'))).toEqual([expect.stringContaining('irregularFeminine')]);
+    expect(validateEsItem(noun('el actor', 'la actriz', { irregularFeminine: true }))).toEqual([]);
+    expect(errors(noun('la casa', 'la casa', { gender: 'f' }))).toEqual([expect.stringContaining('masculine')]);
   });
 
   it('checks the four forms of an adjective', () => {

@@ -1,5 +1,5 @@
 import type { GrammarIssue, GrammarItem } from '../grammar';
-import { adjectiveForms, ARTICLE_GENDER, PERSONS, pluralCandidates, presentOf, splitArticle } from './morphology';
+import { adjectiveForms, ARTICLE_GENDER, feminineCandidates, PERSONS, pluralCandidates, presentOf, splitArticle } from './morphology';
 
 // The plural article follows the gender, not the singular article (el agua → las aguas).
 const pluralArticle = (article: string, gender: 'm' | 'f' | 'mf') => {
@@ -51,6 +51,15 @@ export function validateEsItem(item: GrammarItem): GrammarIssue[] {
         const candidates = pluralCandidates(word).map((p) => (article ? `${pluralArticle(article, g.gender)} ${p}` : p));
         if (!candidates.includes(g.plural)) {
           error(`plural "${g.plural}" does not follow the rules (${candidates.join(' / ') || 'no regular plural'}); set irregularPlural if it is right`);
+        }
+      }
+      if (g.feminine) {
+        if (g.gender !== 'm') error('only a masculine noun lists its feminine; use gender "mf" when the word does not change');
+        else {
+          const prefix = article ? (article === 'un' ? 'una ' : 'la ') : '';
+          const candidates = feminineCandidates(word).map((f) => `${prefix}${f}`);
+          const ok = g.irregularFeminine ? g.feminine.startsWith(prefix) : candidates.includes(g.feminine);
+          if (!ok) error(`feminine "${g.feminine}" does not follow the rules (${candidates.join(' / ') || 'no regular feminine'}); set irregularFeminine if it is right`);
         }
       }
       const against = (g.gender === 'm' && word.endsWith('a')) || (g.gender === 'f' && word.endsWith('o'));

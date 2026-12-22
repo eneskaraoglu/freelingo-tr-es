@@ -75,6 +75,14 @@ function hasStressedLastSyllable(word: string): boolean {
   return syllables <= 1 || /[áéíóú][^aeiouáéíóú]*$/.test(word);
 }
 
+// The feminine of a masculine noun for a person: médico → médica,
+// profesor → profesora, jefe → jefa. Nouns in -a (policía) keep their form.
+export function feminineCandidates(word: string): string[] {
+  const last = word.slice(-1);
+  if (last === 'o' || last === 'e') return [`${word.slice(0, -1)}a`];
+  return VOWELS.test(last) ? [] : [`${dropLastAccent(word)}a`];
+}
+
 export type AdjectiveForms = { ms: string; fs: string; mp: string; fp: string };
 
 // Forms a regular adjective can have, from its masculine singular.

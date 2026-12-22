@@ -317,6 +317,7 @@ Verb forms in brackets show irregular presents the item must list.
 2. **Feminine of nouns:** `grammar.feminine` for nouns
    (`el médico` → `la médica`, `el profesor` → `la profesora`), checked like
    adjectives; typed answers accept it when the item's meaning allows both.
+   **Done (2026-12-22)**, with `irregularFeminine` for actor → actriz.
 3. **Draft generator check:** `npm run draft-lessons` with Spanish items
    (typed nouns accept article forms per §3, distractors of the same gender
    and part of speech). **Not needed (2026-12-22):** units 1–4 were written

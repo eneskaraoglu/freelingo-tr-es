@@ -62,7 +62,7 @@ Phase 1 – language-pair abstraction.
 - [ ] Section 3 Temel 2: units 11–18, one unit per session
 - [x] Before unit 2: verb, plural and adjective forms count as course words and hints (curriculum §8.1)
 - [x] `draft-lessons` for Spanish nouns (§8.3): not needed, units are written fully by hand (2026-12-22)
-- [ ] Before unit 7: `grammar.feminine` for nouns (§8.2)
+- [x] Before unit 7: `grammar.feminine` for nouns (§8.2)
 - [x] Reference sheet: pronunciation and stress
 - [x] Reference sheet: articles and gender (after unit 5)
 - [ ] Reference sheet: ser or estar (after unit 8)
@@ -110,3 +110,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-22 – Unit 5 and section 2 – `u05` "Los plurales" opens section 2 "Temel 1" (A1): plurals of nouns and articles (-s, -es, z → c, accents that drop), unos/unas, mucho/poco, ¿cuántos?, nouns for both genders (el/la estudiante, turista) and la gente as a singular; 28 new items; feedback for a singular noun after a number (dos libro), muy before a noun and "la gente son".
 - 2026-12-22 – Reference sheet "Artikeller ve cinsiyet" – `sheets/articles-gender.json`: gender rules, endings, exceptions, nouns for both genders and plurals, 33 rows; the drill blanks the article and accepts both the definite and the indefinite one, so no choice is ambiguous.
 - 2026-12-22 – Unit 6 – `u06` "Adjetivos y colores": adjectives after the noun and their agreement, colours, buen/mal/gran before a noun, bueno vs bien, alto/largo and bajo/corto; 31 new items; feedback for "una grande casa" order mistakes, missing agreement and "Es muy bien".
+- 2026-12-22 – Feminine of nouns – `grammar.feminine` / `irregularFeminine` for nouns that name a person (el médico → la médica): checked by `validateEsItem`, counted by `esWordForms` with its plural, so médica gets the hint "doktor" and is never a typo of médico; `item.hijo` has la hija; 8 new tests.

@@ -18,6 +18,15 @@ describe('esWordForms', () => {
     expect(esWordForms(senyor)).toEqual(['señor', 'señores']);
   });
 
+  it('gives the feminine of a noun and its plural', () => {
+    const medico: GrammarItem = {
+      text: 'el médico',
+      pos: 'noun',
+      grammar: { lang: 'es', kind: 'noun', gender: 'm', plural: 'los médicos', feminine: 'la médica' },
+    };
+    expect(esWordForms(medico)).toEqual(['médico', 'médicos', 'médica', 'médicas']);
+  });
+
   it('gives the present forms of a verb, vosotros included', () => {
     const ser: GrammarItem = {
       text: 'ser',

@@ -16,6 +16,10 @@ export const EsGrammarSchema = z.discriminatedUnion('kind', [
     irregularPlural: z.literal(true).optional(),
     // Gender against the ending: el día, la mano, el problema.
     genderException: z.literal(true).optional(),
+    // Feminine of a masculine noun for a person, with its article: la médica.
+    feminine: Word.optional(),
+    // The feminine does not follow feminineCandidates (actor → actriz): a person checked it.
+    irregularFeminine: z.literal(true).optional(),
     regional: Regional,
   }),
   z.strictObject({

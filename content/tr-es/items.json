@@ -91,7 +91,7 @@
     { "id": "item.guitarra", "text": "la guitarra", "translations": ["gitar"], "pos": "noun", "cefr": "preA1", "note": "gu + i = \"g\"; u okunmaz: \"gitara\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las guitarras" } },
     { "id": "item.ajo", "text": "el ajo", "translations": ["sarımsak"], "pos": "noun", "cefr": "preA1", "note": "j gırtlaktan, sert bir h gibi: \"aho\" (/x/).", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los ajos" } },
     { "id": "item.hora", "text": "la hora", "translations": ["saat"], "pos": "noun", "cefr": "preA1", "note": "h okunmaz: \"ora\". Zaman anlamında saat.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las horas" } },
-    { "id": "item.hijo", "text": "el hijo", "translations": ["oğul", "erkek evlat"], "pos": "noun", "cefr": "preA1", "note": "h okunmaz, j /x/: \"iho\". Kız evlat: la hija.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los hijos" } },
+    { "id": "item.hijo", "text": "el hijo", "translations": ["oğul", "erkek evlat"], "pos": "noun", "cefr": "preA1", "note": "h okunmaz, j /x/: \"iho\". Kız evlat: la hija.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los hijos", "feminine": "la hija" } },
     { "id": "item.cerveza", "text": "la cerveza", "translations": ["bira"], "pos": "noun", "cefr": "preA1", "note": "c ve z İspanya'da /θ/: \"therbetha\"; v, b gibi okunur.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las cervezas" } },
 
     { "id": "item.libro", "text": "el libro", "translations": ["kitap"], "pos": "noun", "cefr": "preA1", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los libros" } },
