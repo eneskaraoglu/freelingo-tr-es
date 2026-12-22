@@ -58,7 +58,7 @@ Phase 1 – language-pair abstraction.
 - [x] Unit 7 Ser: ¿Quién eres?
 - [x] Unit 8 Estar; ¿ser o estar?
 - [x] Unit 9 La familia: tener, mi, tu, su (with the numbers 11–16, 20, 30)
-- [ ] Unit 10 Verbos en -ar and the section 2 review
+- [x] Unit 10 Verbos en -ar and the section 2 review
 - [ ] Section 3 Temel 2: units 11–18, one unit per session
 - [x] Before unit 2: verb, plural and adjective forms count as course words and hints (curriculum §8.1)
 - [x] `draft-lessons` for Spanish nouns (§8.3): not needed, units are written fully by hand (2026-12-22)
@@ -115,3 +115,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-22 – Unit 8 – `u08` "Estar; ¿ser o estar?": estar for place and present state, rooms, feelings, abierto/cerrado and other states, listo and aburrido with both verbs, lejos/cerca de, ¿cómo estás?; 28 new items, one dialogue on the phone; feedback for "Soy en Madrid", "Soy cansado" and estar with a profession.
 - 2026-12-22 – Reference sheet "Ser mi estar mı?" – `sheets/ser-estar.json`: 20 sentences in pairs (profession/place, origin/place, character/mood, quality/state, listo and aburrido with both verbs); the drill blanks the verb with the other verb of the pair among the choices, and builds 14 example sentences.
 - 2026-12-22 – Unit 9 – `u09` "La familia: tener, mi, tu, su": family, possessives (mi/mis … nuestro/vuestro), tener for having and for age, marital status, mayor/menor, and the numbers 11–16, 20 and 30 moved from unit 12; 37 new items, one dialogue over a family photo; feedback for "Soy veinte años", tú for tu, an article before a possessive and a singular possessive with a plural.
+- 2026-12-22 – Unit 10 and section 2 review – `u10` "Verbos en -ar": the regular -ar present with all six persons, siempre/a veces/nunca and double negation, a before a person, 16 everyday verbs; 27 new items, two dialogues; `l06` is the section 2 review over units 5–10. Section 2 is complete: 6 units, 32 lessons, 181 items (course: 297).

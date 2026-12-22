@@ -304,6 +304,37 @@
     { "id": "item.quince", "text": "quince", "translations": ["on beş", "15"], "pos": "numeral", "cefr": "A1", "note": "qui = \"ki\": \"kinθe\".", "grammar": { "lang": "es", "kind": "other" } },
     { "id": "item.dieciseis", "text": "dieciséis", "translations": ["on altı", "16"], "pos": "numeral", "cefr": "A1", "note": "Tek kelime ve aksanlı: dieciséis.", "grammar": { "lang": "es", "kind": "other" } },
     { "id": "item.veinte", "text": "veinte", "translations": ["yirmi", "20"], "pos": "numeral", "cefr": "A1", "note": "v = \"b\": \"beynte\".", "grammar": { "lang": "es", "kind": "other" } },
-    { "id": "item.treinta", "text": "treinta", "translations": ["otuz", "30"], "pos": "numeral", "cefr": "A1", "grammar": { "lang": "es", "kind": "other" } }
+    { "id": "item.treinta", "text": "treinta", "translations": ["otuz", "30"], "pos": "numeral", "cefr": "A1", "grammar": { "lang": "es", "kind": "other" } },
+
+    { "id": "item.hablar", "text": "hablar", "translations": ["konuşmak"], "pos": "verb", "cefr": "A1", "note": "h okunmaz: \"ablar\". hablo, hablas, habla, hablamos, habláis, hablan.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.trabajar", "text": "trabajar", "translations": ["çalışmak"], "pos": "verb", "cefr": "A1", "note": "Bir işte çalışmak. Ders çalışmak: estudiar.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.estudiar", "text": "estudiar", "translations": ["ders çalışmak", "okumak", "öğrenim görmek"], "pos": "verb", "cefr": "A1", "note": "Okulda okumak ve ders çalışmak.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.escuchar", "text": "escuchar", "translations": ["dinlemek"], "pos": "verb", "cefr": "A1", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.mirar", "text": "mirar", "translations": ["bakmak"], "pos": "verb", "cefr": "A1", "note": "Türkçedeki \"-e bakmak\" gibi değil, eksiz: Miro el mapa.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.tomar", "text": "tomar", "translations": ["içmek; almak", "içmek", "almak"], "pos": "verb", "cefr": "A1", "note": "tomar un café = kahve içmek.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.musica", "text": "la música", "translations": ["müzik"], "pos": "noun", "cefr": "A1", "note": "Vurgu başta: MÚ-si-ca.", "grammar": { "lang": "es", "kind": "noun", "gender": "f" } },
+
+    { "id": "item.cocinar", "text": "cocinar", "translations": ["yemek pişirmek", "yemek yapmak", "pişirmek"], "pos": "verb", "cefr": "A1", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.comprar", "text": "comprar", "translations": ["satın almak", "almak"], "pos": "verb", "cefr": "A1", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.llegar", "text": "llegar", "translations": ["varmak", "gelmek", "ulaşmak"], "pos": "verb", "cefr": "A1", "note": "ll = \"y\": \"yegar\".", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.necesitar", "text": "necesitar", "translations": ["ihtiyacı olmak", "ihtiyaç duymak", "gerekmek"], "pos": "verb", "cefr": "A1", "note": "Necesito un bolso = Bir çantaya ihtiyacım var.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.viajar", "text": "viajar", "translations": ["seyahat etmek", "yolculuk etmek"], "pos": "verb", "cefr": "A1", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.bailar", "text": "bailar", "translations": ["dans etmek"], "pos": "verb", "cefr": "A1", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.cantar", "text": "cantar", "translations": ["şarkı söylemek"], "pos": "verb", "cefr": "A1", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.cancion", "text": "la canción", "translations": ["şarkı"], "pos": "noun", "cefr": "A1", "note": "Çoğulda aksan düşer: las canciones.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las canciones" } },
+
+    { "id": "item.siempre", "text": "siempre", "translations": ["her zaman", "hep", "daima"], "pos": "adverb", "cefr": "A1", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.nunca", "text": "nunca", "translations": ["asla", "hiç", "hiçbir zaman"], "pos": "adverb", "cefr": "A1", "note": "Nunca bailo ya da No bailo nunca.", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.a_veces", "text": "a veces", "translations": ["bazen", "ara sıra", "arada sırada"], "pos": "phrase", "cefr": "A1", "note": "v = \"b\", c = /θ/: \"a beθes\".", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.fin_de_semana", "text": "el fin de semana", "translations": ["hafta sonu"], "pos": "noun", "cefr": "A1", "note": "Asıl kelime fin (son): eril. Önüne en gelmez: El fin de semana cocino.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los fines de semana", "irregularPlural": true, "genderException": true } },
+    { "id": "item.cafe", "text": "el café", "translations": ["kahve", "kafe"], "pos": "noun", "cefr": "A1", "note": "Hem içecek hem yer.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los cafés" } },
+    { "id": "item.te", "text": "el té", "translations": ["çay"], "pos": "noun", "cefr": "A1", "note": "Aksanlı té = çay; aksansız te = seni, sana.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los tés" } },
+
+    { "id": "item.llamar", "text": "llamar", "translations": ["aramak (telefonla)", "aramak", "telefon etmek", "çağırmak"], "pos": "verb", "cefr": "A1", "note": "Kişiden önce a: Llamo a mi madre.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.esperar", "text": "esperar", "translations": ["beklemek", "ummak"], "pos": "verb", "cefr": "A1", "note": "Kişiden önce a: Espero a Ana.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.ayudar", "text": "ayudar", "translations": ["yardım etmek"], "pos": "verb", "cefr": "A1", "note": "Kişiden önce a: Ayudo a mi padre.", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.descansar", "text": "descansar", "translations": ["dinlenmek"], "pos": "verb", "cefr": "A1", "grammar": { "lang": "es", "kind": "verb", "conj": "ar", "irregular": false } },
+    { "id": "item.parque", "text": "el parque", "translations": ["park"], "pos": "noun", "cefr": "A1", "note": "qu = \"k\": \"parke\".", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los parques" } },
+    { "id": "item.piscina", "text": "la piscina", "translations": ["havuz", "yüzme havuzu"], "pos": "noun", "cefr": "A1", "note": "sci = \"sθi\": \"pisθina\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las piscinas" } }
   ]
 }

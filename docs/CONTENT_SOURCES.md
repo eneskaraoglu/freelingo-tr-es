@@ -34,7 +34,7 @@ CC BY-SA 4.0 (`content/NOTICE.md`). Review process:
 
 | File | Status |
 |---|---|
-| `content/tr-es/course.json` | Draft – section 1 complete (units 1–4), section 2 in progress (units 5–10) |
+| `content/tr-es/course.json` | Draft – sections 1 and 2 complete (units 1–10) |
 | `content/tr-es/items.json` | Draft – words of all units below, pending native-speaker review |
 | `content/tr-es/units/u01.json` | Draft – "¡Hola!", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |
 | `content/tr-es/units/u02.json` | Draft – "Yo, tú, él", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |
@@ -45,6 +45,7 @@ CC BY-SA 4.0 (`content/NOTICE.md`). Review process:
 | `content/tr-es/units/u07.json` | Draft – "Ser: ¿Quién eres?", 4 learn lessons + unit review (2026-12-22); pending native-speaker review |
 | `content/tr-es/units/u08.json` | Draft – "Estar; ¿ser o estar?", 4 learn lessons + unit review (2026-12-22); pending native-speaker review |
 | `content/tr-es/units/u09.json` | Draft – "La familia: tener, mi, tu, su", 5 learn lessons + unit review (2026-12-22); pending native-speaker review |
+| `content/tr-es/units/u10.json` | Draft – "Verbos en -ar", 4 learn lessons + unit review + section 2 review (2026-12-22); pending native-speaker review |
 | `content/tr-es/sheets/pronunciation.json` | Draft – reference sheet "Telaffuz ve vurgu" (2026-12-22); pending native-speaker review |
 | `content/tr-es/sheets/articles-gender.json` | Draft – reference sheet "Artikeller ve cinsiyet" (2026-12-22); pending native-speaker review |
 | `content/tr-es/sheets/ser-estar.json` | Draft – reference sheet "Ser mi estar mı?" (2026-12-22); pending native-speaker review |

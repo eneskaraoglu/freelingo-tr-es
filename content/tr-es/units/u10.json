@@ -1,0 +1,229 @@
+{
+  "id": "tr-es.u10",
+  "sectionId": "tr-es.s2",
+  "order": 6,
+  "title": "Verbos en -ar",
+  "canDo": "Ne iş yaptığımı, ne okuduğumu ve boş zamanımda ne yaptığımı anlatabilirim.",
+  "guidebook": "## -ar ile biten fiiller\n\nİspanyolca fiillerin çoğu **-ar** ile biter. -ar düşer, yerine kişiyi gösteren ek gelir. **hablar** (konuşmak):\n\n- yo **hablo**, tú **hablas**, él / ella / usted **habla**\n- nosotros **hablamos**, vosotros **habláis**, ellos / ustedes **hablan**\n\nBu ünitedeki bütün fiiller böyle çekilir: *trabajo, trabajas, trabaja…*\n\n## Tek bir şimdiki zaman\n\n*Trabajo en casa.* hem \"evde çalışıyorum\" hem \"evde çalışırım\" demektir.\n\n## Ne sıklıkta?\n\n- **siempre** her zaman, **a veces** bazen, **nunca** asla, hiç\n- **nunca** fiilden önce gelirse *no* gerekmez: *Nunca bailo.* Fiilden sonra gelirse gerekir: *No bailo nunca.* İkisi de \"Hiç dans etmem\" demektir.\n\n## Kişiden önce a\n\nFiilin yöneldiği belli bir insansa önüne **a** gelir: *Llamo a mi madre.* = Annemi arıyorum. *Ayudo a Lucía.* = Lucía'ya yardım ediyorum. Eşyada gelmez: *Espero el autobús.* = Otobüsü bekliyorum.\n\n## Küçük notlar\n\n- **tomar** içecekle \"içmek\" demektir: *Tomo un café.* = Kahve içiyorum.\n- Dil adları fiilden sonra artikelsizdir: *Hablo español.*\n- **en** taşıtla da kullanılır: *Viajo en tren.* = Trenle seyahat ediyorum.\n- *el fin de semana* = hafta sonu, hafta sonunda; önüne *en* gelmez.\n\n## Türkçe konuşanlar için dikkat\n\n- Türkçedeki gibi ek kişiyi gösterir: *konuşuyorum* = **hablo**. Bu yüzden *yo* çoğu zaman söylenmez.\n- Son harf kişiyi değiştirir: **hablo** (ben), **habla** (o). Yanlış harf yanlış kişidir.\n- **vosotros** biçiminde aksan vardır: *habláis, trabajáis*. Latin Amerika'da bunun yerine *ustedes hablan* denir.\n- Fiil cümlenin sonunda değil, ortasındadır: *Ana müzik dinliyor.* → **Ana escucha música.**",
+  "lessons": [
+    {
+      "id": "tr-es.u10.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.hablar", "item.trabajar", "item.estudiar", "item.escuchar", "item.mirar", "item.tomar", "item.musica"],
+      "exercises": [
+        { "id": "tr-es.u10.l01.e01", "type": "selectMeaning", "itemIds": ["item.escuchar"], "targetItemIds": ["item.escuchar"], "direction": "toSource", "prompt": "escuchar", "choices": ["bakmak", "dinlemek", "konuşmak"], "answerIndex": 1 },
+        { "id": "tr-es.u10.l01.e02", "type": "selectMeaning", "itemIds": ["item.estudiar"], "targetItemIds": ["item.estudiar"], "direction": "toSource", "prompt": "estudiar", "choices": ["çalışmak", "dinlemek", "ders çalışmak"], "answerIndex": 2 },
+        { "id": "tr-es.u10.l01.e03", "type": "selectMeaning", "itemIds": ["item.hablar"], "targetItemIds": ["item.hablar"], "direction": "toTarget", "prompt": "konuşmak", "choices": ["hablar", "escuchar", "mirar"], "answerIndex": 0 },
+        { "id": "tr-es.u10.l01.e04", "type": "matchPairs", "itemIds": ["item.hablar", "item.trabajar", "item.mirar", "item.tomar", "item.musica"], "targetItemIds": ["item.hablar", "item.trabajar", "item.mirar", "item.tomar", "item.musica"], "pairs": [
+          { "itemId": "item.hablar", "target": "hablar", "source": "konuşmak" },
+          { "itemId": "item.trabajar", "target": "trabajar", "source": "çalışmak" },
+          { "itemId": "item.mirar", "target": "mirar", "source": "bakmak" },
+          { "itemId": "item.tomar", "target": "tomar", "source": "içmek; almak" },
+          { "itemId": "item.musica", "target": "la música", "source": "müzik" }
+        ] },
+        { "id": "tr-es.u10.l01.e05", "type": "fillBlank", "itemIds": ["item.yo", "item.hablar", "item.espanyol"], "targetItemIds": ["item.hablar"], "sentence": "Yo ___ español.", "translation": "Ben İspanyolca konuşuyorum.", "choices": ["habla", "hablo", "hablas"], "answers": ["hablo"], "feedback": [{ "answer": "habla", "note": "ben (yo) için fiil -o ile biter: hablo." }, { "answer": "hablas", "note": "hablas = konuşuyorsun; ben: hablo." }] },
+        { "id": "tr-es.u10.l01.e06", "type": "fillBlank", "itemIds": ["item.vosotros", "item.trabajar", "item.en", "item.una", "item.oficina"], "targetItemIds": ["item.trabajar"], "sentence": "Vosotros ___ en una oficina.", "translation": "Siz bir ofiste çalışıyorsunuz.", "choices": ["trabajan", "trabajáis", "trabajamos"], "answers": ["trabajáis"], "feedback": [{ "answer": "trabajan", "note": "trabajan ellos ya da ustedes içindir; vosotros: trabajáis." }, { "answer": "trabajamos", "note": "trabajamos = çalışıyoruz; vosotros: trabajáis." }] },
+        { "id": "tr-es.u10.l01.e07", "type": "wordBank", "itemIds": ["item.estudiar", "item.en", "item.universidad"], "targetItemIds": ["item.estudiar"], "direction": "toTarget", "prompt": "Ana üniversitede okuyor.", "answer": "Ana estudia en la universidad.", "distractors": ["estudio", "estudian", "el"], "feedback": [{ "answer": "Ana estudio en la universidad.", "note": "estudio = ben okuyorum; o: estudia." }] },
+        { "id": "tr-es.u10.l01.e08", "type": "listenTap", "itemIds": ["item.escuchar", "item.musica", "item.en_casa"], "targetItemIds": ["item.escuchar", "item.musica"], "answer": "Escuchamos música en casa.", "distractors": ["escuchan", "la", "es"], "slowAudio": true },
+        { "id": "tr-es.u10.l01.e09", "type": "speak", "itemIds": ["item.escuchar", "item.musica", "item.en_casa"], "targetItemIds": ["item.escuchar", "item.musica"], "text": "Escuchamos música en casa.", "translation": "Evde müzik dinliyoruz." },
+        { "id": "tr-es.u10.l01.e10", "type": "wordBank", "itemIds": ["item.turista", "item.mirar", "item.mapa"], "targetItemIds": ["item.mirar"], "direction": "toTarget", "prompt": "Turistler haritaya bakıyor.", "answer": "Los turistas miran el mapa.", "distractors": ["mira", "en", "turista"] },
+        { "id": "tr-es.u10.l01.e11", "type": "typeAnswer", "itemIds": ["item.hablar", "item.turco"], "targetItemIds": ["item.hablar"], "direction": "toTarget", "prompt": "Türkçe konuşuyorum.", "answers": ["Hablo turco.", "Yo hablo turco."], "feedback": [{ "answer": "Habla turco.", "note": "ben (yo) için fiil -o ile biter: Hablo turco." }, { "answer": "Yo habla turco.", "note": "ben (yo) için fiil -o ile biter: Yo hablo turco." }] },
+        { "id": "tr-es.u10.l01.e12", "type": "typeAnswer", "itemIds": ["item.trabajar", "item.en", "item.un", "item.hospital"], "targetItemIds": ["item.trabajar"], "direction": "toTarget", "prompt": "Bir hastanede çalışıyorum.", "answers": ["Trabajo en un hospital.", "Yo trabajo en un hospital."], "feedback": [{ "answer": "Trabaja en un hospital.", "note": "ben (yo) için fiil -o ile biter: Trabajo." }, { "answer": "Trabajo un hospital.", "note": "\"-de\" için en gerekir: en un hospital." }] },
+        { "id": "tr-es.u10.l01.e13", "type": "typeAnswer", "itemIds": ["item.tomar", "item.zumo"], "targetItemIds": ["item.tomar"], "direction": "toTarget", "prompt": "Meyve suyu içiyoruz.", "answers": ["Tomamos zumo.", "Tomamos un zumo.", "Nosotros tomamos zumo.", "Nosotros tomamos un zumo."], "feedback": [{ "answer": "Toman zumo.", "note": "toman = içiyorlar; biz: tomamos." }] },
+        { "id": "tr-es.u10.l01.e14", "type": "typeAnswer", "itemIds": ["item.hablar", "item.ingles"], "targetItemIds": ["item.hablar"], "direction": "toSource", "prompt": "¿Hablas inglés?", "answers": ["İngilizce konuşuyor musun?", "İngilizce biliyor musun?", "Sen İngilizce konuşuyor musun?", "İngilizce konuşur musun?"] }
+      ]
+    },
+    {
+      "id": "tr-es.u10.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.cocinar", "item.comprar", "item.llegar", "item.necesitar", "item.viajar", "item.bailar", "item.cantar", "item.cancion"],
+      "exercises": [
+        { "id": "tr-es.u10.l02.e01", "type": "selectMeaning", "itemIds": ["item.comprar"], "targetItemIds": ["item.comprar"], "direction": "toSource", "prompt": "comprar", "choices": ["yemek pişirmek", "ihtiyacı olmak", "satın almak"], "answerIndex": 2 },
+        { "id": "tr-es.u10.l02.e02", "type": "selectMeaning", "itemIds": ["item.bailar"], "targetItemIds": ["item.bailar"], "direction": "toSource", "prompt": "bailar", "choices": ["dans etmek", "şarkı söylemek", "seyahat etmek"], "answerIndex": 0 },
+        { "id": "tr-es.u10.l02.e03", "type": "selectMeaning", "itemIds": ["item.cantar"], "targetItemIds": ["item.cantar"], "direction": "toTarget", "prompt": "şarkı söylemek", "choices": ["bailar", "cantar", "llegar"], "answerIndex": 1 },
+        { "id": "tr-es.u10.l02.e04", "type": "matchPairs", "itemIds": ["item.cocinar", "item.comprar", "item.viajar", "item.bailar", "item.cancion"], "targetItemIds": ["item.cocinar", "item.comprar", "item.viajar", "item.bailar", "item.cancion"], "pairs": [
+          { "itemId": "item.cocinar", "target": "cocinar", "source": "yemek pişirmek" },
+          { "itemId": "item.comprar", "target": "comprar", "source": "satın almak" },
+          { "itemId": "item.viajar", "target": "viajar", "source": "seyahat etmek" },
+          { "itemId": "item.bailar", "target": "bailar", "source": "dans etmek" },
+          { "itemId": "item.cancion", "target": "la canción", "source": "şarkı" }
+        ] },
+        { "id": "tr-es.u10.l02.e05", "type": "matchPairs", "itemIds": ["item.llegar", "item.necesitar", "item.cantar", "item.hablar", "item.musica"], "targetItemIds": ["item.llegar", "item.necesitar", "item.cantar"], "pairs": [
+          { "itemId": "item.llegar", "target": "llegar", "source": "varmak" },
+          { "itemId": "item.necesitar", "target": "necesitar", "source": "ihtiyacı olmak" },
+          { "itemId": "item.cantar", "target": "cantar", "source": "şarkı söylemek" },
+          { "itemId": "item.hablar", "target": "hablar", "source": "konuşmak" },
+          { "itemId": "item.musica", "target": "la música", "source": "müzik" }
+        ] },
+        { "id": "tr-es.u10.l02.e06", "type": "fillBlank", "itemIds": ["item.mi", "item.padre", "item.cocinar", "item.muy", "item.bien"], "targetItemIds": ["item.cocinar"], "sentence": "Mi padre ___ muy bien.", "translation": "Babam çok iyi yemek yapar.", "choices": ["cocino", "cocina", "cocinan"], "answers": ["cocina"], "feedback": [{ "answer": "cocino", "note": "cocino = ben yemek yaparım; o: cocina." }, { "answer": "cocinan", "note": "Tek kişi: cocina." }] },
+        { "id": "tr-es.u10.l02.e07", "type": "fillBlank", "itemIds": ["item.nosotros", "item.viajar", "item.en", "item.tren"], "targetItemIds": ["item.viajar"], "sentence": "Nosotros ___ en tren.", "translation": "Biz trenle seyahat ediyoruz.", "choices": ["viajan", "viajamos", "viajáis"], "answers": ["viajamos"], "feedback": [{ "answer": "viajan", "note": "viajan = seyahat ediyorlar; biz: viajamos." }, { "answer": "viajáis", "note": "viajáis vosotros içindir; biz: viajamos." }] },
+        { "id": "tr-es.u10.l02.e08", "type": "wordBank", "itemIds": ["item.necesitar", "item.un", "item.bolso", "item.nuevo"], "targetItemIds": ["item.necesitar"], "direction": "toTarget", "prompt": "Yeni bir çantaya ihtiyacım var.", "answer": "Necesito un bolso nuevo.", "distractors": ["necesita", "nueva", "una"], "feedback": [{ "answer": "Necesita un bolso nuevo.", "note": "ben (yo) için fiil -o ile biter: Necesito." }] },
+        { "id": "tr-es.u10.l02.e09", "type": "wordBank", "itemIds": ["item.ninyo", "item.cantar", "item.una", "item.cancion"], "targetItemIds": ["item.cantar", "item.cancion"], "direction": "toTarget", "prompt": "Çocuklar bir şarkı söylüyor.", "answer": "Los niños cantan una canción.", "distractors": ["canta", "un", "canciones"] },
+        { "id": "tr-es.u10.l02.e10", "type": "listenTap", "itemIds": ["item.tren", "item.llegar", "item.hoy", "item.avion", "item.manyana"], "targetItemIds": ["item.llegar"], "answer": "El tren llega hoy, el avión llega mañana.", "distractors": ["llegan", "la", "ahora"], "slowAudio": true },
+        { "id": "tr-es.u10.l02.e11", "type": "speak", "itemIds": ["item.tren", "item.llegar", "item.hoy", "item.avion", "item.manyana"], "targetItemIds": ["item.llegar"], "text": "El tren llega hoy, el avión llega mañana.", "translation": "Tren bugün geliyor, uçak yarın geliyor." },
+        { "id": "tr-es.u10.l02.e12", "type": "typeAnswer", "itemIds": ["item.comprar", "item.unas", "item.flor"], "targetItemIds": ["item.comprar"], "direction": "toTarget", "prompt": "Birkaç çiçek alıyorum.", "answers": ["Compro unas flores.", "Compro flores.", "Yo compro unas flores."], "feedback": [{ "answer": "Compra unas flores.", "note": "ben (yo) için fiil -o ile biter: Compro." }, { "answer": "Compro unos flores.", "note": "flor dişildir: unas flores." }] },
+        { "id": "tr-es.u10.l02.e13", "type": "typeAnswer", "itemIds": ["item.bailar", "item.bien"], "targetItemIds": ["item.bailar"], "direction": "toTarget", "prompt": "İyi dans ediyorsun.", "answers": ["Bailas bien.", "Tú bailas bien.", "Bailas muy bien."], "feedback": [{ "answer": "Bailas bueno.", "note": "Fiili nitelerken bien kullanılır: Bailas bien." }, { "answer": "Baila bien.", "note": "baila = dans ediyor; sen: bailas." }] },
+        { "id": "tr-es.u10.l02.e14", "type": "typeAnswer", "itemIds": ["item.cancion"], "targetItemIds": ["item.cancion"], "direction": "toSource", "prompt": "las canciones", "answers": ["şarkılar"] }
+      ]
+    },
+    {
+      "id": "tr-es.u10.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.siempre", "item.nunca", "item.a_veces", "item.fin_de_semana", "item.cafe", "item.te"],
+      "exercises": [
+        { "id": "tr-es.u10.l03.e01", "type": "selectMeaning", "itemIds": ["item.nunca"], "targetItemIds": ["item.nunca"], "direction": "toSource", "prompt": "nunca", "choices": ["asla", "her zaman", "bazen"], "answerIndex": 0 },
+        { "id": "tr-es.u10.l03.e02", "type": "selectMeaning", "itemIds": ["item.fin_de_semana"], "targetItemIds": ["item.fin_de_semana"], "direction": "toSource", "prompt": "el fin de semana", "choices": ["doğum günü", "hafta sonu", "gün"], "answerIndex": 1 },
+        { "id": "tr-es.u10.l03.e03", "type": "selectMeaning", "itemIds": ["item.siempre"], "targetItemIds": ["item.siempre"], "direction": "toTarget", "prompt": "her zaman", "choices": ["nunca", "ahora", "siempre"], "answerIndex": 2 },
+        { "id": "tr-es.u10.l03.e04", "type": "matchPairs", "itemIds": ["item.siempre", "item.nunca", "item.a_veces", "item.cafe", "item.te"], "targetItemIds": ["item.siempre", "item.nunca", "item.a_veces", "item.cafe", "item.te"], "pairs": [
+          { "itemId": "item.siempre", "target": "siempre", "source": "her zaman" },
+          { "itemId": "item.nunca", "target": "nunca", "source": "asla" },
+          { "itemId": "item.a_veces", "target": "a veces", "source": "bazen" },
+          { "itemId": "item.cafe", "target": "el café", "source": "kahve" },
+          { "itemId": "item.te", "target": "el té", "source": "çay" }
+        ] },
+        { "id": "tr-es.u10.l03.e05", "type": "fillBlank", "itemIds": ["item.mi", "item.hermano", "item.no", "item.trabajar", "item.nunca"], "targetItemIds": ["item.nunca"], "sentence": "Mi hermano no trabaja ___.", "translation": "Kardeşim hiç çalışmaz.", "choices": ["nunca", "siempre", "también"], "answers": ["nunca"], "feedback": [{ "answer": "siempre", "note": "siempre = her zaman; hiç: no … nunca." }, { "answer": "también", "note": "también = de, da; hiç: no … nunca." }] },
+        { "id": "tr-es.u10.l03.e06", "type": "fillBlank", "itemIds": ["item.a_veces", "item.tomar", "item.cafe", "item.en", "item.oficina"], "targetItemIds": ["item.a_veces", "item.cafe"], "sentence": "A veces ___ café en la oficina.", "translation": "Bazen ofiste kahve içerim.", "choices": ["toma", "tomo", "toman"], "answers": ["tomo"], "feedback": [{ "answer": "toma", "note": "ben (yo) için fiil -o ile biter: tomo." }, { "answer": "toman", "note": "toman = içerler; ben: tomo." }] },
+        { "id": "tr-es.u10.l03.e07", "type": "wordBank", "itemIds": ["item.profesor", "item.nunca", "item.tomar", "item.cafe"], "targetItemIds": ["item.nunca", "item.cafe"], "direction": "toTarget", "prompt": "Öğretmen hiç kahve içmez.", "answer": "La profesora nunca toma café.", "distractors": ["tomo", "siempre", "té"] },
+        { "id": "tr-es.u10.l03.e08", "type": "listenTap", "itemIds": ["item.fin_de_semana", "item.siempre", "item.cocinar", "item.en_casa"], "targetItemIds": ["item.fin_de_semana", "item.siempre"], "answer": "El fin de semana siempre cocino en casa.", "distractors": ["cocina", "nunca", "la"], "slowAudio": true },
+        { "id": "tr-es.u10.l03.e09", "type": "speak", "itemIds": ["item.fin_de_semana", "item.siempre", "item.cocinar", "item.en_casa"], "targetItemIds": ["item.fin_de_semana", "item.siempre"], "text": "El fin de semana siempre cocino en casa.", "translation": "Hafta sonu hep evde yemek yaparım." },
+        { "id": "tr-es.u10.l03.e10", "type": "dialogue", "itemIds": ["item.trabajar", "item.fin_de_semana", "item.no", "item.nunca", "item.y_tu", "item.a_veces", "item.trabajo", "item.en", "item.un", "item.restaurante", "item.cafe", "item.por_favor"], "targetItemIds": ["item.fin_de_semana", "item.a_veces"], "lines": [{ "speaker": "a", "text": "¿Trabajas el fin de semana?", "translation": "Hafta sonu çalışıyor musun?" }, { "speaker": "b", "text": "No, nunca. ¿Y tú?", "translation": "Hayır, hiç. Ya sen?" }], "choices": ["A veces. Trabajo en un restaurante.", "A veces. Trabajas en un restaurante.", "Un café, por favor."], "answerIndex": 0, "note": "Kendinden söz ederken fiil -o ile biter: trabajo." },
+        { "id": "tr-es.u10.l03.e11", "type": "wordBank", "itemIds": ["item.un", "item.te", "item.y", "item.dos", "item.cafe", "item.por_favor"], "targetItemIds": ["item.te", "item.cafe"], "direction": "toTarget", "prompt": "Bir çay ve iki kahve, lütfen.", "answer": "Un té y dos cafés, por favor.", "distractors": ["una", "café", "tres"] },
+        { "id": "tr-es.u10.l03.e12", "type": "typeAnswer", "itemIds": ["item.fin_de_semana"], "targetItemIds": ["item.fin_de_semana"], "direction": "toTarget", "prompt": "hafta sonu", "answers": ["el fin de semana", "un fin de semana"], "feedback": [{ "answer": "la fin de semana", "note": "fin erildir: el fin de semana." }] },
+        { "id": "tr-es.u10.l03.e13", "type": "typeAnswer", "itemIds": ["item.siempre", "item.hablar", "item.espanyol"], "targetItemIds": ["item.siempre"], "direction": "toTarget", "prompt": "Hep İspanyolca konuşuruz.", "answers": ["Siempre hablamos español.", "Hablamos siempre español.", "Hablamos español siempre.", "Nosotros siempre hablamos español.", "Siempre hablamos en español."], "feedback": [{ "answer": "Siempre hablan español.", "note": "hablan = konuşurlar; biz: hablamos." }] },
+        { "id": "tr-es.u10.l03.e14", "type": "typeAnswer", "itemIds": ["item.nunca", "item.bailar"], "targetItemIds": ["item.nunca"], "direction": "toTarget", "prompt": "Hiç dans etmem.", "answers": ["Nunca bailo.", "No bailo nunca.", "Yo nunca bailo.", "Yo no bailo nunca."], "feedback": [{ "answer": "No nunca bailo.", "note": "Ya Nunca bailo ya da No bailo nunca denir." }, { "answer": "Nunca no bailo.", "note": "nunca fiilden önceyse no gerekmez: Nunca bailo." }, { "answer": "Bailo nunca.", "note": "nunca fiilden sonraysa başa no gelir: No bailo nunca." }] },
+        { "id": "tr-es.u10.l03.e15", "type": "typeAnswer", "itemIds": ["item.a_veces"], "targetItemIds": ["item.a_veces"], "direction": "toSource", "prompt": "a veces", "answers": ["bazen", "ara sıra", "arada sırada"] }
+      ]
+    },
+    {
+      "id": "tr-es.u10.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.llamar", "item.esperar", "item.ayudar", "item.descansar", "item.parque", "item.piscina"],
+      "exercises": [
+        { "id": "tr-es.u10.l04.e01", "type": "selectMeaning", "itemIds": ["item.esperar"], "targetItemIds": ["item.esperar"], "direction": "toSource", "prompt": "esperar", "choices": ["yardım etmek", "beklemek", "varmak"], "answerIndex": 1 },
+        { "id": "tr-es.u10.l04.e02", "type": "selectMeaning", "itemIds": ["item.descansar"], "targetItemIds": ["item.descansar"], "direction": "toSource", "prompt": "descansar", "choices": ["çalışmak", "seyahat etmek", "dinlenmek"], "answerIndex": 2 },
+        { "id": "tr-es.u10.l04.e03", "type": "selectMeaning", "itemIds": ["item.ayudar"], "targetItemIds": ["item.ayudar"], "direction": "toTarget", "prompt": "yardım etmek", "choices": ["ayudar", "llamar", "esperar"], "answerIndex": 0 },
+        { "id": "tr-es.u10.l04.e04", "type": "matchPairs", "itemIds": ["item.llamar", "item.esperar", "item.ayudar", "item.parque", "item.piscina"], "targetItemIds": ["item.llamar", "item.esperar", "item.ayudar", "item.parque", "item.piscina"], "pairs": [
+          { "itemId": "item.llamar", "target": "llamar", "source": "aramak (telefonla)" },
+          { "itemId": "item.esperar", "target": "esperar", "source": "beklemek" },
+          { "itemId": "item.ayudar", "target": "ayudar", "source": "yardım etmek" },
+          { "itemId": "item.parque", "target": "el parque", "source": "park" },
+          { "itemId": "item.piscina", "target": "la piscina", "source": "havuz" }
+        ] },
+        { "id": "tr-es.u10.l04.e05", "type": "fillBlank", "itemIds": ["item.hoy", "item.descansar", "item.en_casa"], "targetItemIds": ["item.descansar"], "sentence": "Hoy ___ en casa.", "translation": "Bugün evde dinleniyoruz.", "choices": ["descansan", "descansamos", "descansáis"], "answers": ["descansamos"], "feedback": [{ "answer": "descansan", "note": "descansan = dinleniyorlar; biz: descansamos." }, { "answer": "descansáis", "note": "descansáis vosotros içindir; biz: descansamos." }] },
+        { "id": "tr-es.u10.l04.e06", "type": "fillBlank", "itemIds": ["item.llamar", "item.mi", "item.madre"], "targetItemIds": ["item.llamar"], "sentence": "Llamo ___ mi madre.", "translation": "Annemi arıyorum.", "choices": ["a", "en", "de"], "answers": ["a"], "feedback": [{ "answer": "en", "note": "en = -de; kişiden önce a gelir: a mi madre." }, { "answer": "de", "note": "de = -den, -nın; kişiden önce a gelir: a mi madre." }] },
+        { "id": "tr-es.u10.l04.e07", "type": "wordBank", "itemIds": ["item.ayudar", "item.su", "item.madre"], "targetItemIds": ["item.ayudar"], "direction": "toTarget", "prompt": "Ana annesine yardım ediyor.", "answer": "Ana ayuda a su madre.", "distractors": ["ayudo", "en", "tu"], "feedback": [{ "answer": "Ana ayuda su madre.", "note": "Kişiden önce a gelir: a su madre." }] },
+        { "id": "tr-es.u10.l04.e08", "type": "wordBank", "itemIds": ["item.esperar", "item.autobus"], "targetItemIds": ["item.esperar"], "direction": "toTarget", "prompt": "Otobüsü bekliyoruz.", "answer": "Esperamos el autobús.", "distractors": ["esperan", "a", "autobuses"], "feedback": [{ "answer": "Esperamos a el autobús.", "note": "a yalnızca kişilerden önce gelir: Esperamos el autobús." }] },
+        { "id": "tr-es.u10.l04.e09", "type": "listenTap", "itemIds": ["item.ninyo", "item.estar", "item.en", "item.piscina", "item.no", "item.parque"], "targetItemIds": ["item.piscina", "item.parque"], "answer": "Los niños están en la piscina, no en el parque.", "distractors": ["son", "niño", "un"], "slowAudio": true },
+        { "id": "tr-es.u10.l04.e10", "type": "speak", "itemIds": ["item.ninyo", "item.estar", "item.en", "item.piscina", "item.no", "item.parque"], "targetItemIds": ["item.piscina", "item.parque"], "text": "Los niños están en la piscina, no en el parque.", "translation": "Çocuklar havuzda, parkta değil." },
+        { "id": "tr-es.u10.l04.e11", "type": "typeAnswer", "itemIds": ["item.descansar", "item.en", "item.parque"], "targetItemIds": ["item.descansar", "item.parque"], "direction": "toTarget", "prompt": "Parkta dinleniyorum.", "answers": ["Descanso en el parque.", "Yo descanso en el parque.", "Descanso en un parque."], "feedback": [{ "answer": "Descansa en el parque.", "note": "ben (yo) için fiil -o ile biter: Descanso." }, { "answer": "Descanso en parque.", "note": "İsim artikelsiz kullanılmaz: en el parque." }] },
+        { "id": "tr-es.u10.l04.e12", "type": "typeAnswer", "itemIds": ["item.esperar", "item.tren"], "targetItemIds": ["item.esperar"], "direction": "toTarget", "prompt": "Treni bekliyor musun?", "answers": ["¿Esperas el tren?", "¿Tú esperas el tren?"], "feedback": [{ "answer": "¿Espera el tren?", "note": "espera = bekliyor; sen: esperas." }, { "answer": "¿Esperas a el tren?", "note": "a yalnızca kişilerden önce gelir: ¿Esperas el tren?" }] },
+        { "id": "tr-es.u10.l04.e13", "type": "typeAnswer", "itemIds": ["item.piscina"], "targetItemIds": ["item.piscina"], "direction": "toTarget", "prompt": "havuz", "answers": ["la piscina", "una piscina"], "feedback": [{ "answer": "el piscina", "note": "piscina dişildir: la piscina." }, { "answer": "piscina", "note": "İsim artikelsiz kullanılmaz: la piscina." }] },
+        { "id": "tr-es.u10.l04.e14", "type": "typeAnswer", "itemIds": ["item.siempre", "item.ayudar", "item.tu_poss", "item.amigo"], "targetItemIds": ["item.ayudar"], "direction": "toSource", "prompt": "Siempre ayudas a tus amigos.", "answers": ["Arkadaşlarına her zaman yardım ediyorsun.", "Her zaman arkadaşlarına yardım ediyorsun.", "Arkadaşlarına hep yardım ediyorsun.", "Hep arkadaşlarına yardım ediyorsun.", "Arkadaşlarına her zaman yardım edersin.", "Her zaman arkadaşlarına yardım edersin.", "Arkadaşlarına hep yardım edersin.", "Hep arkadaşlarına yardım edersin."] }
+      ]
+    },
+    {
+      "id": "tr-es.u10.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u10.l05.e01", "type": "matchPairs", "itemIds": ["item.hablar", "item.estudiar", "item.escuchar", "item.mirar", "item.cocinar"], "targetItemIds": ["item.hablar", "item.estudiar", "item.escuchar", "item.mirar", "item.cocinar"], "pairs": [
+          { "itemId": "item.hablar", "target": "hablar", "source": "konuşmak" },
+          { "itemId": "item.estudiar", "target": "estudiar", "source": "ders çalışmak" },
+          { "itemId": "item.escuchar", "target": "escuchar", "source": "dinlemek" },
+          { "itemId": "item.mirar", "target": "mirar", "source": "bakmak" },
+          { "itemId": "item.cocinar", "target": "cocinar", "source": "yemek pişirmek" }
+        ] },
+        { "id": "tr-es.u10.l05.e02", "type": "matchPairs", "itemIds": ["item.comprar", "item.llegar", "item.cantar", "item.esperar", "item.bailar"], "targetItemIds": ["item.comprar", "item.llegar", "item.cantar", "item.esperar", "item.bailar"], "pairs": [
+          { "itemId": "item.comprar", "target": "comprar", "source": "satın almak" },
+          { "itemId": "item.llegar", "target": "llegar", "source": "varmak" },
+          { "itemId": "item.cantar", "target": "cantar", "source": "şarkı söylemek" },
+          { "itemId": "item.esperar", "target": "esperar", "source": "beklemek" },
+          { "itemId": "item.bailar", "target": "bailar", "source": "dans etmek" }
+        ] },
+        { "id": "tr-es.u10.l05.e03", "type": "matchPairs", "itemIds": ["item.siempre", "item.nunca", "item.a_veces", "item.cafe", "item.te"], "targetItemIds": ["item.siempre", "item.nunca", "item.a_veces", "item.cafe", "item.te"], "pairs": [
+          { "itemId": "item.siempre", "target": "siempre", "source": "her zaman" },
+          { "itemId": "item.nunca", "target": "nunca", "source": "asla" },
+          { "itemId": "item.a_veces", "target": "a veces", "source": "bazen" },
+          { "itemId": "item.cafe", "target": "el café", "source": "kahve" },
+          { "itemId": "item.te", "target": "el té", "source": "çay" }
+        ] },
+        { "id": "tr-es.u10.l05.e04", "type": "matchPairs", "itemIds": ["item.parque", "item.piscina", "item.cancion", "item.descansar", "item.llamar"], "targetItemIds": ["item.parque", "item.piscina", "item.cancion", "item.descansar", "item.llamar"], "pairs": [
+          { "itemId": "item.parque", "target": "el parque", "source": "park" },
+          { "itemId": "item.piscina", "target": "la piscina", "source": "havuz" },
+          { "itemId": "item.cancion", "target": "la canción", "source": "şarkı" },
+          { "itemId": "item.descansar", "target": "descansar", "source": "dinlenmek" },
+          { "itemId": "item.llamar", "target": "llamar", "source": "aramak (telefonla)" }
+        ] },
+        { "id": "tr-es.u10.l05.e05", "type": "fillBlank", "itemIds": ["item.mi", "item.padre", "item.trabajar", "item.en", "item.un", "item.hospital"], "targetItemIds": ["item.trabajar"], "sentence": "Mis padres ___ en un hospital.", "translation": "Annem babam bir hastanede çalışıyor.", "choices": ["trabaja", "trabajan", "trabajáis"], "answers": ["trabajan"], "feedback": [{ "answer": "trabaja", "note": "Mis padres çoğul: trabajan." }, { "answer": "trabajáis", "note": "trabajáis vosotros içindir; onlar: trabajan." }] },
+        { "id": "tr-es.u10.l05.e06", "type": "fillBlank", "itemIds": ["item.vosotros", "item.hablar", "item.espanyol"], "targetItemIds": ["item.hablar"], "sentence": "¿Vosotros ___ español?", "translation": "Siz İspanyolca konuşuyor musunuz?", "choices": ["hablan", "habláis", "hablamos"], "answers": ["habláis"], "feedback": [{ "answer": "hablan", "note": "hablan ellos ya da ustedes içindir; vosotros: habláis." }, { "answer": "hablamos", "note": "hablamos = konuşuyoruz; vosotros: habláis." }] },
+        { "id": "tr-es.u10.l05.e07", "type": "wordBank", "itemIds": ["item.mi", "item.hermano", "item.bailar", "item.y", "item.cantar"], "targetItemIds": ["item.bailar", "item.cantar"], "direction": "toTarget", "prompt": "Kız kardeşim dans ediyor ve şarkı söylüyor.", "answer": "Mi hermana baila y canta.", "distractors": ["bailo", "cantan", "mis"] },
+        { "id": "tr-es.u10.l05.e08", "type": "wordBank", "itemIds": ["item.fin_de_semana", "item.descansar", "item.en", "item.parque"], "targetItemIds": ["item.fin_de_semana", "item.descansar", "item.parque"], "direction": "toTarget", "prompt": "Hafta sonu parkta dinleniyoruz.", "answer": "El fin de semana descansamos en el parque.", "distractors": ["descansan", "la", "un"] },
+        { "id": "tr-es.u10.l05.e09", "type": "listenTap", "itemIds": ["item.necesitar", "item.una", "item.casa", "item.nuevo"], "targetItemIds": ["item.necesitar"], "answer": "Necesitamos una casa nueva.", "distractors": ["necesitan", "nuevo", "un"], "slowAudio": true },
+        { "id": "tr-es.u10.l05.e10", "type": "listenTap", "itemIds": ["item.a_veces", "item.viajar", "item.en", "item.autobus"], "targetItemIds": ["item.a_veces", "item.viajar"], "answer": "A veces viajo en autobús.", "distractors": ["viaja", "nunca", "el"], "slowAudio": true },
+        { "id": "tr-es.u10.l05.e11", "type": "dialogue", "itemIds": ["item.tomar", "item.un", "item.te", "item.por_favor", "item.y_tu", "item.yo", "item.cafe", "item.estar", "item.en"], "targetItemIds": ["item.tomar", "item.cafe"], "lines": [{ "speaker": "a", "text": "¿Qué tomas?", "translation": "Ne içersin?" }, { "speaker": "b", "text": "Un té, por favor. ¿Y tú?", "translation": "Bir çay, lütfen. Ya sen?" }], "choices": ["Yo tomo un café.", "Yo toma un café.", "Estoy en el café."], "answerIndex": 0, "note": "ben (yo) için fiil -o ile biter: tomo." },
+        { "id": "tr-es.u10.l05.e12", "type": "typeAnswer", "itemIds": ["item.escuchar", "item.musica"], "targetItemIds": ["item.escuchar", "item.musica"], "direction": "toTarget", "prompt": "Müzik dinliyorum.", "answers": ["Escucho música.", "Yo escucho música."], "feedback": [{ "answer": "Escucha música.", "note": "ben (yo) için fiil -o ile biter: Escucho." }] },
+        { "id": "tr-es.u10.l05.e13", "type": "typeAnswer", "itemIds": ["item.ayudar", "item.mi", "item.madre"], "targetItemIds": ["item.ayudar"], "direction": "toTarget", "prompt": "Anneme yardım ediyorum.", "answers": ["Ayudo a mi madre.", "Yo ayudo a mi madre.", "Ayudo a mamá.", "Ayudo a mi mamá."], "feedback": [{ "answer": "Ayudo mi madre.", "note": "Kişiden önce a gelir: a mi madre." }, { "answer": "Ayuda a mi madre.", "note": "ben (yo) için fiil -o ile biter: Ayudo." }] },
+        { "id": "tr-es.u10.l05.e14", "type": "typeAnswer", "itemIds": ["item.nunca", "item.cantar"], "targetItemIds": ["item.nunca", "item.cantar"], "direction": "toTarget", "prompt": "Hiç şarkı söylemem.", "answers": ["Nunca canto.", "No canto nunca.", "Yo nunca canto.", "Yo no canto nunca."], "feedback": [{ "answer": "No nunca canto.", "note": "Ya Nunca canto ya da No canto nunca denir." }] },
+        { "id": "tr-es.u10.l05.e15", "type": "typeAnswer", "itemIds": ["item.comprar", "item.unos", "item.regalo"], "targetItemIds": ["item.comprar"], "direction": "toSource", "prompt": "Compramos unos regalos.", "answers": ["Birkaç hediye alıyoruz.", "Birkaç hediye satın alıyoruz.", "Hediye alıyoruz.", "Hediyeler alıyoruz.", "Bazı hediyeler alıyoruz."] }
+      ]
+    },
+    {
+      "id": "tr-es.u10.l06",
+      "order": 6,
+      "kind": "sectionReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u10.l06.e01", "type": "matchPairs", "itemIds": ["item.lapiz", "item.arbol", "item.autobus", "item.pais", "item.gente"], "targetItemIds": ["item.lapiz", "item.arbol", "item.autobus", "item.pais", "item.gente"], "pairs": [
+          { "itemId": "item.lapiz", "target": "el lápiz", "source": "kurşun kalem" },
+          { "itemId": "item.arbol", "target": "el árbol", "source": "ağaç" },
+          { "itemId": "item.autobus", "target": "el autobús", "source": "otobüs" },
+          { "itemId": "item.pais", "target": "el país", "source": "ülke" },
+          { "itemId": "item.gente", "target": "la gente", "source": "insanlar" }
+        ] },
+        { "id": "tr-es.u10.l06.e02", "type": "matchPairs", "itemIds": ["item.azul", "item.largo", "item.barato", "item.camisa", "item.importante"], "targetItemIds": ["item.azul", "item.largo", "item.barato", "item.camisa", "item.importante"], "pairs": [
+          { "itemId": "item.azul", "target": "azul", "source": "mavi" },
+          { "itemId": "item.largo", "target": "largo", "source": "uzun" },
+          { "itemId": "item.barato", "target": "barato", "source": "ucuz" },
+          { "itemId": "item.camisa", "target": "la camisa", "source": "gömlek" },
+          { "itemId": "item.importante", "target": "importante", "source": "önemli" }
+        ] },
+        { "id": "tr-es.u10.l06.e03", "type": "matchPairs", "itemIds": ["item.abogado", "item.empresa", "item.companyero", "item.simpatico", "item.perezoso"], "targetItemIds": ["item.abogado", "item.empresa", "item.companyero", "item.simpatico", "item.perezoso"], "pairs": [
+          { "itemId": "item.abogado", "target": "el abogado", "source": "avukat" },
+          { "itemId": "item.empresa", "target": "la empresa", "source": "şirket" },
+          { "itemId": "item.companyero", "target": "el compañero", "source": "iş arkadaşı" },
+          { "itemId": "item.simpatico", "target": "simpático", "source": "cana yakın" },
+          { "itemId": "item.perezoso", "target": "perezoso", "source": "tembel" }
+        ] },
+        { "id": "tr-es.u10.l06.e04", "type": "matchPairs", "itemIds": ["item.donde_q", "item.cocina", "item.cerrado", "item.lejos", "item.enfermo"], "targetItemIds": ["item.donde_q", "item.cocina", "item.cerrado", "item.lejos", "item.enfermo"], "pairs": [
+          { "itemId": "item.donde_q", "target": "¿dónde?", "source": "nerede?" },
+          { "itemId": "item.cocina", "target": "la cocina", "source": "mutfak" },
+          { "itemId": "item.cerrado", "target": "cerrado", "source": "kapalı" },
+          { "itemId": "item.lejos", "target": "lejos", "source": "uzak" },
+          { "itemId": "item.enfermo", "target": "enfermo", "source": "hasta" }
+        ] },
+        { "id": "tr-es.u10.l06.e05", "type": "matchPairs", "itemIds": ["item.abuelo", "item.cumpleanyos", "item.soltero", "item.trece", "item.treinta"], "targetItemIds": ["item.abuelo", "item.cumpleanyos", "item.soltero", "item.trece", "item.treinta"], "pairs": [
+          { "itemId": "item.abuelo", "target": "el abuelo", "source": "dede" },
+          { "itemId": "item.cumpleanyos", "target": "el cumpleaños", "source": "doğum günü" },
+          { "itemId": "item.soltero", "target": "soltero", "source": "bekâr" },
+          { "itemId": "item.trece", "target": "trece", "source": "on üç" },
+          { "itemId": "item.treinta", "target": "treinta", "source": "otuz" }
+        ] },
+        { "id": "tr-es.u10.l06.e06", "type": "fillBlank", "itemIds": ["item.coche", "item.rojo", "item.ser", "item.caro"], "targetItemIds": ["item.rojo", "item.caro"], "sentence": "Los coches ___ son caros.", "translation": "Kırmızı arabalar pahalı.", "choices": ["rojo", "rojos", "rojas"], "answers": ["rojos"], "feedback": [{ "answer": "rojo", "note": "coches çoğul: rojos." }, { "answer": "rojas", "note": "coche erildir: rojos." }] },
+        { "id": "tr-es.u10.l06.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.enfermero", "item.y", "item.ahora", "item.estar", "item.en", "item.hospital"], "targetItemIds": ["item.estar", "item.hospital"], "sentence": "Lucía es enfermera y ahora ___ en el hospital.", "translation": "Lucía hemşire ve şimdi hastanede.", "choices": ["es", "está", "tiene"], "answers": ["está"], "feedback": [{ "answer": "es", "note": "Yer için ser değil estar kullanılır: está en el hospital." }, { "answer": "tiene", "note": "tiene = sahip; yer için: está." }] },
+        { "id": "tr-es.u10.l06.e08", "type": "wordBank", "itemIds": ["item.una", "item.pareja", "item.joven", "item.comprar", "item.un", "item.piso", "item.pequenyo"], "targetItemIds": ["item.pareja", "item.comprar", "item.piso"], "direction": "toTarget", "prompt": "Genç bir çift küçük bir daire alıyor.", "answer": "Una pareja joven compra un piso pequeño.", "distractors": ["compran", "pequeña", "jóvenes"] },
+        { "id": "tr-es.u10.l06.e09", "type": "wordBank", "itemIds": ["item.mi", "item.vecino", "item.tener", "item.tres", "item.gato"], "targetItemIds": ["item.vecino", "item.tener", "item.gato"], "direction": "toTarget", "prompt": "Komşularımın üç kedisi var.", "answer": "Mis vecinos tienen tres gatos.", "distractors": ["mi", "gato", "tiene"] },
+        { "id": "tr-es.u10.l06.e10", "type": "listenTap", "itemIds": ["item.mucho", "item.estudiante", "item.trabajar", "item.fin_de_semana"], "targetItemIds": ["item.mucho", "item.estudiante", "item.trabajar"], "answer": "Muchos estudiantes trabajan el fin de semana.", "distractors": ["mucho", "estudiante", "trabaja"], "slowAudio": true },
+        { "id": "tr-es.u10.l06.e11", "type": "listenTap", "itemIds": ["item.hoy", "item.estar", "item.cansado", "item.pero", "item.contento"], "targetItemIds": ["item.hoy", "item.cansado", "item.contento"], "answer": "Hoy estamos cansados, pero contentos.", "distractors": ["somos", "cansadas", "ahora"], "slowAudio": true },
+        { "id": "tr-es.u10.l06.e12", "type": "typeAnswer", "itemIds": ["item.tener", "item.veinte", "item.anyo"], "targetItemIds": ["item.tener", "item.veinte"], "direction": "toTarget", "prompt": "Yirmi yaşındayım.", "answers": ["Tengo veinte años.", "Yo tengo veinte años.", "Tengo 20 años."], "feedback": [{ "answer": "Soy veinte años.", "note": "Yaş için tener kullanılır: Tengo veinte años." }] },
+        { "id": "tr-es.u10.l06.e13", "type": "typeAnswer", "itemIds": ["item.casa", "item.ser", "item.blanco"], "targetItemIds": ["item.blanco"], "direction": "toTarget", "prompt": "Evler beyaz.", "answers": ["Las casas son blancas."], "feedback": [{ "answer": "Las casas son blancos.", "note": "casa dişildir: blancas." }, { "answer": "La casas son blancas.", "note": "Artikel de çoğul olur: las casas." }, { "answer": "Las casas están blancas.", "note": "Renk bir özelliktir: ser kullanılır." }] },
+        { "id": "tr-es.u10.l06.e14", "type": "typeAnswer", "itemIds": ["item.ser", "item.ingeniero"], "targetItemIds": ["item.ingeniero"], "direction": "toTarget", "prompt": "Mühendisim.", "answers": ["Soy ingeniero.", "Soy ingeniera.", "Yo soy ingeniero.", "Yo soy ingeniera."], "feedback": [{ "answer": "Soy un ingeniero.", "note": "Meslek söylerken un / una kullanılmaz: Soy ingeniero." }, { "answer": "Soy una ingeniera.", "note": "Meslek söylerken un / una kullanılmaz: Soy ingeniera." }, { "answer": "Estoy ingeniero.", "note": "Meslek için ser kullanılır: Soy ingeniero." }] },
+        { "id": "tr-es.u10.l06.e15", "type": "typeAnswer", "itemIds": ["item.nunca", "item.descansar"], "targetItemIds": ["item.descansar"], "direction": "toSource", "prompt": "Nunca descansas.", "answers": ["Hiç dinlenmiyorsun.", "Hiç dinlenmezsin.", "Asla dinlenmezsin.", "Asla dinlenmiyorsun.", "Sen hiç dinlenmiyorsun."] }
+      ]
+    }
+  ]
+}
