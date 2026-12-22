@@ -102,6 +102,7 @@ phone (the LG V30 runs Android 9).
 | 2026-12-20 | 1.1.0 (3) built: Section 1 (units 1–4); listing updated | Ready for upload (owner) |
 | 2026-12-20 | 1.1.0 (3) on Closed testing - Alpha (AAB uploaded by the owner), tr-TR release notes added | In review |
 | 2026-12-20 | tr-TR full description "Şu an uygulamada" updated | Saved, not yet sent: sending it while 1.1.0 is in review would restart that review |
+| 2026-12-22 | 1.2.0 (4) built: section 2 (units 5–10), three reference sheets; `store/listing.md` updated | Ready for upload (owner), after the 1.1.0 review ends |
 
 Rules learned from the reference app's reviews (kept in `store/listing.md`,
 the app name is checked by `npx tsx store/check-listing.ts`):

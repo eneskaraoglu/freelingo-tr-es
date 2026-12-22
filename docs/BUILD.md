@@ -50,6 +50,11 @@ that runs prebuild (e.g. PowerShell: `$env:ANDROID_HOME =
 3. `cd android` then `gradlew.bat bundleRelease` (first build 10–20
    minutes, later ones faster).
 
+   If Gradle stops at `settings.gradle` with "Process 'command 'cmd''
+   finished with non-zero exit value 1", `cmd` cannot find Node because the
+   `PATH` is too long. Set a short one for that shell only:
+   `$env:Path = "C:\Program Files\nodejs;$env:JAVA_HOME\bin;C:\Windows\System32;C:\Windows;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Program Files\Git\cmd"`.
+
    **Windows long paths:** the native (C++) build creates file paths
    longer than 260 characters. It needs (a) Windows long paths on
    (`HKLM\SYSTEM\CurrentControlSet\Control\FileSystem\LongPathsEnabled` = 1,
