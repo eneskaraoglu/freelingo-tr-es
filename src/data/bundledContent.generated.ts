@@ -6,6 +6,7 @@ import unitU01 from '../../content/tr-es/units/u01.json';
 import unitU02 from '../../content/tr-es/units/u02.json';
 import unitU03 from '../../content/tr-es/units/u03.json';
 import unitU04 from '../../content/tr-es/units/u04.json';
+import sheetPronunciation from '../../content/tr-es/sheets/pronunciation.json';
 
 export const bundledUnits = {
   'u01.json': unitU01,
@@ -13,5 +14,7 @@ export const bundledUnits = {
   'u03.json': unitU03,
   'u04.json': unitU04,
 };
-export const bundledSheets: Record<string, unknown> = {};
+export const bundledSheets: Record<string, unknown> = {
+  'pronunciation.json': sheetPronunciation,
+};
 export const bundledFiles = { course, items, units: bundledUnits, sheets: bundledSheets };

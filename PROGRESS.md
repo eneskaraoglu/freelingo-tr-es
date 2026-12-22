@@ -63,7 +63,7 @@ Phase 1 – language-pair abstraction.
 - [x] Before unit 2: verb, plural and adjective forms count as course words and hints (curriculum §8.1)
 - [x] `draft-lessons` for Spanish nouns (§8.3): not needed, units are written fully by hand (2026-12-22)
 - [ ] Before unit 7: `grammar.feminine` for nouns (§8.2)
-- [ ] Reference sheet: pronunciation and stress
+- [x] Reference sheet: pronunciation and stress
 - [ ] Reference sheet: articles and gender (after unit 5)
 - [ ] Reference sheet: ser or estar (after unit 8)
 - [ ] Reference sheet: regular verbs (after unit 11)
@@ -105,3 +105,5 @@ Phase 1 – language-pair abstraction.
 - 2026-12-20 – Unit 4 and section 1 review – `u04` "El y la": el/la/un/una, gender clues (-o/-a, -ción/-sión/-dad, -or), exceptions (el día, el problema, el mapa, el idioma; la mano, la foto, la moto, la radio), Spain-only words with Latin American notes (ordenador, móvil, coche), esto/eso, aquí/allí; fillBlank un/una/uno, feedback for wrong articles, bare nouns and la computadora / un carro. `l06` is the Section 1 review over units 1–4. Section 1 is complete: 4 units, 21 lessons, 116 items (as planned in the curriculum).
 - 2026-12-20 – Release 1.1.0 (versionCode 3) – Section 1 (units 1–4, 21 lessons, 116 items) for Google Play: store listing "Şu an uygulamada / In the app today" and a fill-in-the-blank bullet updated (`check-listing` ok); prebuild and `bundleRelease assembleRelease` (Gradle needed Node on the PowerShell PATH for autolinking); AAB and APK signed with the upload key (SHA-256 03:FD:…:43:C9, same as 1.0.1); `release/freelingo-tr-es-1.1.0-3.aab` and `.apk`; `content:release` recorded. Upgrade test on the emulator: 1.0.1 installed, onboarding and lesson 1 played, 1.1.0 installed over it with `adb install -r`: lesson 1 still completed, 6/28 words kept, lesson 2 current and playable. Not yet uploaded (owner). Not tested on the LG V30 (it may hold the Play build, signed by Google, so the upload-key APK would need an uninstall).
 - 2026-12-20 – Play Console – owner uploaded the 1.1.0 (3) AAB to Closed testing - Alpha and sent it; through Claude in Chrome: tr-TR release notes added (the review kept running), tr-TR full description "Şu an uygulamada" updated from `store/listing.md` and saved but not sent, because sending it would restart the 1.1.0 review. To do after the review: Publishing overview → "Submit 1 change for review". The listing has no en-US translation yet.
+- 2026-12-22 – Section 2 planned – owner approved units 5–10 with the section 2 review, three reference sheets and release 1.2.0; the numbers 11–16, 20 and 30 move from unit 12 to unit 9 so that ages can be said there (curriculum §10.5).
+- 2026-12-22 – Reference sheet "Telaffuz ve vurgu" – the first sheet of the course (`sheets/pronunciation.json`): letters read differently from Turkish, c/z, j, r/rr, stress and the written accent, 32 rows with a meaning drill; the example word is the first column because the 🔊 button reads that one.

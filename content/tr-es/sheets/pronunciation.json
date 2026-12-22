@@ -1,0 +1,83 @@
+{
+  "id": "tr-es.sheet.pronunciation",
+  "order": 1,
+  "title": "Telaffuz ve vurgu",
+  "intro": "İspanyolca büyük ölçüde yazıldığı gibi okunur; ünlüler (a, e, i, o, u) Türkçedeki gibidir. Bu sayfada Türkçeden farklı okunan harfler, vurgu kuralı ve yazılı aksan (´) var.\n\n- **Okunuşu** satırı Türkçe harflerle yaklaşık söyleyiştir; doğrusunu 🔊 ile dinle.\n- **θ**, İspanya'da z ve ce, ci için kullanılan sestir: İngilizce *think* kelimesindeki gibi, dil ucu dişlerin arasında.\n- Vurgulu hece **BÜYÜK** harfle yazılmıştır.",
+  "columns": ["Örnek", "Kural", "Okunuşu", "Anlamı"],
+  "groups": [
+    {
+      "title": "Türkçeden farklı okunan harfler",
+      "rows": [
+        { "cells": ["hola", "h hiç okunmaz", "ola", "merhaba"], "itemId": "item.hola" },
+        { "cells": ["queso", "que, qui = ke, ki (u okunmaz)", "keso", "peynir"], "itemId": "item.queso" },
+        { "cells": ["guitarra", "gue, gui = ge, gi (u okunmaz)", "gitarra", "gitar"], "itemId": "item.guitarra" },
+        { "cells": ["calle", "ll = y", "kaye", "sokak"], "itemId": "item.calle" },
+        { "cells": ["y", "tek başına y = i", "i", "ve"], "itemId": "item.y" },
+        { "cells": ["niño", "ñ = ny", "ninyo", "erkek çocuk"], "itemId": "item.ninyo" },
+        { "cells": ["ocho", "ch = ç", "oço", "sekiz"], "itemId": "item.ocho" },
+        { "cells": ["nueve", "v = b", "nuebe", "dokuz"], "itemId": "item.nueve" }
+      ]
+    },
+    {
+      "title": "c ve z",
+      "note": "Latin Amerika'da ve Endülüs'ün bir bölümünde θ yerine s söylenir (*seseo*). İkisi de doğrudur; bu kurs İspanya söyleyişini kullanır.",
+      "rows": [
+        { "cells": ["cuatro", "c + a, o, u ya da ünsüz = k", "kuatro", "dört"], "itemId": "item.cuatro" },
+        { "cells": ["cero", "ce, ci = θe, θi", "θero", "sıfır"], "itemId": "item.cero" },
+        { "cells": ["cinco", "ilk c = θ, ikinci c = k", "θinko", "beş"], "itemId": "item.cinco" },
+        { "cells": ["zumo", "z = θ", "θumo", "meyve suyu"], "itemId": "item.zumo" },
+        { "cells": ["diez", "sondaki z de θ", "dieθ", "on"], "itemId": "item.diez" }
+      ]
+    },
+    {
+      "title": "j, ge, gi: sert h",
+      "note": "Türkçedeki j değildir; gırtlaktan gelen sert bir h sesidir.",
+      "rows": [
+        { "cells": ["ajo", "j = sert h", "aho", "sarımsak"], "itemId": "item.ajo" },
+        { "cells": ["hijo", "h okunmaz, j okunur", "iho", "oğul"], "itemId": "item.hijo" },
+        { "cells": ["gente", "ge, gi = sert he, hi", "hente", "insanlar"] }
+      ]
+    },
+    {
+      "title": "r ve rr",
+      "rows": [
+        { "cells": ["pero", "iki ünlü arasında tek r: dil ucu bir kez vurur", "pero", "ama"], "itemId": "item.pero" },
+        { "cells": ["perro", "rr: dil ucu titrer", "perro (uzun, titrek r)", "köpek"], "itemId": "item.perro" },
+        { "cells": ["radio", "kelime başındaki r de titrer", "rradio", "radyo"], "itemId": "item.radio" }
+      ]
+    },
+    {
+      "title": "Vurgu nerede?",
+      "note": "Ünlüyle, **-n** ya da **-s** ile biten kelimede vurgu **sondan bir önceki** hecededir. Başka bir ünsüzle bitende **son** hecededir.",
+      "rows": [
+        { "cells": ["casa", "ünlüyle bitiyor: sondan bir önceki hece", "KA-sa", "ev"], "itemId": "item.casa" },
+        { "cells": ["joven", "-n ile bitiyor: sondan bir önceki hece", "HO-ben", "genç"] },
+        { "cells": ["español", "-l ile bitiyor: son hece", "es-pan-YOL", "İspanyol"], "itemId": "item.espanyol" },
+        { "cells": ["ciudad", "-d ile bitiyor: son hece", "θiu-DAD", "şehir"], "itemId": "item.ciudad" },
+        { "cells": ["ordenador", "-r ile bitiyor: son hece", "or-de-na-DOR", "bilgisayar"], "itemId": "item.ordenador" }
+      ]
+    },
+    {
+      "title": "Yazılı aksan (´)",
+      "note": "Kelime yukarıdaki kurala uymuyorsa vurgulu ünlünün üstüne aksan konur. Yani aksan gördüğün hece vurguludur.",
+      "rows": [
+        { "cells": ["teléfono", "vurgu sondan üçüncü hecede", "te-LE-fo-no", "telefon"], "itemId": "item.telefono" },
+        { "cells": ["móvil", "-l ile bitiyor ama vurgu başta", "MO-bil", "cep telefonu"], "itemId": "item.movil" },
+        { "cells": ["estación", "-n ile bitiyor ama vurgu sonda", "es-ta-θYON", "istasyon"], "itemId": "item.estacion" },
+        { "cells": ["adiós", "-s ile bitiyor ama vurgu sonda", "a-DYOS", "hoşça kal"], "itemId": "item.adios" },
+        { "cells": ["día", "í ile a ayrı hecelerdir", "DI-a", "gün"], "itemId": "item.dia" }
+      ]
+    },
+    {
+      "title": "Aksan anlamı değiştirir",
+      "note": "Bu kelimelerin aksanlısı da aksansızı da aynı okunur; farkı yalnızca yazıda görürsün.",
+      "rows": [
+        { "cells": ["tú", "aksansız tu = senin", "tu", "sen"], "itemId": "item.tu" },
+        { "cells": ["él", "aksansız el = artikel (el libro)", "el", "o (erkek)"], "itemId": "item.el" },
+        { "cells": ["sí", "aksansız si = eğer", "si", "evet"], "itemId": "item.si" }
+      ]
+    }
+  ],
+  "drill": { "kinds": [{ "type": "meaning", "promptColumn": 0, "answerColumn": 3 }] },
+  "relatedUnitIds": ["tr-es.u03"]
+}

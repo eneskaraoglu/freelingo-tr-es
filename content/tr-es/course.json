@@ -3,7 +3,7 @@
   "fromLang": "tr",
   "toLang": "es",
   "title": "İspanyolca",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "sections": [
     {
       "id": "tr-es.s1",
@@ -12,5 +12,6 @@
       "title": "Başlangıç",
       "unitFiles": ["u01.json", "u02.json", "u03.json", "u04.json"]
     }
-  ]
+  ],
+  "sheetFiles": ["pronunciation.json"]
 }
