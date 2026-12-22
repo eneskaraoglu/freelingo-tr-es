@@ -1,0 +1,82 @@
+{
+  "id": "tr-es.sheet.articles-gender",
+  "order": 2,
+  "title": "Artikeller ve cinsiyet",
+  "intro": "Her İspanyolca isim ya eril ya dişildir. Cinsiyeti önündeki artikel gösterir.\n\n- **Belirli** (hangisi olduğu belli): **el, la**; çoğulda **los, las**\n- **Belirsiz** (bir, birkaç): **un, una**; çoğulda **unos, unas**\n\n*el libro* = (o bildiğimiz) kitap, *un libro* = bir kitap. Türkçede artikel yoktur; bu yüzden her ismi artikeliyle birlikte öğren.",
+  "columns": ["Kelime", "Artikel", "İsim", "Neden?", "Anlamı"],
+  "groups": [
+    {
+      "title": "Genel kural: -o eril, -a dişil",
+      "rows": [
+        { "cells": ["el libro", "el / un", "libro", "-o: eril", "kitap"], "itemId": "item.libro" },
+        { "cells": ["el cuaderno", "el / un", "cuaderno", "-o: eril", "defter"], "itemId": "item.cuaderno" },
+        { "cells": ["la mesa", "la / una", "mesa", "-a: dişil", "masa"], "itemId": "item.mesa" },
+        { "cells": ["la puerta", "la / una", "puerta", "-a: dişil", "kapı"], "itemId": "item.puerta" }
+      ]
+    },
+    {
+      "title": "Sondaki ek ipucu verir",
+      "note": "**-ción, -sión, -dad** dişil; **-or** çoğunlukla erildir (*la flor* istisnadır).",
+      "rows": [
+        { "cells": ["la estación", "la / una", "estación", "-ción: dişil", "istasyon"], "itemId": "item.estacion" },
+        { "cells": ["la televisión", "la / una", "televisión", "-sión: dişil", "televizyon"], "itemId": "item.television" },
+        { "cells": ["la ciudad", "la / una", "ciudad", "-dad: dişil", "şehir"], "itemId": "item.ciudad" },
+        { "cells": ["el ordenador", "el / un", "ordenador", "-or: çoğunlukla eril", "bilgisayar"], "itemId": "item.ordenador" },
+        { "cells": ["la flor", "la / una", "flor", "-or ile bitse de dişil", "çiçek"], "itemId": "item.flor" }
+      ]
+    },
+    {
+      "title": "-a ile biter ama eril",
+      "rows": [
+        { "cells": ["el día", "el / un", "día", "istisna", "gün"], "itemId": "item.dia" },
+        { "cells": ["el problema", "el / un", "problema", "Yunancadan gelen -ma: eril", "sorun"], "itemId": "item.problema" },
+        { "cells": ["el mapa", "el / un", "mapa", "istisna", "harita"], "itemId": "item.mapa" },
+        { "cells": ["el idioma", "el / un", "idioma", "Yunancadan gelen -ma: eril", "dil"], "itemId": "item.idioma" }
+      ]
+    },
+    {
+      "title": "-o ile biter ama dişil",
+      "rows": [
+        { "cells": ["la mano", "la / una", "mano", "istisna", "el (vücut)"], "itemId": "item.mano" },
+        { "cells": ["la foto", "la / una", "foto", "la fotografía'nın kısası", "fotoğraf"], "itemId": "item.foto" },
+        { "cells": ["la moto", "la / una", "moto", "la motocicleta'nın kısası", "motosiklet"], "itemId": "item.moto" },
+        { "cells": ["la radio", "la / una", "radio", "istisna", "radyo"], "itemId": "item.radio" }
+      ]
+    },
+    {
+      "title": "Kural yok: artikeliyle ezberle",
+      "rows": [
+        { "cells": ["el coche", "el / un", "coche", "-e ile bitenlerde kural yok", "araba"], "itemId": "item.coche" },
+        { "cells": ["la calle", "la / una", "calle", "-e ile bitenlerde kural yok", "sokak"], "itemId": "item.calle" },
+        { "cells": ["la clase", "la / una", "clase", "-e ile bitenlerde kural yok", "sınıf"], "itemId": "item.clase" },
+        { "cells": ["el papel", "el / un", "papel", "ünsüzle bitenlerde kural yok", "kâğıt"], "itemId": "item.papel" },
+        { "cells": ["la luz", "la / una", "luz", "ünsüzle bitenlerde kural yok", "ışık"], "itemId": "item.luz" }
+      ]
+    },
+    {
+      "title": "Kişiye göre değişir",
+      "note": "Kelime aynı kalır; erkek için **el**, kadın için **la** kullanılır.",
+      "rows": [
+        { "cells": ["el estudiante", "el / la", "estudiante", "kadın için la estudiante", "öğrenci"], "itemId": "item.estudiante" },
+        { "cells": ["el turista", "el / la", "turista", "kadın için la turista", "turist"], "itemId": "item.turista" }
+      ]
+    },
+    {
+      "title": "Çoğul: los, las",
+      "note": "**el → los**, **la → las**, **un → unos**, **una → unas**. İsmin cinsiyeti çoğulda değişmez.",
+      "rows": [
+        { "cells": ["los libros", "los / unos", "libros", "ünlüyle bitiyor: -s", "kitaplar"], "itemId": "item.libro" },
+        { "cells": ["las mesas", "las / unas", "mesas", "ünlüyle bitiyor: -s", "masalar"], "itemId": "item.mesa" },
+        { "cells": ["los trenes", "los / unos", "trenes", "ünsüzle bitiyor: -es", "trenler"], "itemId": "item.tren" },
+        { "cells": ["las flores", "las / unas", "flores", "ünsüzle bitiyor: -es", "çiçekler"], "itemId": "item.flor" },
+        { "cells": ["los lápices", "los / unos", "lápices", "z → c", "kurşun kalemler"], "itemId": "item.lapiz" },
+        { "cells": ["las luces", "las / unas", "luces", "z → c", "ışıklar"], "itemId": "item.luz" },
+        { "cells": ["los aviones", "los / unos", "aviones", "son hecedeki aksan düşer", "uçaklar"], "itemId": "item.avion" },
+        { "cells": ["los días", "los / unos", "días", "tekili el día: eril", "günler"], "itemId": "item.dia" },
+        { "cells": ["las manos", "las / unas", "manos", "tekili la mano: dişil", "eller"], "itemId": "item.mano" }
+      ]
+    }
+  ],
+  "drill": { "kinds": [{ "type": "blank", "pattern": "{1} {2}", "answerColumns": [1], "translationColumn": 4 }, { "type": "meaning", "promptColumn": 0, "answerColumn": 4 }] },
+  "relatedUnitIds": ["tr-es.u04", "tr-es.u05"]
+}

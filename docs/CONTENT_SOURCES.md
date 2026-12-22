@@ -42,3 +42,4 @@ CC BY-SA 4.0 (`content/NOTICE.md`). Review process:
 | `content/tr-es/units/u04.json` | Draft – "El y la", 4 learn lessons + unit review + section 1 review (2026-12-20); pending native-speaker review |
 | `content/tr-es/units/u05.json` | Draft – "Los plurales", 4 learn lessons + unit review (2026-12-22); pending native-speaker review |
 | `content/tr-es/sheets/pronunciation.json` | Draft – reference sheet "Telaffuz ve vurgu" (2026-12-22); pending native-speaker review |
+| `content/tr-es/sheets/articles-gender.json` | Draft – reference sheet "Artikeller ve cinsiyet" (2026-12-22); pending native-speaker review |

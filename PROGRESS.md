@@ -64,7 +64,7 @@ Phase 1 – language-pair abstraction.
 - [x] `draft-lessons` for Spanish nouns (§8.3): not needed, units are written fully by hand (2026-12-22)
 - [ ] Before unit 7: `grammar.feminine` for nouns (§8.2)
 - [x] Reference sheet: pronunciation and stress
-- [ ] Reference sheet: articles and gender (after unit 5)
+- [x] Reference sheet: articles and gender (after unit 5)
 - [ ] Reference sheet: ser or estar (after unit 8)
 - [ ] Reference sheet: regular verbs (after unit 11)
 - [ ] Reference sheet: irregular verbs (after unit 18)
@@ -108,3 +108,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-22 – Section 2 planned – owner approved units 5–10 with the section 2 review, three reference sheets and release 1.2.0; the numbers 11–16, 20 and 30 move from unit 12 to unit 9 so that ages can be said there (curriculum §10.5).
 - 2026-12-22 – Reference sheet "Telaffuz ve vurgu" – the first sheet of the course (`sheets/pronunciation.json`): letters read differently from Turkish, c/z, j, r/rr, stress and the written accent, 32 rows with a meaning drill; the example word is the first column because the 🔊 button reads that one.
 - 2026-12-22 – Unit 5 and section 2 – `u05` "Los plurales" opens section 2 "Temel 1" (A1): plurals of nouns and articles (-s, -es, z → c, accents that drop), unos/unas, mucho/poco, ¿cuántos?, nouns for both genders (el/la estudiante, turista) and la gente as a singular; 28 new items; feedback for a singular noun after a number (dos libro), muy before a noun and "la gente son".
+- 2026-12-22 – Reference sheet "Artikeller ve cinsiyet" – `sheets/articles-gender.json`: gender rules, endings, exceptions, nouns for both genders and plurals, 33 rows; the drill blanks the article and accepts both the definite and the indefinite one, so no choice is ambiguous.

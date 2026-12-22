@@ -3,7 +3,7 @@
   "fromLang": "tr",
   "toLang": "es",
   "title": "İspanyolca",
-  "contentVersion": 4,
+  "contentVersion": 5,
   "sections": [
     {
       "id": "tr-es.s1",
@@ -20,5 +20,5 @@
       "unitFiles": ["u05.json"]
     }
   ],
-  "sheetFiles": ["pronunciation.json"]
+  "sheetFiles": ["pronunciation.json", "articles-gender.json"]
 }
