@@ -9,6 +9,7 @@ import unitU04 from '../../content/tr-es/units/u04.json';
 import unitU05 from '../../content/tr-es/units/u05.json';
 import unitU06 from '../../content/tr-es/units/u06.json';
 import unitU07 from '../../content/tr-es/units/u07.json';
+import unitU08 from '../../content/tr-es/units/u08.json';
 import sheetPronunciation from '../../content/tr-es/sheets/pronunciation.json';
 import sheetArticlesGender from '../../content/tr-es/sheets/articles-gender.json';
 
@@ -20,6 +21,7 @@ export const bundledUnits = {
   'u05.json': unitU05,
   'u06.json': unitU06,
   'u07.json': unitU07,
+  'u08.json': unitU08,
 };
 export const bundledSheets: Record<string, unknown> = {
   'pronunciation.json': sheetPronunciation,

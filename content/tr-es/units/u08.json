@@ -1,0 +1,173 @@
+{
+  "id": "tr-es.u08",
+  "sectionId": "tr-es.s2",
+  "order": 4,
+  "title": "Estar; ¿ser o estar?",
+  "canDo": "Nerede olduğumu ve nasıl hissettiğimi söyleyebilir, ser ile estar'ı ayırt edebilirim.",
+  "guidebook": "## estar\n\n**estar** da \"olmak\" demektir, ama yeri ve o anki durumu anlatır:\n\n- yo **estoy**, tú **estás**, él / ella / usted **está**\n- nosotros **estamos**, vosotros **estáis**, ellos / ustedes **están**\n\nVurgu hep eklerdedir: *es-TÁS*. Aksan önemli: **está** = -dır, bulunur; **esta** = bu.\n\n## Yer: her zaman estar\n\n- *Estoy en casa.* = Evdeyim.\n- *¿Dónde está el baño?* = Banyo nerede?\n- *Madrid está en España.* = Madrid İspanya'da.\n\n**en casa** (evde) kalıbında artikel yoktur.\n\n## Durum: şu anda nasıl?\n\n- *Estoy cansado.* (erkek) / *Estoy cansada.* (kadın) = Yorgunum.\n- *La puerta está abierta.* = Kapı açık.\n- *¿Cómo estás? Así así.* = Nasılsın? Şöyle böyle.\n\nSıfat burada da uyar: *Las ventanas están cerradas.*\n\n## ser mi, estar mı?\n\n- **ser**: kim, ne, nereli, nasıl biri. *Ana es profesora. Ana es simpática.*\n- **estar**: nerede, şu anda ne durumda. *Ana está en casa. Ana está cansada.*\n\nBazı sıfatların anlamı fiile göre değişir:\n\n- *Es aburrido.* = Sıkıcı. *Está aburrido.* = Canı sıkılıyor.\n- *Es listo.* = Zeki. *Está listo.* = Hazır.\n\n## Yakın ve uzak\n\n**cerca de** = -e yakın, **lejos de** = -e uzak: *El museo está cerca de la estación.* = Müze istasyona yakın.\n\n## Türkçe konuşanlar için dikkat\n\n- Türkçede \"-dır, -im\" ikisini de karşılar: *Öğretmenim* ve *Evdeyim*. İspanyolcada ayrılır: **Soy profesor**, **Estoy en casa**.\n- *Soy en Madrid* denmez; yer için hep **Estoy en Madrid**.\n- *¿Cómo estás?* halini sorar, *¿Cómo eres?* ise nasıl biri olduğunu.\n- Latin Amerika'da *enfadado* yerine *enojado* denir.",
+  "lessons": [
+    {
+      "id": "tr-es.u08.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.estar", "item.donde_q", "item.en_casa", "item.banyo", "item.cocina", "item.dormitorio", "item.salon"],
+      "exercises": [
+        { "id": "tr-es.u08.l01.e01", "type": "selectMeaning", "itemIds": ["item.donde_q"], "targetItemIds": ["item.donde_q"], "direction": "toSource", "prompt": "¿dónde?", "choices": ["nerede?", "kaç tane?", "bu ne?"], "answerIndex": 0 },
+        { "id": "tr-es.u08.l01.e02", "type": "selectMeaning", "itemIds": ["item.cocina"], "targetItemIds": ["item.cocina"], "direction": "toSource", "prompt": "la cocina", "choices": ["salon", "mutfak", "banyo"], "answerIndex": 1 },
+        { "id": "tr-es.u08.l01.e03", "type": "selectMeaning", "itemIds": ["item.dormitorio"], "targetItemIds": ["item.dormitorio"], "direction": "toTarget", "prompt": "yatak odası", "choices": ["el salón", "la cocina", "el dormitorio"], "answerIndex": 2 },
+        { "id": "tr-es.u08.l01.e04", "type": "matchPairs", "itemIds": ["item.banyo", "item.cocina", "item.dormitorio", "item.salon", "item.en_casa"], "targetItemIds": ["item.banyo", "item.cocina", "item.dormitorio", "item.salon", "item.en_casa"], "pairs": [
+          { "itemId": "item.banyo", "target": "el baño", "source": "banyo" },
+          { "itemId": "item.cocina", "target": "la cocina", "source": "mutfak" },
+          { "itemId": "item.dormitorio", "target": "el dormitorio", "source": "yatak odası" },
+          { "itemId": "item.salon", "target": "el salón", "source": "salon" },
+          { "itemId": "item.en_casa", "target": "en casa", "source": "evde" }
+        ] },
+        { "id": "tr-es.u08.l01.e05", "type": "fillBlank", "itemIds": ["item.yo", "item.estar", "item.en"], "targetItemIds": ["item.estar"], "sentence": "Yo ___ en Madrid.", "translation": "Ben Madrid'deyim.", "choices": ["soy", "estoy", "está"], "answers": ["estoy"], "feedback": [{ "answer": "soy", "note": "Yer için ser değil estar kullanılır: Estoy en Madrid." }, { "answer": "está", "note": "yo için estoy: Yo estoy en Madrid." }] },
+        { "id": "tr-es.u08.l01.e06", "type": "fillBlank", "itemIds": ["item.ninyo", "item.estar", "item.en", "item.salon"], "targetItemIds": ["item.estar", "item.salon"], "sentence": "Los niños ___ en el salón.", "translation": "Çocuklar salonda.", "choices": ["son", "está", "están"], "answers": ["están"], "feedback": [{ "answer": "son", "note": "Yer için ser değil estar kullanılır: están en el salón." }, { "answer": "está", "note": "Los niños çoğul: están." }] },
+        { "id": "tr-es.u08.l01.e07", "type": "wordBank", "itemIds": ["item.donde_q", "item.estar", "item.movil", "item.en", "item.cocina"], "targetItemIds": ["item.donde_q", "item.cocina"], "direction": "toTarget", "prompt": "Cep telefonu nerede? Mutfakta.", "answer": "¿Dónde está el móvil? Está en la cocina.", "distractors": ["es", "un", "están"], "feedback": [{ "answer": "¿Dónde es el móvil? Está en la cocina.", "note": "Yer için ser değil estar kullanılır: ¿Dónde está el móvil?" }] },
+        { "id": "tr-es.u08.l01.e08", "type": "listenTap", "itemIds": ["item.estar", "item.en_casa", "item.y", "item.en", "item.oficina"], "targetItemIds": ["item.estar", "item.en_casa"], "answer": "Ana está en casa y Mario está en la oficina.", "distractors": ["es", "están", "el"], "slowAudio": true },
+        { "id": "tr-es.u08.l01.e09", "type": "speak", "itemIds": ["item.estar", "item.en_casa", "item.y", "item.en", "item.oficina"], "targetItemIds": ["item.estar", "item.en_casa"], "text": "Ana está en casa y Mario está en la oficina.", "translation": "Ana evde, Mario ofiste." },
+        { "id": "tr-es.u08.l01.e10", "type": "wordBank", "itemIds": ["item.donde_q", "item.estar", "item.vosotros"], "targetItemIds": ["item.estar"], "direction": "toTarget", "prompt": "Siz neredesiniz? (samimi)", "answer": "¿Dónde estáis vosotros?", "distractors": ["sois", "están", "ustedes"], "feedback": [{ "answer": "¿Dónde sois vosotros?", "note": "Yer için ser değil estar kullanılır: ¿Dónde estáis?" }] },
+        { "id": "tr-es.u08.l01.e11", "type": "typeAnswer", "itemIds": ["item.estar", "item.en_casa"], "targetItemIds": ["item.estar", "item.en_casa"], "direction": "toTarget", "prompt": "Evdeyim.", "answers": ["Estoy en casa.", "Yo estoy en casa."], "feedback": [{ "answer": "Soy en casa.", "note": "Yer için ser değil estar kullanılır: Estoy en casa." }, { "answer": "Estoy en la casa.", "note": "\"Evde\" kalıbı artikelsizdir: en casa." }, { "answer": "Estoy casa.", "note": "\"-de\" için en gerekir: en casa." }] },
+        { "id": "tr-es.u08.l01.e12", "type": "typeAnswer", "itemIds": ["item.donde_q", "item.estar", "item.banyo"], "targetItemIds": ["item.donde_q", "item.banyo"], "direction": "toTarget", "prompt": "Banyo nerede?", "answers": ["¿Dónde está el baño?"], "feedback": [{ "answer": "¿Dónde es el baño?", "note": "Yer için ser değil estar kullanılır: ¿Dónde está el baño?" }] },
+        { "id": "tr-es.u08.l01.e13", "type": "typeAnswer", "itemIds": ["item.dormitorio"], "targetItemIds": ["item.dormitorio"], "direction": "toSource", "prompt": "el dormitorio", "answers": ["yatak odası"] }
+      ]
+    },
+    {
+      "id": "tr-es.u08.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.cansado", "item.contento", "item.triste", "item.enfadado", "item.nervioso", "item.enfermo", "item.ocupado", "item.aburrido"],
+      "exercises": [
+        { "id": "tr-es.u08.l02.e01", "type": "selectMeaning", "itemIds": ["item.cansado"], "targetItemIds": ["item.cansado"], "direction": "toSource", "prompt": "cansado", "choices": ["memnun", "yorgun", "hasta"], "answerIndex": 1 },
+        { "id": "tr-es.u08.l02.e02", "type": "selectMeaning", "itemIds": ["item.enfadado"], "targetItemIds": ["item.enfadado"], "direction": "toSource", "prompt": "enfadado", "choices": ["yorgun", "üzgün", "kızgın"], "answerIndex": 2 },
+        { "id": "tr-es.u08.l02.e03", "type": "selectMeaning", "itemIds": ["item.ocupado"], "targetItemIds": ["item.ocupado"], "direction": "toTarget", "prompt": "meşgul", "choices": ["ocupado", "aburrido", "cansado"], "answerIndex": 0 },
+        { "id": "tr-es.u08.l02.e04", "type": "matchPairs", "itemIds": ["item.cansado", "item.contento", "item.triste", "item.enfadado", "item.nervioso"], "targetItemIds": ["item.cansado", "item.contento", "item.triste", "item.enfadado", "item.nervioso"], "pairs": [
+          { "itemId": "item.cansado", "target": "cansado", "source": "yorgun" },
+          { "itemId": "item.contento", "target": "contento", "source": "memnun" },
+          { "itemId": "item.triste", "target": "triste", "source": "üzgün" },
+          { "itemId": "item.enfadado", "target": "enfadado", "source": "kızgın" },
+          { "itemId": "item.nervioso", "target": "nervioso", "source": "gergin" }
+        ] },
+        { "id": "tr-es.u08.l02.e05", "type": "matchPairs", "itemIds": ["item.enfermo", "item.ocupado", "item.aburrido", "item.serio", "item.divertido"], "targetItemIds": ["item.enfermo", "item.ocupado", "item.aburrido"], "pairs": [
+          { "itemId": "item.enfermo", "target": "enfermo", "source": "hasta" },
+          { "itemId": "item.ocupado", "target": "ocupado", "source": "meşgul" },
+          { "itemId": "item.aburrido", "target": "aburrido", "source": "sıkılmış; sıkıcı" },
+          { "itemId": "item.serio", "target": "serio", "source": "ciddi" },
+          { "itemId": "item.divertido", "target": "divertido", "source": "eğlenceli" }
+        ] },
+        { "id": "tr-es.u08.l02.e06", "type": "fillBlank", "itemIds": ["item.estar", "item.cansado"], "targetItemIds": ["item.cansado"], "sentence": "Lucía está ___.", "translation": "Lucía yorgun.", "choices": ["cansado", "cansada", "cansadas"], "answers": ["cansada"], "feedback": [{ "answer": "cansado", "note": "Lucía bir kadın: cansada." }, { "answer": "cansadas", "note": "Tek kişi: cansada." }] },
+        { "id": "tr-es.u08.l02.e07", "type": "fillBlank", "itemIds": ["item.ninyo", "item.estar", "item.enfermo"], "targetItemIds": ["item.enfermo"], "sentence": "El niño ___ enfermo.", "translation": "Çocuk hasta.", "choices": ["es", "está", "están"], "answers": ["está"], "feedback": [{ "answer": "es", "note": "Şu andaki durum için ser değil estar kullanılır: está enfermo." }, { "answer": "están", "note": "Tek çocuk: está." }] },
+        { "id": "tr-es.u08.l02.e08", "type": "wordBank", "itemIds": ["item.clase", "item.ser", "item.aburrido", "item.y", "item.estudiante", "item.estar"], "targetItemIds": ["item.aburrido"], "direction": "toTarget", "prompt": "Ders sıkıcı ve öğrenciler sıkılmış.", "answer": "La clase es aburrida y los estudiantes están aburridos.", "distractors": ["son", "aburrido", "está"], "feedback": [{ "answer": "La clase está aburrida y los estudiantes son aburridos.", "note": "ser aburrido = sıkıcı olmak, estar aburrido = sıkılmış olmak: la clase es, los estudiantes están." }] },
+        { "id": "tr-es.u08.l02.e09", "type": "listenTap", "itemIds": ["item.estar", "item.contento", "item.pero", "item.muy", "item.cansado"], "targetItemIds": ["item.contento", "item.cansado"], "answer": "Estoy contenta, pero muy cansada.", "distractors": ["soy", "cansado", "mucho"], "slowAudio": true },
+        { "id": "tr-es.u08.l02.e10", "type": "speak", "itemIds": ["item.estar", "item.contento", "item.pero", "item.muy", "item.cansado"], "targetItemIds": ["item.contento", "item.cansado"], "text": "Estoy contenta, pero muy cansada.", "translation": "Memnunum ama çok yorgunum." },
+        { "id": "tr-es.u08.l02.e11", "type": "wordBank", "itemIds": ["item.jefe", "item.estar", "item.muy", "item.enfadado"], "targetItemIds": ["item.enfadado"], "direction": "toTarget", "prompt": "Patron çok kızgın.", "answer": "El jefe está muy enfadado.", "distractors": ["es", "mucho", "enfadada"], "feedback": [{ "answer": "El jefe es muy enfadado.", "note": "Şu andaki durum için ser değil estar kullanılır: está muy enfadado." }] },
+        { "id": "tr-es.u08.l02.e12", "type": "typeAnswer", "itemIds": ["item.estar", "item.ocupado"], "targetItemIds": ["item.ocupado"], "direction": "toTarget", "prompt": "Meşgulüm.", "answers": ["Estoy ocupado.", "Estoy ocupada.", "Yo estoy ocupado.", "Yo estoy ocupada."], "feedback": [{ "answer": "Soy ocupado.", "note": "Şu andaki durum için ser değil estar kullanılır: Estoy ocupado." }, { "answer": "Soy ocupada.", "note": "Şu andaki durum için ser değil estar kullanılır: Estoy ocupada." }] },
+        { "id": "tr-es.u08.l02.e13", "type": "typeAnswer", "itemIds": ["item.estar", "item.triste"], "targetItemIds": ["item.triste"], "direction": "toTarget", "prompt": "Üzgün müsün?", "answers": ["¿Estás triste?", "¿Tú estás triste?"], "feedback": [{ "answer": "¿Eres triste?", "note": "Şu andaki durum için ser değil estar kullanılır: ¿Estás triste?" }] },
+        { "id": "tr-es.u08.l02.e14", "type": "typeAnswer", "itemIds": ["item.estar", "item.nervioso"], "targetItemIds": ["item.nervioso"], "direction": "toSource", "prompt": "Estamos nerviosos.", "answers": ["Gerginiz.", "Biz gerginiz.", "Heyecanlıyız.", "Biz heyecanlıyız."] }
+      ]
+    },
+    {
+      "id": "tr-es.u08.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.listo", "item.abierto", "item.cerrado", "item.limpio", "item.sucio", "item.frio", "item.caliente"],
+      "exercises": [
+        { "id": "tr-es.u08.l03.e01", "type": "selectMeaning", "itemIds": ["item.abierto"], "targetItemIds": ["item.abierto"], "direction": "toSource", "prompt": "abierto", "choices": ["kapalı", "temiz", "açık"], "answerIndex": 2 },
+        { "id": "tr-es.u08.l03.e02", "type": "selectMeaning", "itemIds": ["item.sucio"], "targetItemIds": ["item.sucio"], "direction": "toSource", "prompt": "sucio", "choices": ["kirli", "temiz", "soğuk"], "answerIndex": 0 },
+        { "id": "tr-es.u08.l03.e03", "type": "selectMeaning", "itemIds": ["item.caliente"], "targetItemIds": ["item.caliente"], "direction": "toTarget", "prompt": "sıcak", "choices": ["frío", "caliente", "abierto"], "answerIndex": 1 },
+        { "id": "tr-es.u08.l03.e04", "type": "matchPairs", "itemIds": ["item.listo", "item.abierto", "item.cerrado", "item.limpio", "item.frio"], "targetItemIds": ["item.listo", "item.abierto", "item.cerrado", "item.limpio", "item.frio"], "pairs": [
+          { "itemId": "item.listo", "target": "listo", "source": "hazır" },
+          { "itemId": "item.abierto", "target": "abierto", "source": "açık" },
+          { "itemId": "item.cerrado", "target": "cerrado", "source": "kapalı" },
+          { "itemId": "item.limpio", "target": "limpio", "source": "temiz" },
+          { "itemId": "item.frio", "target": "frío", "source": "soğuk" }
+        ] },
+        { "id": "tr-es.u08.l03.e05", "type": "fillBlank", "itemIds": ["item.ser", "item.muy", "item.listo"], "targetItemIds": ["item.listo"], "sentence": "Mario ___ muy listo.", "translation": "Mario çok zeki.", "choices": ["es", "está", "son"], "answers": ["es"], "feedback": [{ "answer": "está", "note": "estar listo \"hazır olmak\" demektir; zeki: es listo." }, { "answer": "son", "note": "Mario tek kişi: es." }] },
+        { "id": "tr-es.u08.l03.e06", "type": "fillBlank", "itemIds": ["item.estar", "item.listo"], "targetItemIds": ["item.listo"], "sentence": "Ana ___ lista.", "translation": "Ana hazır.", "choices": ["es", "está", "están"], "answers": ["está"], "feedback": [{ "answer": "es", "note": "ser listo \"zeki olmak\" demektir; hazır: está lista." }, { "answer": "están", "note": "Ana tek kişi: está." }] },
+        { "id": "tr-es.u08.l03.e07", "type": "wordBank", "itemIds": ["item.puerta", "item.estar", "item.abierto", "item.y", "item.ventana", "item.cerrado"], "targetItemIds": ["item.abierto", "item.cerrado"], "direction": "toTarget", "prompt": "Kapı açık, pencereler kapalı.", "answer": "La puerta está abierta y las ventanas están cerradas.", "distractors": ["es", "cerrada", "abierto"] },
+        { "id": "tr-es.u08.l03.e08", "type": "wordBank", "itemIds": ["item.cocina", "item.estar", "item.limpio"], "targetItemIds": ["item.limpio"], "direction": "toTarget", "prompt": "Mutfak temiz.", "answer": "La cocina está limpia.", "distractors": ["es", "limpio", "el"], "feedback": [{ "answer": "La cocina es limpia.", "note": "Şu andaki durum için ser değil estar kullanılır: está limpia." }] },
+        { "id": "tr-es.u08.l03.e09", "type": "listenTap", "itemIds": ["item.zumo", "item.estar", "item.frio", "item.pero", "item.chocolate", "item.caliente"], "targetItemIds": ["item.frio", "item.caliente"], "answer": "El zumo está frío, pero el chocolate está caliente.", "distractors": ["es", "fría", "calientes"], "slowAudio": true },
+        { "id": "tr-es.u08.l03.e10", "type": "speak", "itemIds": ["item.zumo", "item.estar", "item.frio", "item.pero", "item.chocolate", "item.caliente"], "targetItemIds": ["item.frio", "item.caliente"], "text": "El zumo está frío, pero el chocolate está caliente.", "translation": "Meyve suyu soğuk ama çikolata sıcak." },
+        { "id": "tr-es.u08.l03.e11", "type": "typeAnswer", "itemIds": ["item.museo", "item.estar", "item.cerrado"], "targetItemIds": ["item.cerrado"], "direction": "toTarget", "prompt": "Müze kapalı.", "answers": ["El museo está cerrado."], "feedback": [{ "answer": "El museo es cerrado.", "note": "Şu andaki durum için ser değil estar kullanılır: está cerrado." }, { "answer": "El museo está cerrada.", "note": "museo erildir: cerrado." }] },
+        { "id": "tr-es.u08.l03.e12", "type": "typeAnswer", "itemIds": ["item.mesa", "item.estar", "item.sucio"], "targetItemIds": ["item.sucio"], "direction": "toTarget", "prompt": "Masa kirli.", "answers": ["La mesa está sucia."], "feedback": [{ "answer": "La mesa es sucia.", "note": "Şu andaki durum için ser değil estar kullanılır: está sucia." }, { "answer": "La mesa está sucio.", "note": "mesa dişildir: sucia." }] },
+        { "id": "tr-es.u08.l03.e13", "type": "typeAnswer", "itemIds": ["item.estar", "item.listo"], "targetItemIds": ["item.listo"], "direction": "toSource", "prompt": "Estamos listos.", "answers": ["Hazırız.", "Biz hazırız."] }
+      ]
+    },
+    {
+      "id": "tr-es.u08.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.como_estas", "item.asi_asi", "item.lejos", "item.cerca", "item.ahora", "item.hoy"],
+      "exercises": [
+        { "id": "tr-es.u08.l04.e01", "type": "selectMeaning", "itemIds": ["item.como_estas"], "targetItemIds": ["item.como_estas"], "direction": "toSource", "prompt": "¿cómo estás?", "choices": ["nasılsın?", "nerede?", "adın ne?"], "answerIndex": 0 },
+        { "id": "tr-es.u08.l04.e02", "type": "selectMeaning", "itemIds": ["item.lejos"], "targetItemIds": ["item.lejos"], "direction": "toSource", "prompt": "lejos", "choices": ["yakın", "uzak", "burada"], "answerIndex": 1 },
+        { "id": "tr-es.u08.l04.e03", "type": "selectMeaning", "itemIds": ["item.hoy"], "targetItemIds": ["item.hoy"], "direction": "toTarget", "prompt": "bugün", "choices": ["ahora", "mañana", "hoy"], "answerIndex": 2 },
+        { "id": "tr-es.u08.l04.e04", "type": "matchPairs", "itemIds": ["item.asi_asi", "item.lejos", "item.cerca", "item.ahora", "item.hoy"], "targetItemIds": ["item.asi_asi", "item.lejos", "item.cerca", "item.ahora", "item.hoy"], "pairs": [
+          { "itemId": "item.asi_asi", "target": "así así", "source": "şöyle böyle" },
+          { "itemId": "item.lejos", "target": "lejos", "source": "uzak" },
+          { "itemId": "item.cerca", "target": "cerca", "source": "yakın" },
+          { "itemId": "item.ahora", "target": "ahora", "source": "şimdi" },
+          { "itemId": "item.hoy", "target": "hoy", "source": "bugün" }
+        ] },
+        { "id": "tr-es.u08.l04.e05", "type": "fillBlank", "itemIds": ["item.colegio", "item.estar", "item.cerca", "item.de", "item.estacion"], "targetItemIds": ["item.cerca"], "sentence": "El colegio está ___ de la estación.", "translation": "Okul istasyona yakın.", "choices": ["cerca", "lejos", "aquí"], "answers": ["cerca"], "feedback": [{ "answer": "lejos", "note": "lejos = uzak; yakın: cerca." }, { "answer": "aquí", "note": "aquí = burada; -e yakın: cerca de." }] },
+        { "id": "tr-es.u08.l04.e06", "type": "fillBlank", "itemIds": ["item.hoy", "item.estar", "item.muy", "item.cansado"], "targetItemIds": ["item.hoy"], "sentence": "Hoy ___ muy cansados.", "translation": "Bugün çok yorgunuz.", "choices": ["somos", "estamos", "están"], "answers": ["estamos"], "feedback": [{ "answer": "somos", "note": "Şu andaki durum için ser değil estar kullanılır: estamos." }, { "answer": "están", "note": "nosotros için estamos." }] },
+        { "id": "tr-es.u08.l04.e07", "type": "wordBank", "itemIds": ["item.ahora", "item.estar", "item.en", "item.oficina"], "targetItemIds": ["item.ahora"], "direction": "toTarget", "prompt": "Şimdi ofisteyim.", "answer": "Ahora estoy en la oficina.", "distractors": ["soy", "el", "hoy"], "feedback": [{ "answer": "Ahora soy en la oficina.", "note": "Yer için ser değil estar kullanılır: estoy." }] },
+        { "id": "tr-es.u08.l04.e08", "type": "listenTap", "itemIds": ["item.como_estas", "item.hoy", "item.asi_asi"], "targetItemIds": ["item.como_estas", "item.hoy", "item.asi_asi"], "answer": "¿Cómo estás hoy? Así así.", "distractors": ["dónde", "eres", "ahora"], "slowAudio": true },
+        { "id": "tr-es.u08.l04.e09", "type": "speak", "itemIds": ["item.como_estas", "item.hoy", "item.asi_asi"], "targetItemIds": ["item.como_estas", "item.hoy", "item.asi_asi"], "text": "¿Cómo estás hoy? Así así.", "translation": "Bugün nasılsın? Şöyle böyle." },
+        { "id": "tr-es.u08.l04.e10", "type": "dialogue", "itemIds": ["item.hola", "item.donde_q", "item.estar", "item.en", "item.oficina", "item.y", "item.como_estas", "item.un", "item.poco", "item.cansado", "item.ser", "item.cerca", "item.de", "item.aqui"], "targetItemIds": ["item.como_estas"], "lines": [{ "speaker": "a", "text": "¡Hola, Lucía! ¿Dónde estás?", "translation": "Merhaba Lucía! Neredesin?" }, { "speaker": "b", "text": "Estoy en la oficina.", "translation": "Ofisteyim." }, { "speaker": "a", "text": "¿Y cómo estás?", "translation": "Peki nasılsın?" }], "choices": ["Estoy un poco cansada.", "Soy un poco cansada.", "Está cerca de aquí."], "answerIndex": 0, "note": "Şu andaki durum için ser değil estar kullanılır: Estoy cansada. un poco = biraz." },
+        { "id": "tr-es.u08.l04.e11", "type": "wordBank", "itemIds": ["item.estar", "item.lejos", "item.de"], "targetItemIds": ["item.lejos"], "direction": "toTarget", "prompt": "İstanbul Madrid'e uzak.", "answer": "Estambul está lejos de Madrid.", "distractors": ["es", "cerca", "en"], "feedback": [{ "answer": "Estambul es lejos de Madrid.", "note": "Yer için ser değil estar kullanılır: está lejos." }] },
+        { "id": "tr-es.u08.l04.e12", "type": "typeAnswer", "itemIds": ["item.como_estas"], "targetItemIds": ["item.como_estas"], "direction": "toTarget", "prompt": "Nasılsın?", "answers": ["¿Cómo estás?", "¿Qué tal?", "¿Qué tal estás?"], "feedback": [{ "answer": "¿Cómo eres?", "note": "¿Cómo eres? \"nasıl birisin?\" demektir; hal hatır: ¿Cómo estás?" }] },
+        { "id": "tr-es.u08.l04.e13", "type": "typeAnswer", "itemIds": ["item.museo", "item.estar", "item.cerca"], "targetItemIds": ["item.cerca"], "direction": "toTarget", "prompt": "Müze yakın.", "answers": ["El museo está cerca."], "feedback": [{ "answer": "El museo es cerca.", "note": "Yer için ser değil estar kullanılır: está cerca." }] },
+        { "id": "tr-es.u08.l04.e14", "type": "typeAnswer", "itemIds": ["item.hoy", "item.estar", "item.ocupado"], "targetItemIds": ["item.hoy"], "direction": "toSource", "prompt": "Hoy estoy ocupada.", "answers": ["Bugün meşgulüm.", "Bugün ben meşgulüm.", "Ben bugün meşgulüm."] }
+      ]
+    },
+    {
+      "id": "tr-es.u08.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u08.l05.e01", "type": "matchPairs", "itemIds": ["item.banyo", "item.cocina", "item.dormitorio", "item.salon", "item.en_casa"], "targetItemIds": ["item.banyo", "item.cocina", "item.dormitorio", "item.salon", "item.en_casa"], "pairs": [
+          { "itemId": "item.banyo", "target": "el baño", "source": "banyo" },
+          { "itemId": "item.cocina", "target": "la cocina", "source": "mutfak" },
+          { "itemId": "item.dormitorio", "target": "el dormitorio", "source": "yatak odası" },
+          { "itemId": "item.salon", "target": "el salón", "source": "salon" },
+          { "itemId": "item.en_casa", "target": "en casa", "source": "evde" }
+        ] },
+        { "id": "tr-es.u08.l05.e02", "type": "matchPairs", "itemIds": ["item.cansado", "item.triste", "item.enfadado", "item.nervioso", "item.enfermo"], "targetItemIds": ["item.cansado", "item.triste", "item.enfadado", "item.nervioso", "item.enfermo"], "pairs": [
+          { "itemId": "item.cansado", "target": "cansado", "source": "yorgun" },
+          { "itemId": "item.triste", "target": "triste", "source": "üzgün" },
+          { "itemId": "item.enfadado", "target": "enfadado", "source": "kızgın" },
+          { "itemId": "item.nervioso", "target": "nervioso", "source": "gergin" },
+          { "itemId": "item.enfermo", "target": "enfermo", "source": "hasta" }
+        ] },
+        { "id": "tr-es.u08.l05.e03", "type": "matchPairs", "itemIds": ["item.abierto", "item.cerrado", "item.limpio", "item.sucio", "item.caliente"], "targetItemIds": ["item.abierto", "item.cerrado", "item.limpio", "item.sucio", "item.caliente"], "pairs": [
+          { "itemId": "item.abierto", "target": "abierto", "source": "açık" },
+          { "itemId": "item.cerrado", "target": "cerrado", "source": "kapalı" },
+          { "itemId": "item.limpio", "target": "limpio", "source": "temiz" },
+          { "itemId": "item.sucio", "target": "sucio", "source": "kirli" },
+          { "itemId": "item.caliente", "target": "caliente", "source": "sıcak" }
+        ] },
+        { "id": "tr-es.u08.l05.e04", "type": "matchPairs", "itemIds": ["item.lejos", "item.cerca", "item.ahora", "item.hoy", "item.ocupado"], "targetItemIds": ["item.lejos", "item.cerca", "item.ahora", "item.hoy", "item.ocupado"], "pairs": [
+          { "itemId": "item.lejos", "target": "lejos", "source": "uzak" },
+          { "itemId": "item.cerca", "target": "cerca", "source": "yakın" },
+          { "itemId": "item.ahora", "target": "ahora", "source": "şimdi" },
+          { "itemId": "item.hoy", "target": "hoy", "source": "bugün" },
+          { "itemId": "item.ocupado", "target": "ocupado", "source": "meşgul" }
+        ] },
+        { "id": "tr-es.u08.l05.e05", "type": "fillBlank", "itemIds": ["item.ser", "item.de", "item.pero", "item.ahora", "item.estar", "item.en"], "targetItemIds": ["item.ahora"], "sentence": "Mario ___ de Madrid, pero ahora está en Estambul.", "translation": "Mario Madridli ama şimdi İstanbul'da.", "choices": ["es", "está", "estar"], "answers": ["es"], "feedback": [{ "answer": "está", "note": "Nereli olduğunu ser söyler: es de Madrid." }, { "answer": "estar", "note": "Çekimli fiil gerekir: es." }] },
+        { "id": "tr-es.u08.l05.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.enfermero"], "targetItemIds": ["item.ser"], "sentence": "Lucía ___ enfermera.", "translation": "Lucía hemşire.", "choices": ["es", "está", "estás"], "answers": ["es"], "feedback": [{ "answer": "está", "note": "Meslek için ser: es enfermera." }, { "answer": "estás", "note": "Meslek için ser: es enfermera." }] },
+        { "id": "tr-es.u08.l05.e07", "type": "fillBlank", "itemIds": ["item.ventana", "item.estar", "item.cerrado"], "targetItemIds": ["item.cerrado"], "sentence": "Las ventanas están ___.", "translation": "Pencereler kapalı.", "choices": ["cerrada", "cerrados", "cerradas"], "answers": ["cerradas"], "feedback": [{ "answer": "cerrada", "note": "ventanas çoğul: cerradas." }, { "answer": "cerrados", "note": "ventana dişildir: cerradas." }] },
+        { "id": "tr-es.u08.l05.e08", "type": "wordBank", "itemIds": ["item.museo", "item.estar", "item.muy", "item.lejos", "item.y", "item.cerrado"], "targetItemIds": ["item.lejos", "item.cerrado"], "direction": "toTarget", "prompt": "Müze çok uzak ve kapalı.", "answer": "El museo está muy lejos y está cerrado.", "distractors": ["es", "cerrada", "cerca"] },
+        { "id": "tr-es.u08.l05.e09", "type": "wordBank", "itemIds": ["item.libro", "item.ser", "item.aburrido"], "targetItemIds": ["item.aburrido"], "direction": "toTarget", "prompt": "Kitap sıkıcı.", "answer": "El libro es aburrido.", "distractors": ["está", "aburrida", "la"], "feedback": [{ "answer": "El libro está aburrido.", "note": "sıkıcı = ser aburrido: El libro es aburrido." }] },
+        { "id": "tr-es.u08.l05.e10", "type": "listenTap", "itemIds": ["item.banyo", "item.estar", "item.limpio", "item.pero", "item.cocina", "item.sucio"], "targetItemIds": ["item.banyo", "item.limpio", "item.sucio"], "answer": "El baño está limpio, pero la cocina está sucia.", "distractors": ["es", "sucio", "limpia"], "slowAudio": true },
+        { "id": "tr-es.u08.l05.e11", "type": "listenTap", "itemIds": ["item.estar", "item.contento", "item.si", "item.muy"], "targetItemIds": ["item.estar", "item.contento"], "answer": "¿Estáis contentos? Sí, muy contentos.", "distractors": ["estamos", "contento", "sois"], "slowAudio": true },
+        { "id": "tr-es.u08.l05.e12", "type": "typeAnswer", "itemIds": ["item.donde_q", "item.estar"], "targetItemIds": ["item.donde_q", "item.estar"], "direction": "toTarget", "prompt": "Neredesin?", "answers": ["¿Dónde estás?", "¿Tú dónde estás?", "¿Dónde estás tú?"], "feedback": [{ "answer": "¿Dónde eres?", "note": "Yer için ser değil estar kullanılır: ¿Dónde estás?" }] },
+        { "id": "tr-es.u08.l05.e13", "type": "typeAnswer", "itemIds": ["item.estar", "item.listo"], "targetItemIds": ["item.listo"], "direction": "toTarget", "prompt": "Hazırım.", "answers": ["Estoy listo.", "Estoy lista.", "Yo estoy listo.", "Yo estoy lista."], "feedback": [{ "answer": "Soy listo.", "note": "Soy listo \"zekiyim\" demektir; hazırım: Estoy listo." }, { "answer": "Soy lista.", "note": "Soy lista \"zekiyim\" demektir; hazırım: Estoy lista." }] },
+        { "id": "tr-es.u08.l05.e14", "type": "typeAnswer", "itemIds": ["item.zumo", "item.estar", "item.frio"], "targetItemIds": ["item.frio"], "direction": "toTarget", "prompt": "Meyve suyu soğuk.", "answers": ["El zumo está frío."], "feedback": [{ "answer": "El zumo es frío.", "note": "Şu andaki durum için ser değil estar kullanılır: está frío." }] },
+        { "id": "tr-es.u08.l05.e15", "type": "typeAnswer", "itemIds": ["item.como_estas", "item.asi_asi"], "targetItemIds": ["item.como_estas", "item.asi_asi"], "direction": "toSource", "prompt": "¿Cómo estás? Así así.", "answers": ["Nasılsın? Şöyle böyle.", "Nasılsın? İdare eder.", "Nasılsın? Eh işte."] }
+      ]
+    }
+  ]
+}

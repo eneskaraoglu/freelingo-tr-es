@@ -56,7 +56,7 @@ Phase 1 – language-pair abstraction.
 - [x] Unit 5 Los plurales (opens section 2, Temel 1)
 - [x] Unit 6 Adjetivos y colores
 - [x] Unit 7 Ser: ¿Quién eres?
-- [ ] Unit 8 Estar; ¿ser o estar?
+- [x] Unit 8 Estar; ¿ser o estar?
 - [ ] Unit 9 La familia: tener, mi, tu, su (with the numbers 11–16, 20, 30)
 - [ ] Unit 10 Verbos en -ar and the section 2 review
 - [ ] Section 3 Temel 2: units 11–18, one unit per session
@@ -112,3 +112,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-22 – Unit 6 – `u06` "Adjetivos y colores": adjectives after the noun and their agreement, colours, buen/mal/gran before a noun, bueno vs bien, alto/largo and bajo/corto; 31 new items; feedback for "una grande casa" order mistakes, missing agreement and "Es muy bien".
 - 2026-12-22 – Feminine of nouns – `grammar.feminine` / `irregularFeminine` for nouns that name a person (el médico → la médica): checked by `validateEsItem`, counted by `esWordForms` with its plural, so médica gets the hint "doktor" and is never a typo of médico; `item.hijo` has la hija; 8 new tests.
 - 2026-12-22 – Unit 7 – `u07` "Ser: ¿Quién eres?": professions with their feminine, character adjectives, en + place, ¿a qué te dedicas?, people around you; no article with a profession; 30 new items and the first two `dialogue` exercises of the course; feedback for "Soy un profesor" and masculine forms for a woman.
+- 2026-12-22 – Unit 8 – `u08` "Estar; ¿ser o estar?": estar for place and present state, rooms, feelings, abierto/cerrado and other states, listo and aburrido with both verbs, lejos/cerca de, ¿cómo estás?; 28 new items, one dialogue on the phone; feedback for "Soy en Madrid", "Soy cansado" and estar with a profession.
