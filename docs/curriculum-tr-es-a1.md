@@ -31,8 +31,8 @@ from, one unit per session, each checked by `npm run validate:content`.
 | Section | CEFR | Units | Learn lessons | New items |
 |---|---|---|---|---|
 | 1 Başlangıç | preA1 | 1–4 | 16 | 116 |
-| 2 Temel 1 | A1 | 5–10 | 24 | 173 |
-| 3 Temel 2 | A1 | 11–18 | 34 | 250 |
+| 2 Temel 1 | A1 | 5–10 | 25 | 181 |
+| 3 Temel 2 | A1 | 11–18 | 33 | 242 |
 | **Total** | | **18** | **74** | **~540** |
 
 - Each unit: 4–6 learn lessons (6–10 new items, 10–15 exercises,
@@ -72,8 +72,8 @@ from, one unit per session, each checked by `npm run validate:content`.
 | Unit review | matchPairs covering the unit, typeAnswer, wordBank, fillBlank; from unit 11: 1 reading |
 | Section review | 25 words sampled from the section (drafted), plus 2–3 hand-written sentences |
 
-Drafts come from `npm run draft-lessons`; sentences, dialogues, readings,
-fill-in-the-blanks and `feedback` are written by hand.
+Units 1–10 are written fully by hand (no drafts from `npm run
+draft-lessons`, §8.3).
 
 ## 5. Units
 
@@ -170,12 +170,13 @@ Verb forms in brackets show irregular presents the item must list.
 
 #### Unit 9 · La familia: tener, mi, tu, su (Aile ve sahiplik)
 - **Can do:** Ailemi tanıtabilir, yaşımı ve sahip olduklarımı söyleyebilirim.
-- **Grammar:** *tener* [tengo, tienes, tiene, tenemos, tenéis, tienen]; age with *tener*; possessives *mi, tu, su, nuestro, vuestro* (+ plurals); *el padre + la madre = los padres*.
+- **Grammar:** *tener* [tengo, tienes, tiene, tenemos, tenéis, tienen]; age with *tener*; numbers 11–16, 20 and 30 (17–19 and 21–29 only explained); possessives *mi, tu, su, nuestro, vuestro* (+ plurals); *el padre + la madre = los padres*.
 - **Türkçe konuşanlar için dikkat:** age is "had" not "been": *Tengo veinte años* (not *Soy*); *tu* (senin) vs *tú* (sen); *su* = onun, onların, sizin (usted).
 - l01 (8): la familia – aile · el padre – baba · la madre – anne · el hermano – erkek kardeş (*la hermana*) · el abuelo – dede (*la abuela*) · el tío – amca, dayı (*la tía*) · el primo – kuzen (*la prima*) · el marido – koca
 - l02 (7): mi – benim · tu – senin · su – onun; sizin · nuestro – bizim · vuestro – sizin (samimi) · papá – baba (samimi) · mamá – anne (samimi)
 - l03 (7): tener – sahip olmak; -si var · el año – yıl · ¿cuántos años tienes? – kaç yaşındasın? · el piso – daire; kat · el jardín – bahçe · el cumpleaños – doğum günü · el regalo – hediye
 - l04 (7): soltero – bekâr · casado – evli · divorciado – boşanmış · mayor – yaşça büyük · menor – yaşça küçük · el bebé – bebek · juntos – birlikte
+- l05 (8): once · doce · trece · catorce · quince · dieciséis · veinte · treinta (moved from unit 12, §10.5, so that *Tengo veinte años* can be said here)
 - **Dialogue:** showing a family photo.
 - **Feedback:** "Soy veinte años" → *Tengo veinte años*; "tú casa" → *tu casa* (senin); "mi hermanos" → *mis hermanos*. Latin America: departamento for piso.
 
@@ -206,14 +207,13 @@ Verb forms in brackets show irregular presents the item must list.
 
 #### Unit 12 · El tiempo y los números (Zaman ve sayılar)
 - **Can do:** Saati sorup söyleyebilir, günleri, ayları ve 100'e kadar sayıları kullanabilirim.
-- **Grammar:** numbers 11–100; *es la una / son las dos*; *y / menos cuarto, y media*; days and months (lower case); dates.
+- **Grammar:** numbers 17–100 (11–16, 20 and 30 are known from unit 9); *es la una / son las dos*; *y / menos cuarto, y media*; days and months (lower case); dates.
 - **Türkçe konuşanlar için dikkat:** days and months are written in lower case; *es la una* but *son las dos*; *dieciséis, veintidós* carry an accent.
-- l01 (8): once · doce · trece · catorce · quince · dieciséis · veinte · treinta
-- l02 (7): cuarenta · cincuenta · sesenta · setenta · ochenta · noventa · cien
-- l03 (8): ¿qué hora es? – saat kaç? · es la una – saat bir · son las dos – saat iki · y media – buçuk · y cuarto – çeyrek geçe · menos cuarto – çeyrek kala · en punto – tam · el minuto – dakika
-- l04 (8): el lunes · el martes · el miércoles · el jueves · el viernes · el sábado · el domingo · la semana – hafta
-- l05 (6): enero · febrero · marzo · abril · mayo · junio
-- l06 (8): julio · agosto · septiembre · octubre · noviembre · diciembre · la fecha – tarih · ayer – dün
+- l01 (7): cuarenta · cincuenta · sesenta · setenta · ochenta · noventa · cien
+- l02 (8): ¿qué hora es? – saat kaç? · es la una – saat bir · son las dos – saat iki · y media – buçuk · y cuarto – çeyrek geçe · menos cuarto – çeyrek kala · en punto – tam · el minuto – dakika
+- l03 (8): el lunes · el martes · el miércoles · el jueves · el viernes · el sábado · el domingo · la semana – hafta
+- l04 (6): enero · febrero · marzo · abril · mayo · junio
+- l05 (8): julio · agosto · septiembre · octubre · noviembre · diciembre · la fecha – tarih · ayer – dün
 - **Feedback:** "Es las dos" → *Son las dos*; "Lunes" written as a name → *el lunes* (küçük harf, artikelle).
 
 #### Unit 13 · En la ciudad: hay, está, al, del (Şehirde)
@@ -319,7 +319,8 @@ Verb forms in brackets show irregular presents the item must list.
    adjectives; typed answers accept it when the item's meaning allows both.
 3. **Draft generator check:** `npm run draft-lessons` with Spanish items
    (typed nouns accept article forms per §3, distractors of the same gender
-   and part of speech).
+   and part of speech). **Not needed (2026-12-22):** units 1–4 were written
+   fully by hand and section 2 is too; revisit only if drafts are wanted.
 4. **Review checklist** for European Spanish (Phase 4 task): variety,
    vosotros forms, accents, no machine translation, `feedback` reachable.
 
@@ -343,3 +344,6 @@ Verb forms in brackets show irregular presents the item must list.
    until one reviews them (`docs/content-review-checklist.md`).
 4. **Alcohol and pork words:** *la cerveza* and *el vino* stay as everyday
    vocabulary; pork words stay out.
+5. **Numbers for ages (owner, 2026-12-22):** 11–16, 20 and 30 are taught in
+   unit 9 (l05) instead of unit 12, because an exercise may only use taught
+   words and *Tengo veinte años* belongs to unit 9.

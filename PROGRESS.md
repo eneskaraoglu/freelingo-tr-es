@@ -52,11 +52,22 @@ Phase 1 – language-pair abstraction.
 
 ## Phase 4 – Curriculum (original, Basic + A1)
 - [x] `docs/curriculum-tr-es-a1.md`: units, lessons, word plan, Turkish-speaker pitfalls (owner, 2026-12-20: proceed as Claude sees fit; §10 settled with defaults)
-- [ ] Units 1–4 (Başlangıç), 5–10 (Temel 1), 11–18 (Temel 2), one unit per session (section 1, u01–u04, done)
+- [x] Section 1 Başlangıç: units 1–4 and the section review
+- [ ] Unit 5 Los plurales (opens section 2, Temel 1)
+- [ ] Unit 6 Adjetivos y colores
+- [ ] Unit 7 Ser: ¿Quién eres?
+- [ ] Unit 8 Estar; ¿ser o estar?
+- [ ] Unit 9 La familia: tener, mi, tu, su (with the numbers 11–16, 20, 30)
+- [ ] Unit 10 Verbos en -ar and the section 2 review
+- [ ] Section 3 Temel 2: units 11–18, one unit per session
 - [x] Before unit 2: verb, plural and adjective forms count as course words and hints (curriculum §8.1)
-- [ ] Before unit 3: `draft-lessons` for Spanish nouns (article forms in typed answers, same-gender distractors) (§8.3)
+- [x] `draft-lessons` for Spanish nouns (§8.3): not needed, units are written fully by hand (2026-12-22)
 - [ ] Before unit 7: `grammar.feminine` for nouns (§8.2)
-- [ ] Reference sheets: regular verbs, irregular verbs, ser/estar, articles and gender, pronunciation and stress
+- [ ] Reference sheet: pronunciation and stress
+- [ ] Reference sheet: articles and gender (after unit 5)
+- [ ] Reference sheet: ser or estar (after unit 8)
+- [ ] Reference sheet: regular verbs (after unit 11)
+- [ ] Reference sheet: irregular verbs (after unit 18)
 - [ ] Content review checklist for European Spanish
 
 ## Phase 5 – Brand and release
