@@ -51,7 +51,7 @@ describe('review hub (SPEC §5.5, Phase 12 R4)', () => {
 
     fireEvent.press(await screen.findByRole('button', { name: 'Tekrar et, 1 kelime' }));
     expect(await screen.findByTestId('review-hub')).toBeOnTheScreen();
-    expect(screen.getByText('1 kelime tekrar bekliyor')).toBeOnTheScreen();
+    expect(await screen.findByText('1 kelime tekrar bekliyor')).toBeOnTheScreen();
     fireEvent.press(screen.getByRole('button', { name: 'Başla' }));
 
     expect(await screen.findByTestId('practice-screen')).toBeOnTheScreen();
