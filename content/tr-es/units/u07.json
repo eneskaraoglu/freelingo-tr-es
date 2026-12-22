@@ -1,0 +1,181 @@
+{
+  "id": "tr-es.u07",
+  "sectionId": "tr-es.s2",
+  "order": 3,
+  "title": "Ser: ¿Quién eres?",
+  "canDo": "Mesleğimi ve karakterimi anlatabilir, başka birini tanıtabilirim.",
+  "guidebook": "## ser: kim ve nasıl biri?\n\n**ser** kimliği, mesleği, nereli olduğunu ve karakteri anlatır:\n\n- meslek: *Soy médico.* = Doktorum.\n- köken: *Soy de Turquía.* = Türkiyeliyim.\n- karakter: *Lucía es muy simpática.* = Lucía çok cana yakın.\n\n*¿Quién eres?* = Kimsin? *¿A qué te dedicas?* = Ne iş yapıyorsun?\n\n## Meslekten önce artikel yok\n\nMesleğini söylerken **un / una** kullanılmaz: **Soy profesor.** Önüne bir sıfat gelirse kullanılır: *Es un buen profesor.* = İyi bir öğretmen.\n\n## Mesleğin dişili\n\n- **-o → -a**: *el camarero → la camarera*, *el abogado → la abogada*\n- **-or → -ora**: *el profesor → la profesora*\n- **el jefe → la jefa**\n- **-a** ile bitenler değişmez: *el policía, la policía*\n\nKadın doktor için *la médica* denir; *la médico* da duyabilirsin.\n\n## Karakter sıfatları\n\n- **-o / -a**: *simpático, simpática*; *serio, seria*\n- **trabajador, trabajadora** (çalışkan): -or ile biten sıfat dişilde -a alır\n- **inteligente** ve **joven** iki cinsiyette aynıdır; çoğulu **jóvenes** aksanla yazılır\n\n## en: nerede?\n\n**en** = -de, içinde: *en un hospital* = bir hastanede, *en la oficina* = ofiste.\n\n*Soy ingeniera en una empresa.* = Bir şirkette mühendisim.\n\n## Türkçe konuşanlar için dikkat\n\n- \"Ben bir öğretmenim\" diye düşünme: *Soy un profesor* değil, **Soy profesor**.\n- Türkçede meslek adları kadın ve erkek için aynıdır; İspanyolcada değişir: **Ana es profesora**, *Mario es profesor*.\n- **simpático**, Türkçedeki \"sempatik\"ten geniştir: cana yakın, hoş sohbet biri için kullanılır.\n- *-de* eki isimden sonra gelir, **en** isimden önce: *hastanede* = **en el hospital**.\n- Latin Amerika'da *el camarero* yerine *el mesero* ya da *el mozo* denir.",
+  "lessons": [
+    {
+      "id": "tr-es.u07.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.medico", "item.profesor", "item.camarero", "item.abogado", "item.ingeniero", "item.enfermero", "item.policia", "item.trabajo"],
+      "exercises": [
+        { "id": "tr-es.u07.l01.e01", "type": "selectMeaning", "itemIds": ["item.medico"], "targetItemIds": ["item.medico"], "direction": "toSource", "prompt": "el médico", "choices": ["doktor", "öğretmen", "mühendis"], "answerIndex": 0 },
+        { "id": "tr-es.u07.l01.e02", "type": "selectMeaning", "itemIds": ["item.camarero"], "targetItemIds": ["item.camarero"], "direction": "toSource", "prompt": "el camarero", "choices": ["avukat", "garson", "hemşire"], "answerIndex": 1 },
+        { "id": "tr-es.u07.l01.e03", "type": "selectMeaning", "itemIds": ["item.policia"], "targetItemIds": ["item.policia"], "direction": "toTarget", "prompt": "polis", "choices": ["el médico", "el camarero", "el policía"], "answerIndex": 2 },
+        { "id": "tr-es.u07.l01.e04", "type": "matchPairs", "itemIds": ["item.medico", "item.profesor", "item.camarero", "item.abogado", "item.ingeniero"], "targetItemIds": ["item.medico", "item.profesor", "item.camarero", "item.abogado", "item.ingeniero"], "pairs": [
+          { "itemId": "item.medico", "target": "el médico", "source": "doktor" },
+          { "itemId": "item.profesor", "target": "el profesor", "source": "öğretmen" },
+          { "itemId": "item.camarero", "target": "el camarero", "source": "garson" },
+          { "itemId": "item.abogado", "target": "el abogado", "source": "avukat" },
+          { "itemId": "item.ingeniero", "target": "el ingeniero", "source": "mühendis" }
+        ] },
+        { "id": "tr-es.u07.l01.e05", "type": "matchPairs", "itemIds": ["item.enfermero", "item.policia", "item.trabajo", "item.estudiante", "item.turista"], "targetItemIds": ["item.enfermero", "item.policia", "item.trabajo"], "pairs": [
+          { "itemId": "item.enfermero", "target": "el enfermero", "source": "hemşire" },
+          { "itemId": "item.policia", "target": "el policía", "source": "polis" },
+          { "itemId": "item.trabajo", "target": "el trabajo", "source": "iş" },
+          { "itemId": "item.estudiante", "target": "el estudiante", "source": "öğrenci" },
+          { "itemId": "item.turista", "target": "el turista", "source": "turist" }
+        ] },
+        { "id": "tr-es.u07.l01.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.abogado"], "targetItemIds": ["item.abogado"], "sentence": "Soy ___.", "translation": "Avukatım.", "choices": ["abogado", "un abogado", "el abogado"], "answers": ["abogado"], "feedback": [{ "answer": "un abogado", "note": "Meslek söylerken un / una kullanılmaz: Soy abogado." }, { "answer": "el abogado", "note": "Meslek söylerken artikel kullanılmaz: Soy abogado." }] },
+        { "id": "tr-es.u07.l01.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.profesor"], "targetItemIds": ["item.profesor"], "sentence": "Ana es ___.", "translation": "Ana öğretmen.", "choices": ["profesor", "profesora", "una profesora"], "answers": ["profesora"], "feedback": [{ "answer": "profesor", "note": "Ana bir kadın: profesora." }, { "answer": "una profesora", "note": "Meslek söylerken un / una kullanılmaz: Ana es profesora." }] },
+        { "id": "tr-es.u07.l01.e08", "type": "wordBank", "itemIds": ["item.ser", "item.camarero", "item.y", "item.enfermero"], "targetItemIds": ["item.camarero", "item.enfermero"], "direction": "toTarget", "prompt": "Mario garson, Lucía hemşire.", "answer": "Mario es camarero y Lucía es enfermera.", "distractors": ["un", "enfermero", "camarera"] },
+        { "id": "tr-es.u07.l01.e09", "type": "listenTap", "itemIds": ["item.trabajo", "item.ser", "item.dificil", "item.pero", "item.interesante"], "targetItemIds": ["item.trabajo"], "answer": "El trabajo es difícil, pero interesante.", "distractors": ["fácil", "son", "los"], "slowAudio": true },
+        { "id": "tr-es.u07.l01.e10", "type": "speak", "itemIds": ["item.trabajo", "item.ser", "item.dificil", "item.pero", "item.interesante"], "targetItemIds": ["item.trabajo"], "text": "El trabajo es difícil, pero interesante.", "translation": "İş zor ama ilginç." },
+        { "id": "tr-es.u07.l01.e11", "type": "wordBank", "itemIds": ["item.ingeniero", "item.ser", "item.ingles"], "targetItemIds": ["item.ingeniero"], "direction": "toTarget", "prompt": "Mühendisler İngiliz.", "answer": "Los ingenieros son ingleses.", "distractors": ["ingeniero", "es", "inglés"] },
+        { "id": "tr-es.u07.l01.e12", "type": "typeAnswer", "itemIds": ["item.ser", "item.medico"], "targetItemIds": ["item.medico"], "direction": "toTarget", "prompt": "Doktorum.", "answers": ["Soy médico.", "Soy médica.", "Yo soy médico.", "Yo soy médica."], "feedback": [{ "answer": "Soy un médico.", "note": "Meslek söylerken un / una kullanılmaz: Soy médico." }, { "answer": "Soy una médica.", "note": "Meslek söylerken un / una kullanılmaz: Soy médica." }] },
+        { "id": "tr-es.u07.l01.e13", "type": "typeAnswer", "itemIds": ["item.ser", "item.policia"], "targetItemIds": ["item.policia"], "direction": "toTarget", "prompt": "Polis misin?", "answers": ["¿Eres policía?", "¿Tú eres policía?"], "feedback": [{ "answer": "¿Eres un policía?", "note": "Meslek söylerken un / una kullanılmaz: ¿Eres policía?" }, { "answer": "¿Es policía?", "note": "sen (tú) için eres: ¿Eres policía?" }] },
+        { "id": "tr-es.u07.l01.e14", "type": "typeAnswer", "itemIds": ["item.trabajo"], "targetItemIds": ["item.trabajo"], "direction": "toSource", "prompt": "el trabajo", "answers": ["iş"] }
+      ]
+    },
+    {
+      "id": "tr-es.u07.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.simpatico", "item.antipatico", "item.inteligente", "item.trabajador", "item.perezoso", "item.timido", "item.divertido", "item.serio"],
+      "exercises": [
+        { "id": "tr-es.u07.l02.e01", "type": "selectMeaning", "itemIds": ["item.simpatico"], "targetItemIds": ["item.simpatico"], "direction": "toSource", "prompt": "simpático", "choices": ["sevimsiz", "cana yakın", "utangaç"], "answerIndex": 1 },
+        { "id": "tr-es.u07.l02.e02", "type": "selectMeaning", "itemIds": ["item.perezoso"], "targetItemIds": ["item.perezoso"], "direction": "toSource", "prompt": "perezoso", "choices": ["çalışkan", "ciddi", "tembel"], "answerIndex": 2 },
+        { "id": "tr-es.u07.l02.e03", "type": "selectMeaning", "itemIds": ["item.inteligente"], "targetItemIds": ["item.inteligente"], "direction": "toTarget", "prompt": "zeki", "choices": ["inteligente", "divertido", "simpático"], "answerIndex": 0 },
+        { "id": "tr-es.u07.l02.e04", "type": "matchPairs", "itemIds": ["item.simpatico", "item.trabajador", "item.timido", "item.divertido", "item.serio"], "targetItemIds": ["item.simpatico", "item.trabajador", "item.timido", "item.divertido", "item.serio"], "pairs": [
+          { "itemId": "item.simpatico", "target": "simpático", "source": "cana yakın" },
+          { "itemId": "item.trabajador", "target": "trabajador", "source": "çalışkan" },
+          { "itemId": "item.timido", "target": "tímido", "source": "utangaç" },
+          { "itemId": "item.divertido", "target": "divertido", "source": "eğlenceli" },
+          { "itemId": "item.serio", "target": "serio", "source": "ciddi" }
+        ] },
+        { "id": "tr-es.u07.l02.e05", "type": "matchPairs", "itemIds": ["item.antipatico", "item.inteligente", "item.perezoso", "item.bonito", "item.importante"], "targetItemIds": ["item.antipatico", "item.inteligente", "item.perezoso"], "pairs": [
+          { "itemId": "item.antipatico", "target": "antipático", "source": "sevimsiz" },
+          { "itemId": "item.inteligente", "target": "inteligente", "source": "zeki" },
+          { "itemId": "item.perezoso", "target": "perezoso", "source": "tembel" },
+          { "itemId": "item.bonito", "target": "bonito", "source": "güzel" },
+          { "itemId": "item.importante", "target": "importante", "source": "önemli" }
+        ] },
+        { "id": "tr-es.u07.l02.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.muy", "item.trabajador"], "targetItemIds": ["item.trabajador"], "sentence": "Lucía es muy ___.", "translation": "Lucía çok çalışkan.", "choices": ["trabajador", "trabajadora", "trabajadores"], "answers": ["trabajadora"], "feedback": [{ "answer": "trabajador", "note": "Lucía bir kadın: trabajadora." }, { "answer": "trabajadores", "note": "Tek kişi: trabajadora." }] },
+        { "id": "tr-es.u07.l02.e07", "type": "fillBlank", "itemIds": ["item.ninyo", "item.ser", "item.timido"], "targetItemIds": ["item.timido"], "sentence": "Los niños son ___.", "translation": "Çocuklar utangaç.", "choices": ["tímido", "tímidos", "tímidas"], "answers": ["tímidos"], "feedback": [{ "answer": "tímido", "note": "niños çoğul: tímidos." }, { "answer": "tímidas", "note": "niños eril: tímidos." }] },
+        { "id": "tr-es.u07.l02.e08", "type": "wordBank", "itemIds": ["item.profesor", "item.ser", "item.serio", "item.pero", "item.divertido"], "targetItemIds": ["item.serio", "item.divertido"], "direction": "toTarget", "prompt": "Öğretmen ciddi ama eğlenceli.", "answer": "El profesor es serio, pero divertido.", "distractors": ["seria", "y", "divertida"] },
+        { "id": "tr-es.u07.l02.e09", "type": "wordBank", "itemIds": ["item.camarero", "item.ser", "item.muy", "item.antipatico"], "targetItemIds": ["item.antipatico"], "direction": "toTarget", "prompt": "Garson çok sevimsiz.", "answer": "El camarero es muy antipático.", "distractors": ["mucho", "un", "antipática"] },
+        { "id": "tr-es.u07.l02.e10", "type": "listenTap", "itemIds": ["item.ser", "item.inteligente", "item.y", "item.trabajador"], "targetItemIds": ["item.inteligente", "item.trabajador"], "answer": "Ana es inteligente y trabajadora.", "distractors": ["inteligentes", "trabajador", "son"], "slowAudio": true },
+        { "id": "tr-es.u07.l02.e11", "type": "speak", "itemIds": ["item.ser", "item.inteligente", "item.y", "item.trabajador"], "targetItemIds": ["item.inteligente", "item.trabajador"], "text": "Ana es inteligente y trabajadora.", "translation": "Ana zeki ve çalışkan." },
+        { "id": "tr-es.u07.l02.e12", "type": "typeAnswer", "itemIds": ["item.gato", "item.ser", "item.perezoso"], "targetItemIds": ["item.perezoso"], "direction": "toTarget", "prompt": "Kedi tembel.", "answers": ["El gato es perezoso."], "feedback": [{ "answer": "El gato es perezosa.", "note": "gato erildir: perezoso." }] },
+        { "id": "tr-es.u07.l02.e13", "type": "typeAnswer", "itemIds": ["item.ser", "item.muy", "item.simpatico"], "targetItemIds": ["item.simpatico"], "direction": "toTarget", "prompt": "Ana çok cana yakın.", "answers": ["Ana es muy simpática."], "feedback": [{ "answer": "Ana es muy simpático.", "note": "Ana bir kadın: simpática." }, { "answer": "Ana es mucho simpática.", "note": "Sıfatın önünde muy kullanılır: muy simpática." }] },
+        { "id": "tr-es.u07.l02.e14", "type": "typeAnswer", "itemIds": ["item.una", "item.chica", "item.timido"], "targetItemIds": ["item.timido"], "direction": "toSource", "prompt": "una chica tímida", "answers": ["utangaç bir kız", "çekingen bir kız", "utangaç bir genç kız", "bir utangaç kız"] }
+      ]
+    },
+    {
+      "id": "tr-es.u07.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.en", "item.a_que_te_dedicas", "item.hospital", "item.oficina", "item.restaurante", "item.empresa", "item.colegio"],
+      "exercises": [
+        { "id": "tr-es.u07.l03.e01", "type": "selectMeaning", "itemIds": ["item.a_que_te_dedicas"], "targetItemIds": ["item.a_que_te_dedicas"], "direction": "toSource", "prompt": "¿a qué te dedicas?", "choices": ["nerelisin?", "adın ne?", "ne iş yapıyorsun?"], "answerIndex": 2 },
+        { "id": "tr-es.u07.l03.e02", "type": "selectMeaning", "itemIds": ["item.oficina"], "targetItemIds": ["item.oficina"], "direction": "toSource", "prompt": "la oficina", "choices": ["ofis", "şirket", "okul"], "answerIndex": 0 },
+        { "id": "tr-es.u07.l03.e03", "type": "selectMeaning", "itemIds": ["item.colegio"], "targetItemIds": ["item.colegio"], "direction": "toTarget", "prompt": "okul", "choices": ["el hospital", "el colegio", "el restaurante"], "answerIndex": 1 },
+        { "id": "tr-es.u07.l03.e04", "type": "matchPairs", "itemIds": ["item.hospital", "item.oficina", "item.restaurante", "item.empresa", "item.colegio"], "targetItemIds": ["item.hospital", "item.oficina", "item.restaurante", "item.empresa", "item.colegio"], "pairs": [
+          { "itemId": "item.hospital", "target": "el hospital", "source": "hastane" },
+          { "itemId": "item.oficina", "target": "la oficina", "source": "ofis" },
+          { "itemId": "item.restaurante", "target": "el restaurante", "source": "restoran" },
+          { "itemId": "item.empresa", "target": "la empresa", "source": "şirket" },
+          { "itemId": "item.colegio", "target": "el colegio", "source": "okul" }
+        ] },
+        { "id": "tr-es.u07.l03.e05", "type": "fillBlank", "itemIds": ["item.ser", "item.medico", "item.en", "item.un", "item.hospital"], "targetItemIds": ["item.en", "item.hospital"], "sentence": "Soy médica ___ un hospital.", "translation": "Bir hastanede doktorum.", "choices": ["en", "de", "y"], "answers": ["en"], "feedback": [{ "answer": "de", "note": "Nerede çalıştığını en söyler: en un hospital." }, { "answer": "y", "note": "y = ve; \"-de\" için en gerekir: en un hospital." }] },
+        { "id": "tr-es.u07.l03.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.camarero", "item.en", "item.un", "item.restaurante"], "targetItemIds": ["item.restaurante"], "sentence": "Lucía es ___ en un restaurante.", "translation": "Lucía bir restoranda garson.", "choices": ["camarero", "camarera", "una camarera"], "answers": ["camarera"], "feedback": [{ "answer": "camarero", "note": "Lucía bir kadın: camarera." }, { "answer": "una camarera", "note": "Meslek söylerken un / una kullanılmaz: Lucía es camarera." }] },
+        { "id": "tr-es.u07.l03.e07", "type": "wordBank", "itemIds": ["item.ser", "item.abogado", "item.en", "item.una", "item.empresa"], "targetItemIds": ["item.en", "item.empresa"], "direction": "toTarget", "prompt": "Bir şirkette avukatım.", "answer": "Soy abogado en una empresa.", "distractors": ["un", "es", "de"], "feedback": [{ "answer": "Soy un abogado en una empresa.", "note": "Meslek söylerken un / una kullanılmaz: Soy abogado." }] },
+        { "id": "tr-es.u07.l03.e08", "type": "listenTap", "itemIds": ["item.a_que_te_dedicas", "item.ser", "item.profesor", "item.en", "item.un", "item.colegio"], "targetItemIds": ["item.a_que_te_dedicas", "item.en", "item.colegio"], "answer": "¿A qué te dedicas? Soy profesora en un colegio.", "distractors": ["profesor", "una", "es"], "slowAudio": true },
+        { "id": "tr-es.u07.l03.e09", "type": "speak", "itemIds": ["item.a_que_te_dedicas", "item.ser", "item.profesor", "item.en", "item.un", "item.colegio"], "targetItemIds": ["item.a_que_te_dedicas", "item.en", "item.colegio"], "text": "¿A qué te dedicas? Soy profesora en un colegio.", "translation": "Ne iş yapıyorsun? Bir okulda öğretmenim." },
+        { "id": "tr-es.u07.l03.e10", "type": "dialogue", "itemIds": ["item.hola", "item.me_llamo", "item.y_tu", "item.encantado", "item.ser", "item.mucho_gusto", "item.a_que_te_dedicas", "item.ingeniero", "item.en", "item.una", "item.empresa", "item.aleman", "item.de", "item.muy", "item.bien", "item.gracias"], "targetItemIds": ["item.a_que_te_dedicas", "item.en", "item.empresa"], "lines": [{ "speaker": "a", "text": "¡Hola! Me llamo Lucía. ¿Y tú?", "translation": "Merhaba! Benim adım Lucía. Ya sen?" }, { "speaker": "b", "text": "Encantado, Lucía. Soy Mario.", "translation": "Memnun oldum Lucía. Ben Mario." }, { "speaker": "a", "text": "Mucho gusto. ¿A qué te dedicas?", "translation": "Memnun oldum. Ne iş yapıyorsun?" }], "choices": ["Soy ingeniero en una empresa alemana.", "Soy de Madrid.", "Muy bien, gracias."], "answerIndex": 0, "note": "¿A qué te dedicas? mesleği sorar: Soy ingeniero." },
+        { "id": "tr-es.u07.l03.e11", "type": "wordBank", "itemIds": ["item.oficina", "item.ser", "item.grande", "item.y", "item.nuevo"], "targetItemIds": ["item.oficina"], "direction": "toTarget", "prompt": "Ofis büyük ve yeni.", "answer": "La oficina es grande y nueva.", "distractors": ["nuevo", "el", "grandes"] },
+        { "id": "tr-es.u07.l03.e12", "type": "typeAnswer", "itemIds": ["item.a_que_te_dedicas"], "targetItemIds": ["item.a_que_te_dedicas"], "direction": "toTarget", "prompt": "Ne iş yapıyorsun?", "answers": ["¿A qué te dedicas?", "¿Tú a qué te dedicas?"], "feedback": [{ "answer": "¿Qué te dedicas?", "note": "Soru a ile başlar: ¿A qué te dedicas?" }] },
+        { "id": "tr-es.u07.l03.e13", "type": "typeAnswer", "itemIds": ["item.en", "item.hospital"], "targetItemIds": ["item.en", "item.hospital"], "direction": "toTarget", "prompt": "hastanede", "answers": ["en el hospital", "en un hospital"], "feedback": [{ "answer": "en hospital", "note": "İsim artikelsiz kullanılmaz: en el hospital." }, { "answer": "el hospital", "note": "\"-de\" için en gerekir: en el hospital." }] },
+        { "id": "tr-es.u07.l03.e14", "type": "typeAnswer", "itemIds": ["item.en", "item.empresa"], "targetItemIds": ["item.en", "item.empresa"], "direction": "toSource", "prompt": "en la empresa", "answers": ["şirkette", "firmada", "şirketin içinde"] }
+      ]
+    },
+    {
+      "id": "tr-es.u07.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.novio", "item.companyero", "item.jefe", "item.vecino", "item.guapo", "item.joven", "item.pareja"],
+      "exercises": [
+        { "id": "tr-es.u07.l04.e01", "type": "selectMeaning", "itemIds": ["item.vecino"], "targetItemIds": ["item.vecino"], "direction": "toSource", "prompt": "el vecino", "choices": ["komşu", "patron", "garson"], "answerIndex": 0 },
+        { "id": "tr-es.u07.l04.e02", "type": "selectMeaning", "itemIds": ["item.pareja"], "targetItemIds": ["item.pareja"], "direction": "toSource", "prompt": "la pareja", "choices": ["komşu", "çift", "patron"], "answerIndex": 1 },
+        { "id": "tr-es.u07.l04.e03", "type": "selectMeaning", "itemIds": ["item.joven"], "targetItemIds": ["item.joven"], "direction": "toTarget", "prompt": "genç", "choices": ["viejo", "guapo", "joven"], "answerIndex": 2 },
+        { "id": "tr-es.u07.l04.e04", "type": "matchPairs", "itemIds": ["item.novio", "item.companyero", "item.jefe", "item.vecino", "item.guapo"], "targetItemIds": ["item.novio", "item.companyero", "item.jefe", "item.vecino", "item.guapo"], "pairs": [
+          { "itemId": "item.novio", "target": "el novio", "source": "erkek arkadaş (sevgili)" },
+          { "itemId": "item.companyero", "target": "el compañero", "source": "iş arkadaşı" },
+          { "itemId": "item.jefe", "target": "el jefe", "source": "patron" },
+          { "itemId": "item.vecino", "target": "el vecino", "source": "komşu" },
+          { "itemId": "item.guapo", "target": "guapo", "source": "yakışıklı" }
+        ] },
+        { "id": "tr-es.u07.l04.e05", "type": "fillBlank", "itemIds": ["item.vecino", "item.ser", "item.joven"], "targetItemIds": ["item.joven", "item.vecino"], "sentence": "Las vecinas son ___.", "translation": "Komşular genç.", "choices": ["joven", "jóvenes", "jóvenas"], "answers": ["jóvenes"], "feedback": [{ "answer": "joven", "note": "vecinas çoğul: jóvenes." }, { "answer": "jóvenas", "note": "joven iki cinsiyette aynıdır; çoğulu jóvenes." }] },
+        { "id": "tr-es.u07.l04.e06", "type": "fillBlank", "itemIds": ["item.jefe", "item.ser", "item.muy", "item.serio"], "targetItemIds": ["item.jefe"], "sentence": "___ jefa es muy seria.", "translation": "Kadın patron çok ciddi.", "choices": ["El", "La", "Las"], "answers": ["La"], "feedback": [{ "answer": "El", "note": "jefa dişildir: la jefa." }, { "answer": "Las", "note": "Tek kişi: la jefa." }] },
+        { "id": "tr-es.u07.l04.e07", "type": "wordBank", "itemIds": ["item.novio", "item.de", "item.ser", "item.guapo", "item.y", "item.simpatico"], "targetItemIds": ["item.novio", "item.guapo"], "direction": "toTarget", "prompt": "Ana'nın erkek arkadaşı yakışıklı ve cana yakın.", "answer": "El novio de Ana es guapo y simpático.", "distractors": ["guapa", "novia", "los"] },
+        { "id": "tr-es.u07.l04.e08", "type": "wordBank", "itemIds": ["item.companyero", "item.ser", "item.trabajador"], "targetItemIds": ["item.companyero"], "direction": "toTarget", "prompt": "İş arkadaşları çalışkan.", "answer": "Los compañeros son trabajadores.", "distractors": ["trabajador", "compañero", "es"] },
+        { "id": "tr-es.u07.l04.e09", "type": "listenTap", "itemIds": ["item.vecino", "item.ser", "item.una", "item.pareja", "item.joven"], "targetItemIds": ["item.vecino", "item.pareja", "item.joven"], "answer": "Los vecinos son una pareja joven.", "distractors": ["jóvenes", "vecino", "un"], "slowAudio": true },
+        { "id": "tr-es.u07.l04.e10", "type": "speak", "itemIds": ["item.vecino", "item.ser", "item.una", "item.pareja", "item.joven"], "targetItemIds": ["item.vecino", "item.pareja", "item.joven"], "text": "Los vecinos son una pareja joven.", "translation": "Komşular genç bir çift." },
+        { "id": "tr-es.u07.l04.e11", "type": "typeAnswer", "itemIds": ["item.una", "item.pareja", "item.joven"], "targetItemIds": ["item.pareja", "item.joven"], "direction": "toTarget", "prompt": "genç bir çift", "answers": ["una pareja joven", "una joven pareja"], "feedback": [{ "answer": "un pareja joven", "note": "pareja dişildir: una pareja joven." }] },
+        { "id": "tr-es.u07.l04.e12", "type": "typeAnswer", "itemIds": ["item.ser", "item.guapo"], "targetItemIds": ["item.guapo"], "direction": "toTarget", "prompt": "Lucía güzel.", "answers": ["Lucía es guapa.", "Lucía es bonita."], "feedback": [{ "answer": "Lucía es guapo.", "note": "Lucía bir kadın: guapa." }] },
+        { "id": "tr-es.u07.l04.e13", "type": "typeAnswer", "itemIds": ["item.jefe"], "targetItemIds": ["item.jefe"], "direction": "toTarget", "prompt": "patron", "answers": ["el jefe", "la jefa", "un jefe", "una jefa"], "feedback": [{ "answer": "jefe", "note": "İsim artikelsiz kullanılmaz: el jefe ya da la jefa." }] },
+        { "id": "tr-es.u07.l04.e14", "type": "typeAnswer", "itemIds": ["item.vecino"], "targetItemIds": ["item.vecino"], "direction": "toSource", "prompt": "la vecina", "answers": ["komşu", "kadın komşu"] }
+      ]
+    },
+    {
+      "id": "tr-es.u07.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u07.l05.e01", "type": "matchPairs", "itemIds": ["item.medico", "item.abogado", "item.ingeniero", "item.enfermero", "item.policia"], "targetItemIds": ["item.medico", "item.abogado", "item.ingeniero", "item.enfermero", "item.policia"], "pairs": [
+          { "itemId": "item.medico", "target": "el médico", "source": "doktor" },
+          { "itemId": "item.abogado", "target": "el abogado", "source": "avukat" },
+          { "itemId": "item.ingeniero", "target": "el ingeniero", "source": "mühendis" },
+          { "itemId": "item.enfermero", "target": "el enfermero", "source": "hemşire" },
+          { "itemId": "item.policia", "target": "el policía", "source": "polis" }
+        ] },
+        { "id": "tr-es.u07.l05.e02", "type": "matchPairs", "itemIds": ["item.hospital", "item.oficina", "item.colegio", "item.empresa", "item.trabajo"], "targetItemIds": ["item.hospital", "item.oficina", "item.colegio", "item.empresa", "item.trabajo"], "pairs": [
+          { "itemId": "item.hospital", "target": "el hospital", "source": "hastane" },
+          { "itemId": "item.oficina", "target": "la oficina", "source": "ofis" },
+          { "itemId": "item.colegio", "target": "el colegio", "source": "okul" },
+          { "itemId": "item.empresa", "target": "la empresa", "source": "şirket" },
+          { "itemId": "item.trabajo", "target": "el trabajo", "source": "iş" }
+        ] },
+        { "id": "tr-es.u07.l05.e03", "type": "matchPairs", "itemIds": ["item.simpatico", "item.antipatico", "item.perezoso", "item.timido", "item.serio"], "targetItemIds": ["item.simpatico", "item.antipatico", "item.perezoso", "item.timido", "item.serio"], "pairs": [
+          { "itemId": "item.simpatico", "target": "simpático", "source": "cana yakın" },
+          { "itemId": "item.antipatico", "target": "antipático", "source": "sevimsiz" },
+          { "itemId": "item.perezoso", "target": "perezoso", "source": "tembel" },
+          { "itemId": "item.timido", "target": "tímido", "source": "utangaç" },
+          { "itemId": "item.serio", "target": "serio", "source": "ciddi" }
+        ] },
+        { "id": "tr-es.u07.l05.e04", "type": "matchPairs", "itemIds": ["item.novio", "item.companyero", "item.jefe", "item.pareja", "item.joven"], "targetItemIds": ["item.novio", "item.companyero", "item.jefe", "item.pareja", "item.joven"], "pairs": [
+          { "itemId": "item.novio", "target": "el novio", "source": "erkek arkadaş (sevgili)" },
+          { "itemId": "item.companyero", "target": "el compañero", "source": "iş arkadaşı" },
+          { "itemId": "item.jefe", "target": "el jefe", "source": "patron" },
+          { "itemId": "item.pareja", "target": "la pareja", "source": "çift" },
+          { "itemId": "item.joven", "target": "joven", "source": "genç" }
+        ] },
+        { "id": "tr-es.u07.l05.e05", "type": "fillBlank", "itemIds": ["item.ser", "item.una", "item.mujer", "item.muy", "item.trabajador"], "targetItemIds": ["item.trabajador"], "sentence": "Clara es una mujer muy ___.", "translation": "Clara çok çalışkan bir kadın.", "choices": ["trabajador", "trabajadora", "trabajadoras"], "answers": ["trabajadora"], "feedback": [{ "answer": "trabajador", "note": "mujer dişildir: trabajadora." }, { "answer": "trabajadoras", "note": "Tek kişi: trabajadora." }] },
+        { "id": "tr-es.u07.l05.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.enfermero", "item.en", "item.un", "item.hospital"], "targetItemIds": ["item.enfermero"], "sentence": "Mario es ___ en un hospital.", "translation": "Mario bir hastanede hemşire.", "choices": ["un enfermero", "enfermero", "enfermera"], "answers": ["enfermero"], "feedback": [{ "answer": "un enfermero", "note": "Meslek söylerken un / una kullanılmaz: Mario es enfermero." }, { "answer": "enfermera", "note": "Mario bir erkek: enfermero." }] },
+        { "id": "tr-es.u07.l05.e07", "type": "wordBank", "itemIds": ["item.profesor", "item.joven", "item.ser", "item.muy", "item.divertido"], "targetItemIds": ["item.profesor", "item.joven", "item.divertido"], "direction": "toTarget", "prompt": "Genç öğretmenler çok eğlenceli.", "answer": "Los profesores jóvenes son muy divertidos.", "distractors": ["joven", "mucho", "divertido"] },
+        { "id": "tr-es.u07.l05.e08", "type": "wordBank", "itemIds": ["item.vecino", "item.ser", "item.camarero", "item.en", "item.un", "item.restaurante"], "targetItemIds": ["item.vecino", "item.camarero", "item.restaurante"], "direction": "toTarget", "prompt": "Komşu kadın bir restoranda garson.", "answer": "La vecina es camarera en un restaurante.", "distractors": ["una", "camarero", "el"], "feedback": [{ "answer": "La vecina es una camarera en un restaurante.", "note": "Meslek söylerken un / una kullanılmaz: es camarera." }] },
+        { "id": "tr-es.u07.l05.e09", "type": "listenTap", "itemIds": ["item.jefe", "item.de", "item.oficina", "item.ser", "item.guapo", "item.pero", "item.antipatico"], "targetItemIds": ["item.jefe", "item.guapo", "item.antipatico"], "answer": "El jefe de la oficina es guapo, pero antipático.", "distractors": ["guapa", "jefa", "simpático"], "slowAudio": true },
+        { "id": "tr-es.u07.l05.e10", "type": "listenTap", "itemIds": ["item.companyero", "item.de", "item.clase", "item.ser", "item.inteligente"], "targetItemIds": ["item.companyero", "item.inteligente"], "answer": "Los compañeros de clase son inteligentes.", "distractors": ["inteligente", "compañero", "es"], "slowAudio": true },
+        { "id": "tr-es.u07.l05.e11", "type": "dialogue", "itemIds": ["item.ser", "item.medico", "item.no", "item.abogado", "item.y_tu", "item.a_que_te_dedicas", "item.policia", "item.un", "item.turco"], "targetItemIds": ["item.policia", "item.a_que_te_dedicas"], "lines": [{ "speaker": "a", "text": "¿Eres médica?", "translation": "Doktor musun?" }, { "speaker": "b", "text": "No, soy abogada. ¿Y tú, a qué te dedicas?", "translation": "Hayır, avukatım. Ya sen, ne iş yapıyorsun?" }], "choices": ["Soy policía.", "Soy un policía.", "Soy turco."], "answerIndex": 0, "note": "Meslek söylerken un / una kullanılmaz: Soy policía." },
+        { "id": "tr-es.u07.l05.e12", "type": "typeAnswer", "itemIds": ["item.a_que_te_dedicas"], "targetItemIds": ["item.a_que_te_dedicas"], "direction": "toTarget", "prompt": "Ne iş yapıyorsun?", "answers": ["¿A qué te dedicas?", "¿Tú a qué te dedicas?"] },
+        { "id": "tr-es.u07.l05.e13", "type": "typeAnswer", "itemIds": ["item.ser", "item.profesor"], "targetItemIds": ["item.profesor"], "direction": "toTarget", "prompt": "Öğretmenim.", "answers": ["Soy profesor.", "Soy profesora.", "Yo soy profesor.", "Yo soy profesora."], "feedback": [{ "answer": "Soy un profesor.", "note": "Meslek söylerken un / una kullanılmaz: Soy profesor." }, { "answer": "Soy una profesora.", "note": "Meslek söylerken un / una kullanılmaz: Soy profesora." }] },
+        { "id": "tr-es.u07.l05.e14", "type": "typeAnswer", "itemIds": ["item.en", "item.oficina"], "targetItemIds": ["item.en", "item.oficina"], "direction": "toTarget", "prompt": "ofiste", "answers": ["en la oficina", "en una oficina"], "feedback": [{ "answer": "en oficina", "note": "İsim artikelsiz kullanılmaz: en la oficina." }] },
+        { "id": "tr-es.u07.l05.e15", "type": "typeAnswer", "itemIds": ["item.trabajo", "item.ser", "item.muy", "item.interesante"], "targetItemIds": ["item.trabajo"], "direction": "toSource", "prompt": "El trabajo es muy interesante.", "answers": ["İş çok ilginç.", "İş çok ilgi çekici.", "İş çok enteresan."] }
+      ]
+    }
+  ]
+}
