@@ -57,7 +57,7 @@ Phase 1 – language-pair abstraction.
 - [x] Unit 6 Adjetivos y colores
 - [x] Unit 7 Ser: ¿Quién eres?
 - [x] Unit 8 Estar; ¿ser o estar?
-- [ ] Unit 9 La familia: tener, mi, tu, su (with the numbers 11–16, 20, 30)
+- [x] Unit 9 La familia: tener, mi, tu, su (with the numbers 11–16, 20, 30)
 - [ ] Unit 10 Verbos en -ar and the section 2 review
 - [ ] Section 3 Temel 2: units 11–18, one unit per session
 - [x] Before unit 2: verb, plural and adjective forms count as course words and hints (curriculum §8.1)
@@ -114,3 +114,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-22 – Unit 7 – `u07` "Ser: ¿Quién eres?": professions with their feminine, character adjectives, en + place, ¿a qué te dedicas?, people around you; no article with a profession; 30 new items and the first two `dialogue` exercises of the course; feedback for "Soy un profesor" and masculine forms for a woman.
 - 2026-12-22 – Unit 8 – `u08` "Estar; ¿ser o estar?": estar for place and present state, rooms, feelings, abierto/cerrado and other states, listo and aburrido with both verbs, lejos/cerca de, ¿cómo estás?; 28 new items, one dialogue on the phone; feedback for "Soy en Madrid", "Soy cansado" and estar with a profession.
 - 2026-12-22 – Reference sheet "Ser mi estar mı?" – `sheets/ser-estar.json`: 20 sentences in pairs (profession/place, origin/place, character/mood, quality/state, listo and aburrido with both verbs); the drill blanks the verb with the other verb of the pair among the choices, and builds 14 example sentences.
+- 2026-12-22 – Unit 9 – `u09` "La familia: tener, mi, tu, su": family, possessives (mi/mis … nuestro/vuestro), tener for having and for age, marital status, mayor/menor, and the numbers 11–16, 20 and 30 moved from unit 12; 37 new items, one dialogue over a family photo; feedback for "Soy veinte años", tú for tu, an article before a possessive and a singular possessive with a plural.

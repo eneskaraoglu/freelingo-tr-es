@@ -1,0 +1,209 @@
+{
+  "id": "tr-es.u09",
+  "sectionId": "tr-es.s2",
+  "order": 5,
+  "title": "La familia: tener, mi, tu, su",
+  "canDo": "Ailemi tanıtabilir, yaşımı ve sahip olduklarımı söyleyebilirim.",
+  "guidebook": "## Aile\n\n- **el padre** baba, **la madre** anne; ikisi birlikte **los padres** = anne baba\n- **el hermano** erkek kardeş, **la hermana** kız kardeş; **los hermanos** = kardeşler\n- **el abuelo / la abuela**, **el tío / la tía**, **el primo / la prima**\n\nTürkçede amca ile dayı, teyze ile hala ayrıdır; İspanyolcada tek kelime var: **el tío**, **la tía**.\n\n## tener\n\n**tener** = sahip olmak. Türkçedeki \"-im var\" kalıbının karşılığıdır:\n\n- yo **tengo**, tú **tienes**, él / ella / usted **tiene**\n- nosotros **tenemos**, vosotros **tenéis**, ellos / ustedes **tienen**\n\n*Tengo dos hermanos.* = İki kardeşim var. *No tengo coche.* = Arabam yok.\n\n## Yaş\n\nİspanyolcada yaş \"olunmaz\", yaşa \"sahip olunur\": **Tengo veinte años.** = Yirmi yaşındayım.\n\n*¿Cuántos años tienes?* = Kaç yaşındasın?\n\n## Benim, senin, onun\n\n- **mi, tu, su**: yalnızca sayıya uyar: *mi hermano, mis hermanos*\n- **nuestro, vuestro**: cinsiyete de uyar: *nuestra casa, nuestros amigos*\n- **su** = onun, onların, sizin (usted / ustedes): *su coche*\n\nİyelikten önce artikel gelmez: *la mi casa* değil, **mi casa**.\n\n## Medeni durum, abi ve küçük kardeş\n\n- *Estoy soltero / soltera, casado / casada, divorciado / divorciada.*\n- **mayor** yaşça büyük, **menor** yaşça küçük: *mi hermano mayor* = ağabeyim, *mi hermana menor* = küçük kız kardeşim.\n\n## Sayılar 11–30\n\n- **once** 11, **doce** 12, **trece** 13, **catorce** 14, **quince** 15, **dieciséis** 16\n- **veinte** 20, **treinta** 30\n\n16'dan sonra on + sayı birleşir: *diecisiete* 17, *dieciocho* 18, *diecinueve* 19. 21–29 arası da tek kelimedir: *veintiuno* 21, *veintidós* 22, *veinticinco* 25.\n\n## Türkçe konuşanlar için dikkat\n\n- *Soy veinte años* denmez: **Tengo veinte años.**\n- **tu** (aksansız) = senin, **tú** (aksanlı) = sen: *tu casa*, *tú eres*.\n- İyelik, sahip olana değil sahip olunan şeye uyar: *Ana'nın kardeşleri* = **sus hermanos**.\n- \"Evim var\" derken ayrıca *mi* gerekmez: **Tengo una casa.**\n- Latin Amerika'da *el piso* yerine *el departamento* ya da *el apartamento* denir.",
+  "lessons": [
+    {
+      "id": "tr-es.u09.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.familia", "item.padre", "item.madre", "item.hermano", "item.abuelo", "item.tio", "item.primo", "item.marido"],
+      "exercises": [
+        { "id": "tr-es.u09.l01.e01", "type": "selectMeaning", "itemIds": ["item.abuelo"], "targetItemIds": ["item.abuelo"], "direction": "toSource", "prompt": "el abuelo", "choices": ["baba", "dede", "amca, dayı"], "answerIndex": 1 },
+        { "id": "tr-es.u09.l01.e02", "type": "selectMeaning", "itemIds": ["item.marido"], "targetItemIds": ["item.marido"], "direction": "toSource", "prompt": "el marido", "choices": ["erkek kardeş", "kuzen", "koca"], "answerIndex": 2 },
+        { "id": "tr-es.u09.l01.e03", "type": "selectMeaning", "itemIds": ["item.madre"], "targetItemIds": ["item.madre"], "direction": "toTarget", "prompt": "anne", "choices": ["la madre", "el padre", "la familia"], "answerIndex": 0 },
+        { "id": "tr-es.u09.l01.e04", "type": "matchPairs", "itemIds": ["item.padre", "item.madre", "item.hermano", "item.abuelo", "item.tio"], "targetItemIds": ["item.padre", "item.madre", "item.hermano", "item.abuelo", "item.tio"], "pairs": [
+          { "itemId": "item.padre", "target": "el padre", "source": "baba" },
+          { "itemId": "item.madre", "target": "la madre", "source": "anne" },
+          { "itemId": "item.hermano", "target": "el hermano", "source": "erkek kardeş" },
+          { "itemId": "item.abuelo", "target": "el abuelo", "source": "dede" },
+          { "itemId": "item.tio", "target": "el tío", "source": "amca, dayı" }
+        ] },
+        { "id": "tr-es.u09.l01.e05", "type": "matchPairs", "itemIds": ["item.familia", "item.primo", "item.marido", "item.hijo", "item.vecino"], "targetItemIds": ["item.familia", "item.primo", "item.marido"], "pairs": [
+          { "itemId": "item.familia", "target": "la familia", "source": "aile" },
+          { "itemId": "item.primo", "target": "el primo", "source": "kuzen" },
+          { "itemId": "item.marido", "target": "el marido", "source": "koca" },
+          { "itemId": "item.hijo", "target": "el hijo", "source": "oğul" },
+          { "itemId": "item.vecino", "target": "el vecino", "source": "komşu" }
+        ] },
+        { "id": "tr-es.u09.l01.e06", "type": "fillBlank", "itemIds": ["item.padre", "item.de", "item.ser", "item.espanyol"], "targetItemIds": ["item.padre"], "sentence": "___ de Ana son españoles.", "translation": "Ana'nın annesi ve babası İspanyol.", "choices": ["El padre", "Los padres", "Las madres"], "answers": ["Los padres"], "feedback": [{ "answer": "El padre", "note": "son çoğul; anne ve baba birlikte: los padres." }, { "answer": "Las madres", "note": "Anne ve baba birlikte eril çoğul: los padres." }] },
+        { "id": "tr-es.u09.l01.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.hermano", "item.de"], "targetItemIds": ["item.hermano"], "sentence": "Lucía es la ___ de Mario.", "translation": "Lucía, Mario'nun kız kardeşi.", "choices": ["hermano", "hermana", "hermanas"], "answers": ["hermana"], "feedback": [{ "answer": "hermano", "note": "Lucía bir kadın: la hermana." }, { "answer": "hermanas", "note": "Tek kişi: la hermana." }] },
+        { "id": "tr-es.u09.l01.e08", "type": "wordBank", "itemIds": ["item.madre", "item.estar", "item.en", "item.oficina", "item.y", "item.abuelo", "item.en_casa"], "targetItemIds": ["item.madre", "item.abuelo"], "direction": "toTarget", "prompt": "Anne ofiste, dede evde.", "answer": "La madre está en la oficina y el abuelo está en casa.", "distractors": ["es", "padre", "abuela"] },
+        { "id": "tr-es.u09.l01.e09", "type": "listenTap", "itemIds": ["item.familia", "item.de", "item.ser", "item.muy", "item.grande"], "targetItemIds": ["item.familia"], "answer": "La familia de Ana es muy grande.", "distractors": ["grandes", "un", "está"], "slowAudio": true },
+        { "id": "tr-es.u09.l01.e10", "type": "speak", "itemIds": ["item.familia", "item.de", "item.ser", "item.muy", "item.grande"], "targetItemIds": ["item.familia"], "text": "La familia de Ana es muy grande.", "translation": "Ana'nın ailesi çok büyük." },
+        { "id": "tr-es.u09.l01.e11", "type": "wordBank", "itemIds": ["item.marido", "item.de", "item.ser", "item.medico"], "targetItemIds": ["item.marido"], "direction": "toTarget", "prompt": "Ana'nın kocası doktor.", "answer": "El marido de Ana es médico.", "distractors": ["un", "está", "médica"], "feedback": [{ "answer": "El marido de Ana es un médico.", "note": "Meslek söylerken un kullanılmaz: es médico." }] },
+        { "id": "tr-es.u09.l01.e12", "type": "typeAnswer", "itemIds": ["item.hermano"], "targetItemIds": ["item.hermano"], "direction": "toTarget", "prompt": "kız kardeş", "answers": ["la hermana", "una hermana"], "feedback": [{ "answer": "el hermana", "note": "hermana dişildir: la hermana." }, { "answer": "el hermano", "note": "el hermano erkek kardeştir: la hermana." }] },
+        { "id": "tr-es.u09.l01.e13", "type": "typeAnswer", "itemIds": ["item.tio", "item.de"], "targetItemIds": ["item.tio"], "direction": "toTarget", "prompt": "Mario'nun amcası", "answers": ["el tío de Mario"], "feedback": [{ "answer": "la tía de Mario", "note": "la tía teyze ya da haladır: el tío." }, { "answer": "Mario tío", "note": "\"-nın\" için de kullanılır: el tío de Mario." }] },
+        { "id": "tr-es.u09.l01.e14", "type": "typeAnswer", "itemIds": ["item.primo"], "targetItemIds": ["item.primo"], "direction": "toSource", "prompt": "los primos", "answers": ["kuzenler"] }
+      ]
+    },
+    {
+      "id": "tr-es.u09.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.mi", "item.tu_poss", "item.su", "item.nuestro", "item.vuestro", "item.papa", "item.mama"],
+      "exercises": [
+        { "id": "tr-es.u09.l02.e01", "type": "selectMeaning", "itemIds": ["item.su"], "targetItemIds": ["item.su"], "direction": "toSource", "prompt": "su", "choices": ["benim", "senin", "onun"], "answerIndex": 2 },
+        { "id": "tr-es.u09.l02.e02", "type": "selectMeaning", "itemIds": ["item.nuestro"], "targetItemIds": ["item.nuestro"], "direction": "toSource", "prompt": "nuestro", "choices": ["bizim", "sizin (samimi)", "onun"], "answerIndex": 0 },
+        { "id": "tr-es.u09.l02.e03", "type": "selectMeaning", "itemIds": ["item.mi"], "targetItemIds": ["item.mi"], "direction": "toTarget", "prompt": "benim", "choices": ["tu", "mi", "nuestro"], "answerIndex": 1 },
+        { "id": "tr-es.u09.l02.e04", "type": "matchPairs", "itemIds": ["item.mi", "item.tu_poss", "item.nuestro", "item.papa", "item.mama"], "targetItemIds": ["item.mi", "item.tu_poss", "item.nuestro", "item.papa", "item.mama"], "pairs": [
+          { "itemId": "item.mi", "target": "mi", "source": "benim" },
+          { "itemId": "item.tu_poss", "target": "tu", "source": "senin" },
+          { "itemId": "item.nuestro", "target": "nuestro", "source": "bizim" },
+          { "itemId": "item.papa", "target": "papá", "source": "baba (samimi)" },
+          { "itemId": "item.mama", "target": "mamá", "source": "anne (samimi)" }
+        ] },
+        { "id": "tr-es.u09.l02.e05", "type": "fillBlank", "itemIds": ["item.mi", "item.padre", "item.ser", "item.turco"], "targetItemIds": ["item.mi"], "sentence": "___ padres son turcos.", "translation": "Annem babam Türk.", "choices": ["Mi", "Mis", "Tus"], "answers": ["Mis"], "feedback": [{ "answer": "Mi", "note": "padres çoğul: mis padres." }, { "answer": "Tus", "note": "tus = senin; benim: mis padres." }] },
+        { "id": "tr-es.u09.l02.e06", "type": "fillBlank", "itemIds": ["item.donde_q", "item.estar", "item.tu_poss", "item.hermano"], "targetItemIds": ["item.tu_poss"], "sentence": "¿Dónde está ___ hermano?", "translation": "Kardeşin nerede?", "choices": ["tú", "tu", "tus"], "answers": ["tu"], "feedback": [{ "answer": "tú", "note": "Aksanlı tú \"sen\" demektir; senin: tu hermano." }, { "answer": "tus", "note": "Tek kardeş: tu hermano." }] },
+        { "id": "tr-es.u09.l02.e07", "type": "wordBank", "itemIds": ["item.nuestro", "item.casa", "item.ser", "item.pequenyo"], "targetItemIds": ["item.nuestro"], "direction": "toTarget", "prompt": "Evimiz küçük.", "answer": "Nuestra casa es pequeña.", "distractors": ["nuestro", "pequeño", "la"], "feedback": [{ "answer": "La nuestra casa es pequeña.", "note": "İyelikten önce artikel gelmez: nuestra casa." }] },
+        { "id": "tr-es.u09.l02.e08", "type": "wordBank", "itemIds": ["item.vuestro", "item.coche", "item.ser", "item.nuevo"], "targetItemIds": ["item.vuestro"], "direction": "toTarget", "prompt": "Sizin arabanız yeni. (samimi)", "answer": "Vuestro coche es nuevo.", "distractors": ["vuestra", "nueva", "su"] },
+        { "id": "tr-es.u09.l02.e09", "type": "listenTap", "itemIds": ["item.mama", "item.y", "item.papa", "item.estar", "item.en", "item.salon"], "targetItemIds": ["item.mama", "item.papa"], "answer": "Mamá y papá están en el salón.", "distractors": ["son", "la", "mi"], "slowAudio": true },
+        { "id": "tr-es.u09.l02.e10", "type": "speak", "itemIds": ["item.mama", "item.y", "item.papa", "item.estar", "item.en", "item.salon"], "targetItemIds": ["item.mama", "item.papa"], "text": "Mamá y papá están en el salón.", "translation": "Annem ve babam salonda." },
+        { "id": "tr-es.u09.l02.e11", "type": "typeAnswer", "itemIds": ["item.mi", "item.familia"], "targetItemIds": ["item.mi"], "direction": "toTarget", "prompt": "benim ailem", "answers": ["mi familia"], "feedback": [{ "answer": "la mi familia", "note": "İyelikten önce artikel gelmez: mi familia." }, { "answer": "mis familia", "note": "Tek aile: mi familia." }] },
+        { "id": "tr-es.u09.l02.e12", "type": "typeAnswer", "itemIds": ["item.mi", "item.hermano", "item.estar", "item.en_casa"], "targetItemIds": ["item.mi"], "direction": "toTarget", "prompt": "Kardeşlerim evde.", "answers": ["Mis hermanos están en casa.", "Mis hermanas están en casa."], "feedback": [{ "answer": "Mi hermanos están en casa.", "note": "hermanos çoğul: mis hermanos." }, { "answer": "Mis hermanos son en casa.", "note": "Yer için estar kullanılır: están en casa." }] },
+        { "id": "tr-es.u09.l02.e13", "type": "typeAnswer", "itemIds": ["item.su", "item.marido"], "targetItemIds": ["item.su"], "direction": "toTarget", "prompt": "onun kocası", "answers": ["su marido"], "feedback": [{ "answer": "sus marido", "note": "Tek kişi: su marido." }, { "answer": "el su marido", "note": "İyelikten önce artikel gelmez: su marido." }] },
+        { "id": "tr-es.u09.l02.e14", "type": "typeAnswer", "itemIds": ["item.tu_poss", "item.primo"], "targetItemIds": ["item.tu_poss"], "direction": "toSource", "prompt": "tus primos", "answers": ["kuzenlerin", "senin kuzenlerin"] }
+      ]
+    },
+    {
+      "id": "tr-es.u09.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.tener", "item.anyo", "item.cuantos_anyos_tienes", "item.piso", "item.jardin", "item.cumpleanyos", "item.regalo"],
+      "exercises": [
+        { "id": "tr-es.u09.l03.e01", "type": "selectMeaning", "itemIds": ["item.anyo"], "targetItemIds": ["item.anyo"], "direction": "toSource", "prompt": "el año", "choices": ["yıl", "ay (takvim)", "gün"], "answerIndex": 0 },
+        { "id": "tr-es.u09.l03.e02", "type": "selectMeaning", "itemIds": ["item.piso"], "targetItemIds": ["item.piso"], "direction": "toSource", "prompt": "el piso", "choices": ["bahçe", "daire", "ofis"], "answerIndex": 1 },
+        { "id": "tr-es.u09.l03.e03", "type": "selectMeaning", "itemIds": ["item.regalo"], "targetItemIds": ["item.regalo"], "direction": "toTarget", "prompt": "hediye", "choices": ["el cumpleaños", "el bolso", "el regalo"], "answerIndex": 2 },
+        { "id": "tr-es.u09.l03.e04", "type": "matchPairs", "itemIds": ["item.tener", "item.piso", "item.jardin", "item.cumpleanyos", "item.regalo"], "targetItemIds": ["item.tener", "item.piso", "item.jardin", "item.cumpleanyos", "item.regalo"], "pairs": [
+          { "itemId": "item.tener", "target": "tener", "source": "sahip olmak" },
+          { "itemId": "item.piso", "target": "el piso", "source": "daire" },
+          { "itemId": "item.jardin", "target": "el jardín", "source": "bahçe" },
+          { "itemId": "item.cumpleanyos", "target": "el cumpleaños", "source": "doğum günü" },
+          { "itemId": "item.regalo", "target": "el regalo", "source": "hediye" }
+        ] },
+        { "id": "tr-es.u09.l03.e05", "type": "fillBlank", "itemIds": ["item.mi", "item.hijo", "item.tener", "item.ocho", "item.anyo"], "targetItemIds": ["item.tener", "item.anyo"], "sentence": "Mi hija ___ ocho años.", "translation": "Kızım sekiz yaşında.", "choices": ["es", "tiene", "está"], "answers": ["tiene"], "feedback": [{ "answer": "es", "note": "Yaş için tener kullanılır: tiene ocho años." }, { "answer": "está", "note": "Yaş için tener kullanılır: tiene ocho años." }] },
+        { "id": "tr-es.u09.l03.e06", "type": "fillBlank", "itemIds": ["item.nosotros", "item.tener", "item.un", "item.piso", "item.en"], "targetItemIds": ["item.tener", "item.piso"], "sentence": "Nosotros ___ un piso en Madrid.", "translation": "Bizim Madrid'de bir dairemiz var.", "choices": ["tienen", "tenemos", "tenéis"], "answers": ["tenemos"], "feedback": [{ "answer": "tienen", "note": "tienen ellos içindir; nosotros: tenemos." }, { "answer": "tenéis", "note": "tenéis vosotros içindir; nosotros: tenemos." }] },
+        { "id": "tr-es.u09.l03.e07", "type": "wordBank", "itemIds": ["item.tener", "item.un", "item.gato", "item.y", "item.dos", "item.perro"], "targetItemIds": ["item.tener"], "direction": "toTarget", "prompt": "Bir kedim ve iki köpeğim var.", "answer": "Tengo un gato y dos perros.", "distractors": ["tiene", "soy", "perro"] },
+        { "id": "tr-es.u09.l03.e08", "type": "listenTap", "itemIds": ["item.cuantos_anyos_tienes", "item.tener", "item.diez", "item.anyo"], "targetItemIds": ["item.cuantos_anyos_tienes", "item.tener", "item.anyo"], "answer": "¿Cuántos años tienes? Tengo diez años.", "distractors": ["tiene", "eres", "cuántas"], "slowAudio": true },
+        { "id": "tr-es.u09.l03.e09", "type": "speak", "itemIds": ["item.cuantos_anyos_tienes", "item.tener", "item.diez", "item.anyo"], "targetItemIds": ["item.cuantos_anyos_tienes", "item.tener", "item.anyo"], "text": "¿Cuántos años tienes? Tengo diez años.", "translation": "Kaç yaşındasın? On yaşındayım." },
+        { "id": "tr-es.u09.l03.e10", "type": "wordBank", "itemIds": ["item.hoy", "item.ser", "item.cumpleanyos", "item.de"], "targetItemIds": ["item.cumpleanyos"], "direction": "toTarget", "prompt": "Bugün Ana'nın doğum günü.", "answer": "Hoy es el cumpleaños de Ana.", "distractors": ["está", "la", "tiene"] },
+        { "id": "tr-es.u09.l03.e11", "type": "typeAnswer", "itemIds": ["item.tener", "item.un", "item.jardin"], "targetItemIds": ["item.tener", "item.jardin"], "direction": "toTarget", "prompt": "Bir bahçemiz var.", "answers": ["Tenemos un jardín.", "Nosotros tenemos un jardín."], "feedback": [{ "answer": "Tenemos una jardín.", "note": "jardín erildir: un jardín." }, { "answer": "Tienen un jardín.", "note": "biz: tenemos." }] },
+        { "id": "tr-es.u09.l03.e12", "type": "typeAnswer", "itemIds": ["item.cuantos_anyos_tienes"], "targetItemIds": ["item.cuantos_anyos_tienes"], "direction": "toTarget", "prompt": "Kaç yaşındasın?", "answers": ["¿Cuántos años tienes?", "¿Tú cuántos años tienes?"], "feedback": [{ "answer": "¿Cuántos años eres?", "note": "Yaş için tener kullanılır: ¿Cuántos años tienes?" }, { "answer": "¿Cuántos años estás?", "note": "Yaş için tener kullanılır: ¿Cuántos años tienes?" }] },
+        { "id": "tr-es.u09.l03.e13", "type": "typeAnswer", "itemIds": ["item.tener", "item.seis", "item.anyo"], "targetItemIds": ["item.tener", "item.anyo"], "direction": "toTarget", "prompt": "Altı yaşındayım.", "answers": ["Tengo seis años.", "Yo tengo seis años.", "Tengo 6 años."], "feedback": [{ "answer": "Soy seis años.", "note": "Yaş için tener kullanılır: Tengo seis años." }, { "answer": "Tengo seis año.", "note": "Sayıdan sonra isim çoğul olur: seis años." }] },
+        { "id": "tr-es.u09.l03.e14", "type": "typeAnswer", "itemIds": ["item.un", "item.regalo"], "targetItemIds": ["item.regalo"], "direction": "toSource", "prompt": "un regalo", "answers": ["bir hediye", "hediye", "bir armağan", "armağan"] }
+      ]
+    },
+    {
+      "id": "tr-es.u09.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.soltero", "item.casado", "item.divorciado", "item.mayor", "item.menor", "item.bebe", "item.juntos"],
+      "exercises": [
+        { "id": "tr-es.u09.l04.e01", "type": "selectMeaning", "itemIds": ["item.casado"], "targetItemIds": ["item.casado"], "direction": "toSource", "prompt": "casado", "choices": ["yorgun", "evli", "bekâr"], "answerIndex": 1 },
+        { "id": "tr-es.u09.l04.e02", "type": "selectMeaning", "itemIds": ["item.mayor"], "targetItemIds": ["item.mayor"], "direction": "toSource", "prompt": "mayor", "choices": ["yaşça küçük", "genç", "yaşça büyük"], "answerIndex": 2 },
+        { "id": "tr-es.u09.l04.e03", "type": "selectMeaning", "itemIds": ["item.divorciado"], "targetItemIds": ["item.divorciado"], "direction": "toTarget", "prompt": "boşanmış", "choices": ["divorciado", "soltero", "casado"], "answerIndex": 0 },
+        { "id": "tr-es.u09.l04.e04", "type": "matchPairs", "itemIds": ["item.soltero", "item.casado", "item.mayor", "item.menor", "item.bebe"], "targetItemIds": ["item.soltero", "item.casado", "item.mayor", "item.menor", "item.bebe"], "pairs": [
+          { "itemId": "item.soltero", "target": "soltero", "source": "bekâr" },
+          { "itemId": "item.casado", "target": "casado", "source": "evli" },
+          { "itemId": "item.mayor", "target": "mayor", "source": "yaşça büyük" },
+          { "itemId": "item.menor", "target": "menor", "source": "yaşça küçük" },
+          { "itemId": "item.bebe", "target": "el bebé", "source": "bebek" }
+        ] },
+        { "id": "tr-es.u09.l04.e05", "type": "fillBlank", "itemIds": ["item.mi", "item.hermano", "item.estar", "item.casado"], "targetItemIds": ["item.casado"], "sentence": "Mi hermana ___ casada.", "translation": "Kız kardeşim evli.", "choices": ["tiene", "está", "están"], "answers": ["está"], "feedback": [{ "answer": "tiene", "note": "Medeni durum estar ile söylenir: está casada." }, { "answer": "están", "note": "Tek kişi: está." }] },
+        { "id": "tr-es.u09.l04.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.mi", "item.hermano", "item.mayor"], "targetItemIds": ["item.mayor"], "sentence": "Son mis hermanos ___.", "translation": "Bunlar ağabeylerim.", "choices": ["mayor", "mayores", "menores"], "answers": ["mayores"], "feedback": [{ "answer": "mayor", "note": "hermanos çoğul: mayores." }, { "answer": "menores", "note": "menor yaşça küçük; ağabey: hermano mayor." }] },
+        { "id": "tr-es.u09.l04.e07", "type": "wordBank", "itemIds": ["item.mi", "item.hermano", "item.mayor", "item.estar", "item.soltero"], "targetItemIds": ["item.soltero", "item.mayor"], "direction": "toTarget", "prompt": "Ağabeyim bekâr.", "answer": "Mi hermano mayor está soltero.", "distractors": ["soltera", "tiene", "menor"] },
+        { "id": "tr-es.u09.l04.e08", "type": "wordBank", "itemIds": ["item.bebe", "item.ser", "item.muy", "item.pequenyo"], "targetItemIds": ["item.bebe"], "direction": "toTarget", "prompt": "Bebek çok küçük.", "answer": "El bebé es muy pequeño.", "distractors": ["mucho", "pequeña", "la"] },
+        { "id": "tr-es.u09.l04.e09", "type": "listenTap", "itemIds": ["item.mi", "item.padre", "item.estar", "item.juntos", "item.en", "item.foto"], "targetItemIds": ["item.juntos"], "answer": "Mis padres están juntos en la foto.", "distractors": ["son", "mi", "el"], "slowAudio": true },
+        { "id": "tr-es.u09.l04.e10", "type": "speak", "itemIds": ["item.mi", "item.padre", "item.estar", "item.juntos", "item.en", "item.foto"], "targetItemIds": ["item.juntos"], "text": "Mis padres están juntos en la foto.", "translation": "Annem babam fotoğrafta birlikte." },
+        { "id": "tr-es.u09.l04.e11", "type": "dialogue", "itemIds": ["item.ser", "item.una", "item.foto", "item.de", "item.tu_poss", "item.familia", "item.si", "item.aqui", "item.estar", "item.mi", "item.padre", "item.y", "item.hermano", "item.menor", "item.cuantos", "item.anyo", "item.tener", "item.nueve"], "targetItemIds": ["item.menor"], "lines": [{ "speaker": "a", "text": "¿Es una foto de tu familia?", "translation": "Bu, ailenin fotoğrafı mı?" }, { "speaker": "b", "text": "Sí, aquí están mis padres y mi hermana menor.", "translation": "Evet, burada annem babam ve küçük kız kardeşim var." }, { "speaker": "a", "text": "¿Cuántos años tiene tu hermana?", "translation": "Kız kardeşin kaç yaşında?" }], "choices": ["Tiene nueve años.", "Es nueve años.", "Tiene nueve hermanos."], "answerIndex": 0, "note": "Yaş için tener kullanılır: Tiene nueve años." },
+        { "id": "tr-es.u09.l04.e12", "type": "typeAnswer", "itemIds": ["item.estar", "item.divorciado"], "targetItemIds": ["item.divorciado"], "direction": "toTarget", "prompt": "Ana boşanmış.", "answers": ["Ana está divorciada.", "Ana es divorciada."], "feedback": [{ "answer": "Ana está divorciado.", "note": "Ana bir kadın: divorciada." }] },
+        { "id": "tr-es.u09.l04.e13", "type": "typeAnswer", "itemIds": ["item.estar", "item.juntos"], "targetItemIds": ["item.juntos"], "direction": "toTarget", "prompt": "Birlikteyiz.", "answers": ["Estamos juntos.", "Estamos juntas.", "Nosotros estamos juntos.", "Nosotras estamos juntas."], "feedback": [{ "answer": "Somos juntos.", "note": "Şu andaki durum için estar kullanılır: Estamos juntos." }] },
+        { "id": "tr-es.u09.l04.e14", "type": "typeAnswer", "itemIds": ["item.mi", "item.hermano", "item.menor"], "targetItemIds": ["item.menor"], "direction": "toSource", "prompt": "mi hermana menor", "answers": ["küçük kız kardeşim", "benim küçük kız kardeşim", "kız kardeşim"] }
+      ]
+    },
+    {
+      "id": "tr-es.u09.l05",
+      "order": 5,
+      "kind": "learn",
+      "newItemIds": ["item.once", "item.doce", "item.trece", "item.catorce", "item.quince", "item.dieciseis", "item.veinte", "item.treinta"],
+      "exercises": [
+        { "id": "tr-es.u09.l05.e01", "type": "selectMeaning", "itemIds": ["item.once"], "targetItemIds": ["item.once"], "direction": "toSource", "prompt": "once", "choices": ["on iki", "bir", "on bir"], "answerIndex": 2 },
+        { "id": "tr-es.u09.l05.e02", "type": "selectMeaning", "itemIds": ["item.quince"], "targetItemIds": ["item.quince"], "direction": "toSource", "prompt": "quince", "choices": ["on beş", "beş", "on dört"], "answerIndex": 0 },
+        { "id": "tr-es.u09.l05.e03", "type": "selectMeaning", "itemIds": ["item.veinte"], "targetItemIds": ["item.veinte"], "direction": "toTarget", "prompt": "yirmi", "choices": ["treinta", "veinte", "diez"], "answerIndex": 1 },
+        { "id": "tr-es.u09.l05.e04", "type": "matchPairs", "itemIds": ["item.once", "item.doce", "item.trece", "item.catorce", "item.quince"], "targetItemIds": ["item.once", "item.doce", "item.trece", "item.catorce", "item.quince"], "pairs": [
+          { "itemId": "item.once", "target": "once", "source": "on bir" },
+          { "itemId": "item.doce", "target": "doce", "source": "on iki" },
+          { "itemId": "item.trece", "target": "trece", "source": "on üç" },
+          { "itemId": "item.catorce", "target": "catorce", "source": "on dört" },
+          { "itemId": "item.quince", "target": "quince", "source": "on beş" }
+        ] },
+        { "id": "tr-es.u09.l05.e05", "type": "matchPairs", "itemIds": ["item.dieciseis", "item.veinte", "item.treinta", "item.diez", "item.seis"], "targetItemIds": ["item.dieciseis", "item.veinte", "item.treinta"], "pairs": [
+          { "itemId": "item.dieciseis", "target": "dieciséis", "source": "on altı" },
+          { "itemId": "item.veinte", "target": "veinte", "source": "yirmi" },
+          { "itemId": "item.treinta", "target": "treinta", "source": "otuz" },
+          { "itemId": "item.diez", "target": "diez", "source": "on" },
+          { "itemId": "item.seis", "target": "seis", "source": "altı" }
+        ] },
+        { "id": "tr-es.u09.l05.e06", "type": "fillBlank", "itemIds": ["item.tener", "item.veinte", "item.anyo"], "targetItemIds": ["item.veinte"], "sentence": "Tengo ___ años.", "translation": "Yirmi yaşındayım.", "choices": ["veinte", "treinta", "doce"], "answers": ["veinte"], "feedback": [{ "answer": "treinta", "note": "treinta = 30; 20: veinte." }, { "answer": "doce", "note": "doce = 12; 20: veinte." }] },
+        { "id": "tr-es.u09.l05.e07", "type": "fillBlank", "itemIds": ["item.profesor", "item.tener", "item.treinta", "item.anyo"], "targetItemIds": ["item.treinta"], "sentence": "El profesor ___ treinta años.", "translation": "Öğretmen otuz yaşında.", "choices": ["es", "tiene", "está"], "answers": ["tiene"], "feedback": [{ "answer": "es", "note": "Yaş için tener kullanılır: tiene treinta años." }, { "answer": "está", "note": "Yaş için tener kullanılır: tiene treinta años." }] },
+        { "id": "tr-es.u09.l05.e08", "type": "wordBank", "itemIds": ["item.mi", "item.primo", "item.tener", "item.dieciseis", "item.anyo"], "targetItemIds": ["item.dieciseis"], "direction": "toTarget", "prompt": "Kuzenim on altı yaşında.", "answer": "Mi primo tiene dieciséis años.", "distractors": ["es", "año", "seis"], "feedback": [{ "answer": "Mi primo es dieciséis años.", "note": "Yaş için tener kullanılır: tiene dieciséis años." }] },
+        { "id": "tr-es.u09.l05.e09", "type": "listenTap", "itemIds": ["item.once", "item.doce", "item.trece", "item.y", "item.catorce"], "targetItemIds": ["item.once", "item.doce", "item.trece", "item.catorce"], "answer": "Once, doce, trece y catorce.", "distractors": ["dos", "tres", "cuatro"], "slowAudio": true },
+        { "id": "tr-es.u09.l05.e10", "type": "speak", "itemIds": ["item.once", "item.doce", "item.trece", "item.y", "item.catorce"], "targetItemIds": ["item.once", "item.doce", "item.trece", "item.catorce"], "text": "Once, doce, trece y catorce.", "translation": "On bir, on iki, on üç ve on dört." },
+        { "id": "tr-es.u09.l05.e11", "type": "wordBank", "itemIds": ["item.ser", "item.quince", "item.estudiante", "item.y", "item.dos", "item.profesor"], "targetItemIds": ["item.quince"], "direction": "toTarget", "prompt": "On beş öğrenci ve iki öğretmeniz.", "answer": "Somos quince estudiantes y dos profesores.", "distractors": ["cinco", "estudiante", "tenemos"] },
+        { "id": "tr-es.u09.l05.e12", "type": "typeAnswer", "itemIds": ["item.catorce"], "targetItemIds": ["item.catorce"], "direction": "toTarget", "prompt": "on dört", "answers": ["catorce", "14"], "feedback": [{ "answer": "diez y cuatro", "note": "11'den 15'e kadar sayılar ayrı birer kelimedir: catorce." }] },
+        { "id": "tr-es.u09.l05.e13", "type": "typeAnswer", "itemIds": ["item.tener", "item.treinta", "item.anyo"], "targetItemIds": ["item.treinta"], "direction": "toTarget", "prompt": "Otuz yaşındayım.", "answers": ["Tengo treinta años.", "Yo tengo treinta años.", "Tengo 30 años."], "feedback": [{ "answer": "Soy treinta años.", "note": "Yaş için tener kullanılır: Tengo treinta años." }, { "answer": "Estoy treinta años.", "note": "Yaş için tener kullanılır: Tengo treinta años." }] },
+        { "id": "tr-es.u09.l05.e14", "type": "typeAnswer", "itemIds": ["item.dieciseis"], "targetItemIds": ["item.dieciseis"], "direction": "toSource", "prompt": "dieciséis", "answers": ["on altı", "16"] }
+      ]
+    },
+    {
+      "id": "tr-es.u09.l06",
+      "order": 6,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u09.l06.e01", "type": "matchPairs", "itemIds": ["item.padre", "item.madre", "item.hermano", "item.abuelo", "item.marido"], "targetItemIds": ["item.padre", "item.madre", "item.hermano", "item.abuelo", "item.marido"], "pairs": [
+          { "itemId": "item.padre", "target": "el padre", "source": "baba" },
+          { "itemId": "item.madre", "target": "la madre", "source": "anne" },
+          { "itemId": "item.hermano", "target": "el hermano", "source": "erkek kardeş" },
+          { "itemId": "item.abuelo", "target": "el abuelo", "source": "dede" },
+          { "itemId": "item.marido", "target": "el marido", "source": "koca" }
+        ] },
+        { "id": "tr-es.u09.l06.e02", "type": "matchPairs", "itemIds": ["item.anyo", "item.cumpleanyos", "item.regalo", "item.piso", "item.jardin"], "targetItemIds": ["item.anyo", "item.cumpleanyos", "item.regalo", "item.piso", "item.jardin"], "pairs": [
+          { "itemId": "item.anyo", "target": "el año", "source": "yıl" },
+          { "itemId": "item.cumpleanyos", "target": "el cumpleaños", "source": "doğum günü" },
+          { "itemId": "item.regalo", "target": "el regalo", "source": "hediye" },
+          { "itemId": "item.piso", "target": "el piso", "source": "daire" },
+          { "itemId": "item.jardin", "target": "el jardín", "source": "bahçe" }
+        ] },
+        { "id": "tr-es.u09.l06.e03", "type": "matchPairs", "itemIds": ["item.once", "item.trece", "item.quince", "item.treinta", "item.dieciseis"], "targetItemIds": ["item.once", "item.trece", "item.quince", "item.treinta", "item.dieciseis"], "pairs": [
+          { "itemId": "item.once", "target": "once", "source": "on bir" },
+          { "itemId": "item.trece", "target": "trece", "source": "on üç" },
+          { "itemId": "item.quince", "target": "quince", "source": "on beş" },
+          { "itemId": "item.treinta", "target": "treinta", "source": "otuz" },
+          { "itemId": "item.dieciseis", "target": "dieciséis", "source": "on altı" }
+        ] },
+        { "id": "tr-es.u09.l06.e04", "type": "matchPairs", "itemIds": ["item.soltero", "item.mayor", "item.menor", "item.bebe", "item.juntos"], "targetItemIds": ["item.soltero", "item.mayor", "item.menor", "item.bebe", "item.juntos"], "pairs": [
+          { "itemId": "item.soltero", "target": "soltero", "source": "bekâr" },
+          { "itemId": "item.mayor", "target": "mayor", "source": "yaşça büyük" },
+          { "itemId": "item.menor", "target": "menor", "source": "yaşça küçük" },
+          { "itemId": "item.bebe", "target": "el bebé", "source": "bebek" },
+          { "itemId": "item.juntos", "target": "juntos", "source": "birlikte" }
+        ] },
+        { "id": "tr-es.u09.l06.e05", "type": "fillBlank", "itemIds": ["item.nuestro", "item.hermano", "item.ser", "item.abogado"], "targetItemIds": ["item.nuestro"], "sentence": "___ hermana es abogada.", "translation": "Kız kardeşimiz avukat.", "choices": ["Nuestro", "Nuestra", "Nuestras"], "answers": ["Nuestra"], "feedback": [{ "answer": "Nuestro", "note": "hermana dişildir: nuestra hermana." }, { "answer": "Nuestras", "note": "Tek kişi: nuestra hermana." }] },
+        { "id": "tr-es.u09.l06.e06", "type": "fillBlank", "itemIds": ["item.cuantos", "item.anyo", "item.tener", "item.tu_poss", "item.abuelo"], "targetItemIds": ["item.tener", "item.abuelo"], "sentence": "¿Cuántos años ___ tus abuelos?", "translation": "Büyükannenle büyükbaban kaç yaşında?", "choices": ["son", "tiene", "tienen"], "answers": ["tienen"], "feedback": [{ "answer": "son", "note": "Yaş için tener kullanılır: tienen." }, { "answer": "tiene", "note": "tus abuelos çoğul: tienen." }] },
+        { "id": "tr-es.u09.l06.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.su", "item.mochila", "item.senyor"], "targetItemIds": ["item.su"], "sentence": "¿Es ___ mochila, señor?", "translation": "Bu sizin sırt çantanız mı, beyefendi?", "choices": ["tu", "su", "sus"], "answers": ["su"], "feedback": [{ "answer": "tu", "note": "señor ile usted kullanılır; sizin: su." }, { "answer": "sus", "note": "Tek çanta: su mochila." }] },
+        { "id": "tr-es.u09.l06.e08", "type": "wordBank", "itemIds": ["item.tener", "item.veinte", "item.anyo", "item.y", "item.no", "item.estar", "item.casado"], "targetItemIds": ["item.veinte", "item.casado"], "direction": "toTarget", "prompt": "Yirmi yaşındayım ve evli değilim.", "answer": "Tengo veinte años y no estoy casado.", "distractors": ["soy", "casada", "año"] },
+        { "id": "tr-es.u09.l06.e09", "type": "wordBank", "itemIds": ["item.mi", "item.tio", "item.tener", "item.un", "item.jardin", "item.grande"], "targetItemIds": ["item.tio", "item.jardin"], "direction": "toTarget", "prompt": "Teyzemin büyük bir bahçesi var.", "answer": "Mi tía tiene un jardín grande.", "distractors": ["tío", "está", "una"] },
+        { "id": "tr-es.u09.l06.e10", "type": "listenTap", "itemIds": ["item.mi", "item.primo", "item.tener", "item.doce", "item.y", "item.catorce", "item.anyo"], "targetItemIds": ["item.primo", "item.doce", "item.catorce"], "answer": "Mis primos tienen doce y catorce años.", "distractors": ["dos", "cuatro", "mi"], "slowAudio": true },
+        { "id": "tr-es.u09.l06.e11", "type": "listenTap", "itemIds": ["item.nuestro", "item.padre", "item.estar", "item.divorciado"], "targetItemIds": ["item.nuestro", "item.divorciado"], "answer": "Nuestros padres están divorciados.", "distractors": ["nuestro", "son", "casados"], "slowAudio": true },
+        { "id": "tr-es.u09.l06.e12", "type": "typeAnswer", "itemIds": ["item.tu_poss", "item.casa"], "targetItemIds": ["item.tu_poss"], "direction": "toTarget", "prompt": "senin evin", "answers": ["tu casa"], "feedback": [{ "answer": "la tu casa", "note": "İyelikten önce artikel gelmez: tu casa." }, { "answer": "su casa", "note": "su = onun ya da sizin; senin: tu casa." }] },
+        { "id": "tr-es.u09.l06.e13", "type": "typeAnswer", "itemIds": ["item.tener", "item.once", "item.anyo"], "targetItemIds": ["item.once", "item.tener"], "direction": "toTarget", "prompt": "On bir yaşındayım.", "answers": ["Tengo once años.", "Yo tengo once años.", "Tengo 11 años."], "feedback": [{ "answer": "Soy once años.", "note": "Yaş için tener kullanılır: Tengo once años." }] },
+        { "id": "tr-es.u09.l06.e14", "type": "typeAnswer", "itemIds": ["item.mi", "item.primo"], "targetItemIds": ["item.mi", "item.primo"], "direction": "toTarget", "prompt": "benim kuzenlerim", "answers": ["mis primos", "mis primas"], "feedback": [{ "answer": "mi primos", "note": "primos çoğul: mis primos." }, { "answer": "los mis primos", "note": "İyelikten önce artikel gelmez: mis primos." }] },
+        { "id": "tr-es.u09.l06.e15", "type": "typeAnswer", "itemIds": ["item.vuestro", "item.familia", "item.ser", "item.muy", "item.simpatico"], "targetItemIds": ["item.vuestro", "item.familia"], "direction": "toSource", "prompt": "Vuestra familia es muy simpática.", "answers": ["Aileniz çok cana yakın.", "Sizin aileniz çok cana yakın.", "Aileniz çok sempatik.", "Sizin aileniz çok sempatik."] }
+      ]
+    }
+  ]
+}

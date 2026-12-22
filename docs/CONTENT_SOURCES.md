@@ -44,6 +44,7 @@ CC BY-SA 4.0 (`content/NOTICE.md`). Review process:
 | `content/tr-es/units/u06.json` | Draft – "Adjetivos y colores", 4 learn lessons + unit review (2026-12-22); pending native-speaker review |
 | `content/tr-es/units/u07.json` | Draft – "Ser: ¿Quién eres?", 4 learn lessons + unit review (2026-12-22); pending native-speaker review |
 | `content/tr-es/units/u08.json` | Draft – "Estar; ¿ser o estar?", 4 learn lessons + unit review (2026-12-22); pending native-speaker review |
+| `content/tr-es/units/u09.json` | Draft – "La familia: tener, mi, tu, su", 5 learn lessons + unit review (2026-12-22); pending native-speaker review |
 | `content/tr-es/sheets/pronunciation.json` | Draft – reference sheet "Telaffuz ve vurgu" (2026-12-22); pending native-speaker review |
 | `content/tr-es/sheets/articles-gender.json` | Draft – reference sheet "Artikeller ve cinsiyet" (2026-12-22); pending native-speaker review |
 | `content/tr-es/sheets/ser-estar.json` | Draft – reference sheet "Ser mi estar mı?" (2026-12-22); pending native-speaker review |
