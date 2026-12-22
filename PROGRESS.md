@@ -65,7 +65,7 @@ Phase 1 – language-pair abstraction.
 - [x] Before unit 7: `grammar.feminine` for nouns (§8.2)
 - [x] Reference sheet: pronunciation and stress
 - [x] Reference sheet: articles and gender (after unit 5)
-- [ ] Reference sheet: ser or estar (after unit 8)
+- [x] Reference sheet: ser or estar (after unit 8)
 - [ ] Reference sheet: regular verbs (after unit 11)
 - [ ] Reference sheet: irregular verbs (after unit 18)
 - [ ] Content review checklist for European Spanish
@@ -113,3 +113,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-22 – Feminine of nouns – `grammar.feminine` / `irregularFeminine` for nouns that name a person (el médico → la médica): checked by `validateEsItem`, counted by `esWordForms` with its plural, so médica gets the hint "doktor" and is never a typo of médico; `item.hijo` has la hija; 8 new tests.
 - 2026-12-22 – Unit 7 – `u07` "Ser: ¿Quién eres?": professions with their feminine, character adjectives, en + place, ¿a qué te dedicas?, people around you; no article with a profession; 30 new items and the first two `dialogue` exercises of the course; feedback for "Soy un profesor" and masculine forms for a woman.
 - 2026-12-22 – Unit 8 – `u08` "Estar; ¿ser o estar?": estar for place and present state, rooms, feelings, abierto/cerrado and other states, listo and aburrido with both verbs, lejos/cerca de, ¿cómo estás?; 28 new items, one dialogue on the phone; feedback for "Soy en Madrid", "Soy cansado" and estar with a profession.
+- 2026-12-22 – Reference sheet "Ser mi estar mı?" – `sheets/ser-estar.json`: 20 sentences in pairs (profession/place, origin/place, character/mood, quality/state, listo and aburrido with both verbs); the drill blanks the verb with the other verb of the pair among the choices, and builds 14 example sentences.

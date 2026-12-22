@@ -1,0 +1,61 @@
+{
+  "id": "tr-es.sheet.ser-estar",
+  "order": 3,
+  "title": "Ser mi estar mı?",
+  "intro": "Türkçedeki \"-dır, -im, -sin\" için İspanyolcada iki fiil var.\n\n- **ser**: kim, ne, nereli, nasıl biri\n- **estar**: nerede, şu anda ne durumda\n\n## Çekimleri\n\n- **ser**: yo soy, tú eres, él es, nosotros somos, vosotros sois, ellos son\n- **estar**: yo estoy, tú estás, él está, nosotros estamos, vosotros estáis, ellos están\n\nKararsız kaldığında sor: \"nerede?\" ya da \"şu anda nasıl?\" sorusuna cevap veriyorsa **estar**.",
+  "columns": ["Cümle", "Başı", "Fiil", "Sonu", "Neden?", "Anlamı"],
+  "groups": [
+    {
+      "title": "Kim, ne? ↔ Nerede?",
+      "note": "Meslek ve kimlik **ser**, yer **estar** ister.",
+      "rows": [
+        { "cells": ["Ana es profesora.", "Ana", "es", "profesora.", "meslek: ser", "Ana öğretmen."], "example": { "target": "Mario es camarero.", "source": "Mario garson." } },
+        { "cells": ["Ana está en casa.", "Ana", "está", "en casa.", "yer: estar", "Ana evde."], "example": { "target": "El baño está aquí.", "source": "Banyo burada." } },
+        { "cells": ["Yo soy médico.", "Yo", "soy", "médico.", "meslek: ser", "Ben doktorum."] },
+        { "cells": ["Yo estoy en la oficina.", "Yo", "estoy", "en la oficina.", "yer: estar", "Ben ofisteyim."], "example": { "target": "¿Dónde estás ahora?", "source": "Şimdi neredesin?" } }
+      ]
+    },
+    {
+      "title": "Nereli? ↔ Şimdi nerede?",
+      "note": "*de* + yer adı nereli olduğunu söyler (**ser**), *en* + yer adı bulunduğu yeri (**estar**).",
+      "rows": [
+        { "cells": ["Mario es de Madrid.", "Mario", "es", "de Madrid.", "köken: ser", "Mario Madridli."], "example": { "target": "¿Eres de Estambul?", "source": "İstanbullu musun?" } },
+        { "cells": ["Mario está en Estambul.", "Mario", "está", "en Estambul.", "yer: estar", "Mario İstanbul'da."] },
+        { "cells": ["Nosotros somos de Turquía.", "Nosotros", "somos", "de Turquía.", "köken: ser", "Biz Türkiyeliyiz."] },
+        { "cells": ["Nosotros estamos en España.", "Nosotros", "estamos", "en España.", "yer: estar", "Biz İspanya'dayız."], "example": { "target": "Madrid está en España.", "source": "Madrid İspanya'da." } }
+      ]
+    },
+    {
+      "title": "Nasıl biri? ↔ Şu anda nasıl?",
+      "note": "Karakter **ser**, o anki ruh hâli ve sağlık **estar** ister.",
+      "rows": [
+        { "cells": ["Lucía es simpática.", "Lucía", "es", "simpática.", "karakter: ser", "Lucía cana yakın."], "example": { "target": "Los profesores son serios.", "source": "Öğretmenler ciddi." } },
+        { "cells": ["Lucía está cansada.", "Lucía", "está", "cansada.", "o anki durum: estar", "Lucía yorgun."], "example": { "target": "El niño está enfermo.", "source": "Çocuk hasta." } },
+        { "cells": ["Los niños son tímidos.", "Los niños", "son", "tímidos.", "karakter: ser", "Çocuklar utangaç."] },
+        { "cells": ["Los niños están contentos.", "Los niños", "están", "contentos.", "o anki durum: estar", "Çocuklar mutlu."], "example": { "target": "Estamos muy ocupados.", "source": "Çok meşgulüz." } }
+      ]
+    },
+    {
+      "title": "Eşyalar: özellik ↔ durum",
+      "note": "Renk, boy ve fiyat gibi özellikler **ser**; açık, kapalı, temiz, kirli, sıcak, soğuk gibi durumlar **estar** ister.",
+      "rows": [
+        { "cells": ["La casa es grande.", "La casa", "es", "grande.", "özellik: ser", "Ev büyük."], "example": { "target": "Las sillas son baratas.", "source": "Sandalyeler ucuz." } },
+        { "cells": ["La casa está limpia.", "La casa", "está", "limpia.", "durum: estar", "Ev temiz."], "example": { "target": "Las ventanas están abiertas.", "source": "Pencereler açık." } },
+        { "cells": ["Los coches son rojos.", "Los coches", "son", "rojos.", "renk: ser", "Arabalar kırmızı."] },
+        { "cells": ["Los coches están sucios.", "Los coches", "están", "sucios.", "durum: estar", "Arabalar kirli."], "example": { "target": "El chocolate está caliente.", "source": "Çikolata sıcak." } }
+      ]
+    },
+    {
+      "title": "Aynı sıfat, iki anlam",
+      "note": "Bu sıfatlarda fiil anlamı değiştirir.",
+      "rows": [
+        { "cells": ["Ana es lista.", "Ana", "es", "lista.", "ser listo = zeki olmak", "Ana zeki."] },
+        { "cells": ["Ana está lista.", "Ana", "está", "lista.", "estar listo = hazır olmak", "Ana hazır."], "example": { "target": "¿Estáis listos?", "source": "Hazır mısınız?" } },
+        { "cells": ["Los libros son aburridos.", "Los libros", "son", "aburridos.", "ser aburrido = sıkıcı olmak", "Kitaplar sıkıcı."], "example": { "target": "La clase es aburrida.", "source": "Ders sıkıcı." } },
+        { "cells": ["Los estudiantes están aburridos.", "Los estudiantes", "están", "aburridos.", "estar aburrido = sıkılmış olmak", "Öğrenciler sıkılmış."] }
+      ]
+    }
+  ],
+  "drill": { "kinds": [{ "type": "blank", "pattern": "{1} {2} {3}", "answerColumns": [2], "translationColumn": 5 }, { "type": "sentence" }] },
+  "relatedUnitIds": ["tr-es.u02", "tr-es.u07", "tr-es.u08"]
+}
