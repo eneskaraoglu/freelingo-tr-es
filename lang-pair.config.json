@@ -6,8 +6,8 @@
   "courseId": "tr-es",
   "appName": "Freelingo",
   "slug": "freelingo-tr-es",
-  "version": "1.1.0",
-  "versionCode": 3,
+  "version": "1.2.0",
+  "versionCode": 4,
   "brandColor": "#1A6FD8",
   "privacyPolicyUrl": "https://eneskaraoglu.github.io/freelingo-tr-es/privacy/",
   "databaseName": "freelingo-tr-es.db"

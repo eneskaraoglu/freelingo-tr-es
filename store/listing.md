@@ -45,6 +45,7 @@ NASIL ÖĞRENİRSİN?
 • Eşleştir: kelime çiftlerini birleştir.
 • Cümle kur: kelime kartlarıyla cümleyi oluştur.
 • Boşluğu doldur: cümleye uyan kelimeyi seç (el mi la mı, soy mu es mi).
+• Konuşmayı tamamla: kısa bir diyalogda uygun cevabı seç.
 • Dinle: duyduğun cümleyi kur; istersen yavaş dinle.
 • Yazarak cevap ver: á, é, í, ó, ú, ñ, ü, ¿ ve ¡ için ayrı tuşlar var; bir aksanı unutursan cevabın kabul edilir ve doğru yazılışı gösterilir.
 • Sesli söyle: cümleyi yüksek sesle söyle, doğrusunu dinle, kendini değerlendir. Mikrofon kullanılmaz.
@@ -62,9 +63,11 @@ MOTİVASYON
 • İstersen günlük hatırlatma (yerel bildirim).
 
 ŞU AN UYGULAMADA
-• Başlangıç bölümü: 4 ünite, 21 ders, 116 kelime ve kalıp.
-• Selamlaşma, hal hatır sorma ve tanışma; şahıs zamirleri, ser fiili ve milliyetler; İspanyolca sesler ve 0–10 arası sayılar; artikeller ve isimlerin cinsiyeti.
-• Her ünitenin sonunda ünite tekrarı, bölümün sonunda bölüm tekrarı.
+• 2 bölüm, 10 ünite, 53 ders, 297 kelime ve kalıp.
+• Başlangıç: selamlaşma ve tanışma, şahıs zamirleri ve ser, sesler ve sayılar, artikeller ve isimlerin cinsiyeti.
+• Temel 1: çoğullar, sıfatlar ve renkler, meslekler ve karakter, ser ile estar farkı, aile, yaş ve sahiplik, -ar ile biten fiiller.
+• Kaynaklar: telaffuz ve vurgu, artikeller ve cinsiyet, ser mi estar mı; her biri alıştırmalı.
+• Her ünitenin sonunda ünite tekrarı, her bölümün sonunda bölüm tekrarı.
 • Yeni dersler ve üniteler güncellemelerle eklenir; bitirdiğin dersler güncellemelerde korunur.
 
 İspanyolca sesler telefonunun metin okuma (TTS) motoruyla çalınır; İspanyolca ses yüklü değilse uygulama nasıl yükleyeceğini gösterir.
@@ -105,6 +108,7 @@ HOW YOU LEARN
 • Match: join the word pairs.
 • Build sentences from word tiles.
 • Fill the gap: choose the word that fits the sentence (el or la, soy or es).
+• Complete the conversation: choose the reply that fits a short dialogue.
 • Listen: build the sentence you hear; slow playback if you like.
 • Type your answer: keys for á, é, í, ó, ú, ñ, ü, ¿ and ¡; a missing accent is accepted and the right spelling is shown.
 • Speak: say the sentence aloud, hear the model and rate yourself. The microphone is not used.
@@ -122,9 +126,11 @@ MOTIVATION
 • Optional daily reminder (local notification).
 
 IN THE APP TODAY
-• The beginner section: 4 units, 21 lessons, 116 words and phrases.
-• Greetings, how are you and introductions; subject pronouns, the verb ser and nationalities; Spanish sounds and numbers 0–10; articles and noun gender.
-• A unit review at the end of every unit and a section review at the end of the section.
+• 2 sections, 10 units, 53 lessons, 297 words and phrases.
+• Beginner: greetings and introductions, subject pronouns and ser, sounds and numbers, articles and noun gender.
+• Basics 1: plurals, adjectives and colours, jobs and character, ser and estar, family, age and possession, -ar verbs.
+• Reference pages with practice: pronunciation and stress, articles and gender, ser or estar.
+• A unit review at the end of every unit and a section review at the end of every section.
 • New lessons and units arrive with updates; the lessons you finished are kept.
 
 Spanish is spoken by your phone's text-to-speech engine; if no Spanish voice is installed, the app shows how to add one.
