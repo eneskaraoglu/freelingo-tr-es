@@ -53,7 +53,7 @@ Phase 1 – language-pair abstraction.
 ## Phase 4 – Curriculum (original, Basic + A1)
 - [x] `docs/curriculum-tr-es-a1.md`: units, lessons, word plan, Turkish-speaker pitfalls (owner, 2026-12-20: proceed as Claude sees fit; §10 settled with defaults)
 - [x] Section 1 Başlangıç: units 1–4 and the section review
-- [ ] Unit 5 Los plurales (opens section 2, Temel 1)
+- [x] Unit 5 Los plurales (opens section 2, Temel 1)
 - [ ] Unit 6 Adjetivos y colores
 - [ ] Unit 7 Ser: ¿Quién eres?
 - [ ] Unit 8 Estar; ¿ser o estar?
@@ -107,3 +107,4 @@ Phase 1 – language-pair abstraction.
 - 2026-12-20 – Play Console – owner uploaded the 1.1.0 (3) AAB to Closed testing - Alpha and sent it; through Claude in Chrome: tr-TR release notes added (the review kept running), tr-TR full description "Şu an uygulamada" updated from `store/listing.md` and saved but not sent, because sending it would restart the 1.1.0 review. To do after the review: Publishing overview → "Submit 1 change for review". The listing has no en-US translation yet.
 - 2026-12-22 – Section 2 planned – owner approved units 5–10 with the section 2 review, three reference sheets and release 1.2.0; the numbers 11–16, 20 and 30 move from unit 12 to unit 9 so that ages can be said there (curriculum §10.5).
 - 2026-12-22 – Reference sheet "Telaffuz ve vurgu" – the first sheet of the course (`sheets/pronunciation.json`): letters read differently from Turkish, c/z, j, r/rr, stress and the written accent, 32 rows with a meaning drill; the example word is the first column because the 🔊 button reads that one.
+- 2026-12-22 – Unit 5 and section 2 – `u05` "Los plurales" opens section 2 "Temel 1" (A1): plurals of nouns and articles (-s, -es, z → c, accents that drop), unos/unas, mucho/poco, ¿cuántos?, nouns for both genders (el/la estudiante, turista) and la gente as a singular; 28 new items; feedback for a singular noun after a number (dos libro), muy before a noun and "la gente son".

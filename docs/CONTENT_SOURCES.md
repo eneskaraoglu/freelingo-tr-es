@@ -34,10 +34,11 @@ CC BY-SA 4.0 (`content/NOTICE.md`). Review process:
 
 | File | Status |
 |---|---|
-| `content/tr-es/course.json` | Draft – section 1 complete (units 1–4) |
-| `content/tr-es/items.json` | Draft – words of units 1–4 (116), pending native-speaker review |
+| `content/tr-es/course.json` | Draft – section 1 complete (units 1–4), section 2 in progress (units 5–10) |
+| `content/tr-es/items.json` | Draft – words of all units below, pending native-speaker review |
 | `content/tr-es/units/u01.json` | Draft – "¡Hola!", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |
 | `content/tr-es/units/u02.json` | Draft – "Yo, tú, él", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |
 | `content/tr-es/units/u03.json` | Draft – "Sonidos y números", 4 learn lessons + unit review (2026-12-20); pending native-speaker review |
 | `content/tr-es/units/u04.json` | Draft – "El y la", 4 learn lessons + unit review + section 1 review (2026-12-20); pending native-speaker review |
+| `content/tr-es/units/u05.json` | Draft – "Los plurales", 4 learn lessons + unit review (2026-12-22); pending native-speaker review |
 | `content/tr-es/sheets/pronunciation.json` | Draft – reference sheet "Telaffuz ve vurgu" (2026-12-22); pending native-speaker review |

@@ -1,0 +1,175 @@
+{
+  "id": "tr-es.u05",
+  "sectionId": "tr-es.s2",
+  "order": 1,
+  "title": "Los plurales",
+  "canDo": "Birden fazla şeyden söz edebilir, sınıftaki ve şehirdeki şeyleri sayabilirim.",
+  "guidebook": "## Çoğul nasıl yapılır?\n\n- Ünlüyle bitenlere **-s**: *el libro → los libros*, *la mesa → las mesas*\n- Ünsüzle bitenlere **-es**: *el papel → los papeles*, *la flor → las flores*\n- **-z** ile bitenlerde z, **c** olur: *el lápiz → los lápices*, *la luz → las luces*, *el pez → los peces*\n\n## Artikel de çoğul olur\n\n- **el → los**: *el tren, los trenes*\n- **la → las**: *la flor, las flores*\n- **un → unos**, **una → unas** = birkaç, bazı: *unos papeles* (birkaç kâğıt), *unas flores* (birkaç çiçek)\n\n## Aksan gelir, gider\n\nÇoğulda bir hece eklenir ama vurgulu hece değişmez. Bu yüzden son hecedeki aksan çoğulda düşer: *el avión → los aviones*, *el autobús → los autobuses*, *la estación → las estaciones*.\n\n*el árbol → los árboles* kelimesinde vurgu baştadır, aksan kalır. *el país → los países* kelimesinde de kalır, çünkü a ile í ayrı hecelerdir.\n\n## Kaç tane?\n\n- **¿Cuántos?** eril, **¿cuántas?** dişil isimlerle: *¿Cuántos libros son?*, *¿Cuántas mesas son?*\n- **mucho** (çok) ve **poco** (az) da isme uyar: *muchos amigos, muchas flores, mucha gente*; *pocos turistas, pocas personas*.\n- **muy** da \"çok\" demektir ama sıfatların ve zarfların önüne gelir: *muy bien*. İsmin önünde **mucho** kullanılır.\n\n## İnsanlardan söz etmek\n\n- **el estudiante / la estudiante**, **el turista / la turista**: kelime değişmez, kişinin cinsiyetini artikel gösterir.\n- **la persona** erkek için de dişildir: **una persona** bir kadın da olabilir, bir erkek de.\n- Karışık bir grupta eril çoğul kullanılır: *los amigos* = (kız ve erkek) arkadaşlar.\n\n## Türkçe konuşanlar için dikkat\n\n- Sayıdan sonra isim **çoğul** olur: Türkçede \"iki kitap\", İspanyolcada **dos libros**.\n- **la gente** = insanlar, ama kelime tekildir: **La gente es de aquí.** (*son* değil)\n- Türkçede \"kitaplar\" tek kelimedir; İspanyolcada artikel de çoğul olur: **los libros**.\n- Türkçedeki \"balık\" için iki kelime var: canlısı **el pez**; yemek olan balığı 16. ünitede göreceksin.",
+  "lessons": [
+    {
+      "id": "tr-es.u05.l01",
+      "order": 1,
+      "kind": "learn",
+      "newItemIds": ["item.lapiz", "item.luz", "item.pez", "item.voz", "item.cuaderno", "item.mochila"],
+      "exercises": [
+        { "id": "tr-es.u05.l01.e01", "type": "selectMeaning", "itemIds": ["item.lapiz"], "targetItemIds": ["item.lapiz"], "direction": "toSource", "prompt": "el lápiz", "choices": ["defter", "kitap", "kurşun kalem"], "answerIndex": 2 },
+        { "id": "tr-es.u05.l01.e02", "type": "selectMeaning", "itemIds": ["item.luz"], "targetItemIds": ["item.luz"], "direction": "toTarget", "prompt": "ışık", "choices": ["la luz", "la voz", "el pez"], "answerIndex": 0 },
+        { "id": "tr-es.u05.l01.e03", "type": "selectMeaning", "itemIds": ["item.pez"], "targetItemIds": ["item.pez"], "direction": "toSource", "prompt": "el pez", "choices": ["köpek", "balık (canlı)", "kurşun kalem"], "answerIndex": 1 },
+        { "id": "tr-es.u05.l01.e04", "type": "matchPairs", "itemIds": ["item.lapiz", "item.luz", "item.pez", "item.voz", "item.cuaderno"], "targetItemIds": ["item.lapiz", "item.luz", "item.pez", "item.voz", "item.cuaderno"], "pairs": [
+          { "itemId": "item.lapiz", "target": "el lápiz", "source": "kurşun kalem" },
+          { "itemId": "item.luz", "target": "la luz", "source": "ışık" },
+          { "itemId": "item.pez", "target": "el pez", "source": "balık (canlı)" },
+          { "itemId": "item.voz", "target": "la voz", "source": "ses (insan sesi)" },
+          { "itemId": "item.cuaderno", "target": "el cuaderno", "source": "defter" }
+        ] },
+        { "id": "tr-es.u05.l01.e05", "type": "selectMeaning", "itemIds": ["item.mochila"], "targetItemIds": ["item.mochila"], "direction": "toSource", "prompt": "la mochila", "choices": ["sırt çantası", "defter", "sandalye"], "answerIndex": 0 },
+        { "id": "tr-es.u05.l01.e06", "type": "fillBlank", "itemIds": ["item.lapiz", "item.ser", "item.aleman"], "targetItemIds": ["item.lapiz"], "sentence": "___ lápices son alemanes.", "translation": "Kurşun kalemler Alman.", "choices": ["El", "Los", "Las"], "answers": ["Los"], "feedback": [{ "answer": "El", "note": "lápices çoğul; artikel de çoğul olur: los lápices." }, { "answer": "Las", "note": "lápiz erildir (el lápiz): los lápices." }] },
+        { "id": "tr-es.u05.l01.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.luz", "item.de", "item.ciudad"], "targetItemIds": ["item.luz"], "sentence": "Son las ___ de la ciudad.", "translation": "Bunlar şehrin ışıkları.", "choices": ["luz", "luces", "luzes"], "answers": ["luces"], "feedback": [{ "answer": "luz", "note": "Birden fazla ışık: las luces." }, { "answer": "luzes", "note": "Çoğulda z, c olur: las luces." }] },
+        { "id": "tr-es.u05.l01.e08", "type": "wordBank", "itemIds": ["item.ser", "item.dos", "item.lapiz"], "targetItemIds": ["item.lapiz"], "direction": "toTarget", "prompt": "Bunlar iki kurşun kalem.", "answer": "Son dos lápices.", "distractors": ["lápiz", "es", "el"], "feedback": [{ "answer": "Son dos lápiz.", "note": "Sayıdan sonra isim çoğul olur: dos lápices. Türkçedeki \"iki kalem\"den farklıdır." }] },
+        { "id": "tr-es.u05.l01.e09", "type": "listenTap", "itemIds": ["item.cuaderno", "item.y", "item.mochila", "item.por_favor"], "targetItemIds": ["item.cuaderno", "item.mochila"], "answer": "El cuaderno y la mochila, por favor.", "distractors": ["lápiz", "los", "mesa"], "slowAudio": true },
+        { "id": "tr-es.u05.l01.e10", "type": "speak", "itemIds": ["item.cuaderno", "item.y", "item.mochila", "item.por_favor"], "targetItemIds": ["item.cuaderno", "item.mochila"], "text": "El cuaderno y la mochila, por favor.", "translation": "Defter ve sırt çantası, lütfen." },
+        { "id": "tr-es.u05.l01.e11", "type": "wordBank", "itemIds": ["item.ser", "item.voz", "item.de", "item.ninyo"], "targetItemIds": ["item.voz"], "direction": "toTarget", "prompt": "Bunlar çocukların sesleri.", "answer": "Son las voces de los niños.", "distractors": ["voz", "niño", "el"], "note": "de + los niños = çocukların." },
+        { "id": "tr-es.u05.l01.e12", "type": "typeAnswer", "itemIds": ["item.lapiz"], "targetItemIds": ["item.lapiz"], "direction": "toTarget", "prompt": "kurşun kalem", "answers": ["el lápiz", "un lápiz"], "feedback": [{ "answer": "la lápiz", "note": "lápiz erildir: el lápiz." }, { "answer": "lápiz", "note": "İspanyolcada isim artikelsiz kullanılmaz: el lápiz ya da un lápiz." }] },
+        { "id": "tr-es.u05.l01.e13", "type": "typeAnswer", "itemIds": ["item.tres", "item.pez"], "targetItemIds": ["item.pez"], "direction": "toTarget", "prompt": "üç balık", "answers": ["tres peces"], "feedback": [{ "answer": "tres pez", "note": "Sayıdan sonra isim çoğul olur: tres peces." }] },
+        { "id": "tr-es.u05.l01.e14", "type": "typeAnswer", "itemIds": ["item.luz"], "targetItemIds": ["item.luz"], "direction": "toSource", "prompt": "la luz", "answers": ["ışık"] }
+      ]
+    },
+    {
+      "id": "tr-es.u05.l02",
+      "order": 2,
+      "kind": "learn",
+      "newItemIds": ["item.papel", "item.flor", "item.arbol", "item.mes", "item.autobus", "item.tren", "item.avion", "item.animal"],
+      "exercises": [
+        { "id": "tr-es.u05.l02.e01", "type": "selectMeaning", "itemIds": ["item.arbol"], "targetItemIds": ["item.arbol"], "direction": "toSource", "prompt": "el árbol", "choices": ["ağaç", "çiçek", "kâğıt"], "answerIndex": 0 },
+        { "id": "tr-es.u05.l02.e02", "type": "selectMeaning", "itemIds": ["item.flor"], "targetItemIds": ["item.flor"], "direction": "toSource", "prompt": "la flor", "choices": ["ağaç", "çiçek", "ışık"], "answerIndex": 1 },
+        { "id": "tr-es.u05.l02.e03", "type": "selectMeaning", "itemIds": ["item.avion"], "targetItemIds": ["item.avion"], "direction": "toTarget", "prompt": "uçak", "choices": ["el tren", "el autobús", "el avión"], "answerIndex": 2 },
+        { "id": "tr-es.u05.l02.e04", "type": "matchPairs", "itemIds": ["item.papel", "item.flor", "item.mes", "item.tren", "item.animal"], "targetItemIds": ["item.papel", "item.flor", "item.mes", "item.tren", "item.animal"], "pairs": [
+          { "itemId": "item.papel", "target": "el papel", "source": "kâğıt" },
+          { "itemId": "item.flor", "target": "la flor", "source": "çiçek" },
+          { "itemId": "item.mes", "target": "el mes", "source": "ay (takvim)" },
+          { "itemId": "item.tren", "target": "el tren", "source": "tren" },
+          { "itemId": "item.animal", "target": "el animal", "source": "hayvan" }
+        ] },
+        { "id": "tr-es.u05.l02.e05", "type": "matchPairs", "itemIds": ["item.arbol", "item.autobus", "item.avion", "item.mochila", "item.cuaderno"], "targetItemIds": ["item.arbol", "item.autobus", "item.avion"], "pairs": [
+          { "itemId": "item.arbol", "target": "el árbol", "source": "ağaç" },
+          { "itemId": "item.autobus", "target": "el autobús", "source": "otobüs" },
+          { "itemId": "item.avion", "target": "el avión", "source": "uçak" },
+          { "itemId": "item.mochila", "target": "la mochila", "source": "sırt çantası" },
+          { "itemId": "item.cuaderno", "target": "el cuaderno", "source": "defter" }
+        ] },
+        { "id": "tr-es.u05.l02.e06", "type": "fillBlank", "itemIds": ["item.tren", "item.ser", "item.aleman"], "targetItemIds": ["item.tren"], "sentence": "Los ___ son alemanes.", "translation": "Trenler Alman.", "choices": ["tren", "trenes", "trens"], "answers": ["trenes"], "feedback": [{ "answer": "tren", "note": "los çoğuldur; isim de çoğul olur: los trenes." }, { "answer": "trens", "note": "Ünsüzle biten isme -es eklenir: los trenes." }] },
+        { "id": "tr-es.u05.l02.e07", "type": "fillBlank", "itemIds": ["item.ser", "item.arbol", "item.de", "item.calle"], "targetItemIds": ["item.arbol"], "sentence": "Son ___ árboles de la calle.", "translation": "Bunlar sokağın ağaçları.", "choices": ["el", "los", "las"], "answers": ["los"], "feedback": [{ "answer": "el", "note": "árboles çoğul: los árboles." }, { "answer": "las", "note": "árbol erildir (el árbol): los árboles." }] },
+        { "id": "tr-es.u05.l02.e08", "type": "wordBank", "itemIds": ["item.avion", "item.ser", "item.espanyol", "item.y", "item.tren", "item.aleman"], "targetItemIds": ["item.avion", "item.tren"], "direction": "toTarget", "prompt": "Uçaklar İspanyol, trenler Alman.", "answer": "Los aviones son españoles y los trenes son alemanes.", "distractors": ["avión", "es", "las"] },
+        { "id": "tr-es.u05.l02.e09", "type": "listenTap", "itemIds": ["item.diez", "item.papel", "item.y", "item.dos", "item.flor", "item.por_favor"], "targetItemIds": ["item.papel", "item.flor"], "answer": "Diez papeles y dos flores, por favor.", "distractors": ["papel", "flor", "tres"], "slowAudio": true },
+        { "id": "tr-es.u05.l02.e10", "type": "speak", "itemIds": ["item.diez", "item.papel", "item.y", "item.dos", "item.flor", "item.por_favor"], "targetItemIds": ["item.papel", "item.flor"], "text": "Diez papeles y dos flores, por favor.", "translation": "On kâğıt ve iki çiçek, lütfen." },
+        { "id": "tr-es.u05.l02.e11", "type": "wordBank", "itemIds": ["item.perro", "item.ser", "item.un", "item.animal"], "targetItemIds": ["item.animal"], "direction": "toTarget", "prompt": "Köpek bir hayvan.", "answer": "El perro es un animal.", "distractors": ["una", "los", "animales"] },
+        { "id": "tr-es.u05.l02.e12", "type": "typeAnswer", "itemIds": ["item.cinco", "item.mes"], "targetItemIds": ["item.mes"], "direction": "toTarget", "prompt": "beş ay", "answers": ["cinco meses"], "note": "mes = takvimdeki ay.", "feedback": [{ "answer": "cinco mes", "note": "Sayıdan sonra isim çoğul olur: cinco meses." }] },
+        { "id": "tr-es.u05.l02.e13", "type": "typeAnswer", "itemIds": ["item.autobus"], "targetItemIds": ["item.autobus"], "direction": "toTarget", "prompt": "otobüsler", "answers": ["los autobuses", "unos autobuses"], "feedback": [{ "answer": "los autobús", "note": "Ünsüzle biten isme -es eklenir, aksan düşer: los autobuses." }, { "answer": "autobuses", "note": "Artikeli de yaz: los autobuses." }] },
+        { "id": "tr-es.u05.l02.e14", "type": "typeAnswer", "itemIds": ["item.arbol"], "targetItemIds": ["item.arbol"], "direction": "toSource", "prompt": "los árboles", "answers": ["ağaçlar"] }
+      ]
+    },
+    {
+      "id": "tr-es.u05.l03",
+      "order": 3,
+      "kind": "learn",
+      "newItemIds": ["item.unos", "item.unas", "item.mucho", "item.poco", "item.cuantos", "item.amigo", "item.amiga", "item.clase"],
+      "exercises": [
+        { "id": "tr-es.u05.l03.e01", "type": "selectMeaning", "itemIds": ["item.amigo"], "targetItemIds": ["item.amigo"], "direction": "toSource", "prompt": "el amigo", "choices": ["erkek çocuk", "arkadaş", "oğul"], "answerIndex": 1 },
+        { "id": "tr-es.u05.l03.e02", "type": "selectMeaning", "itemIds": ["item.clase"], "targetItemIds": ["item.clase"], "direction": "toSource", "prompt": "la clase", "choices": ["üniversite", "sandalye", "sınıf"], "answerIndex": 2 },
+        { "id": "tr-es.u05.l03.e03", "type": "selectMeaning", "itemIds": ["item.mucho"], "targetItemIds": ["item.mucho"], "direction": "toTarget", "prompt": "çok", "choices": ["mucho", "poco", "todos"], "answerIndex": 0, "note": "mucho isme uyar: muchos amigos, muchas flores." },
+        { "id": "tr-es.u05.l03.e04", "type": "matchPairs", "itemIds": ["item.mucho", "item.poco", "item.cuantos", "item.amigo", "item.clase"], "targetItemIds": ["item.mucho", "item.poco", "item.cuantos", "item.amigo", "item.clase"], "pairs": [
+          { "itemId": "item.mucho", "target": "mucho", "source": "çok" },
+          { "itemId": "item.poco", "target": "poco", "source": "az" },
+          { "itemId": "item.cuantos", "target": "¿cuántos?", "source": "kaç tane?" },
+          { "itemId": "item.amigo", "target": "el amigo", "source": "arkadaş" },
+          { "itemId": "item.clase", "target": "la clase", "source": "sınıf" }
+        ] },
+        { "id": "tr-es.u05.l03.e05", "type": "fillBlank", "itemIds": ["item.ser", "item.unas", "item.flor"], "targetItemIds": ["item.unas"], "sentence": "Son ___ flores.", "translation": "Bunlar birkaç çiçek.", "choices": ["unos", "unas", "una"], "answers": ["unas"], "feedback": [{ "answer": "unos", "note": "flor dişildir (la flor): unas flores." }, { "answer": "una", "note": "flores çoğul: unas flores." }] },
+        { "id": "tr-es.u05.l03.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.unos", "item.amigo", "item.de"], "targetItemIds": ["item.unos", "item.amigo"], "sentence": "Son ___ amigos de Ana.", "translation": "Bunlar Ana'nın birkaç arkadaşı.", "choices": ["un", "unos", "unas"], "answers": ["unos"], "feedback": [{ "answer": "un", "note": "amigos çoğul: unos amigos." }, { "answer": "unas", "note": "amigos eril: unos amigos." }] },
+        { "id": "tr-es.u05.l03.e07", "type": "fillBlank", "itemIds": ["item.cuantos", "item.mesa", "item.ser"], "targetItemIds": ["item.cuantos"], "sentence": "¿___ mesas son?", "translation": "Kaç masa var?", "choices": ["Cuántos", "Cuántas", "Muchas"], "answers": ["Cuántas"], "feedback": [{ "answer": "Cuántos", "note": "mesa dişildir (la mesa): ¿cuántas mesas?" }, { "answer": "Muchas", "note": "muchas = çok; \"kaç\" sorusu ¿cuántas?" }] },
+        { "id": "tr-es.u05.l03.e08", "type": "wordBank", "itemIds": ["item.mucho", "item.amigo", "item.de", "item.ser", "item.ingles"], "targetItemIds": ["item.mucho", "item.amigo"], "direction": "toTarget", "prompt": "Ana'nın birçok arkadaşı İngiliz.", "answer": "Muchos amigos de Ana son ingleses.", "distractors": ["mucho", "amigo", "muy"], "feedback": [{ "answer": "Muy amigos de Ana son ingleses.", "note": "İsmin önünde muy değil mucho kullanılır: muchos amigos." }] },
+        { "id": "tr-es.u05.l03.e09", "type": "listenTap", "itemIds": ["item.cuantos", "item.libro", "item.ser", "item.poco"], "targetItemIds": ["item.cuantos", "item.poco"], "answer": "¿Cuántos libros son? Son pocos.", "distractors": ["muchos", "cuántas", "es"], "slowAudio": true },
+        { "id": "tr-es.u05.l03.e10", "type": "speak", "itemIds": ["item.cuantos", "item.libro", "item.ser", "item.poco"], "targetItemIds": ["item.cuantos", "item.poco"], "text": "¿Cuántos libros son? Son pocos.", "translation": "Kaç kitap var? Az." },
+        { "id": "tr-es.u05.l03.e11", "type": "wordBank", "itemIds": ["item.ser", "item.clase", "item.de", "item.espanyol"], "targetItemIds": ["item.clase"], "direction": "toTarget", "prompt": "Bu, İspanyolca dersi.", "answer": "Es la clase de español.", "distractors": ["el", "clases", "España"] },
+        { "id": "tr-es.u05.l03.e12", "type": "typeAnswer", "itemIds": ["item.unos", "item.libro"], "targetItemIds": ["item.unos"], "direction": "toTarget", "prompt": "birkaç kitap", "answers": ["unos libros"], "feedback": [{ "answer": "unas libros", "note": "libro erildir: unos libros." }, { "answer": "unos libro", "note": "unos çoğuldur; isim de çoğul olur: unos libros." }] },
+        { "id": "tr-es.u05.l03.e13", "type": "typeAnswer", "itemIds": ["item.mucho", "item.flor"], "targetItemIds": ["item.mucho"], "direction": "toTarget", "prompt": "çok çiçek", "answers": ["muchas flores"], "feedback": [{ "answer": "muchos flores", "note": "flor dişildir: muchas flores." }, { "answer": "muy flores", "note": "İsmin önünde muy değil mucho kullanılır: muchas flores." }, { "answer": "mucho flores", "note": "mucho isme uyar: muchas flores." }] },
+        { "id": "tr-es.u05.l03.e14", "type": "typeAnswer", "itemIds": ["item.amiga"], "targetItemIds": ["item.amiga"], "direction": "toSource", "prompt": "la amiga", "answers": ["arkadaş", "arkadaş (kadın)", "kız arkadaş", "kadın arkadaş", "dost"] }
+      ]
+    },
+    {
+      "id": "tr-es.u05.l04",
+      "order": 4,
+      "kind": "learn",
+      "newItemIds": ["item.estudiante", "item.turista", "item.persona", "item.gente", "item.pais", "item.museo"],
+      "exercises": [
+        { "id": "tr-es.u05.l04.e01", "type": "selectMeaning", "itemIds": ["item.pais"], "targetItemIds": ["item.pais"], "direction": "toSource", "prompt": "el país", "choices": ["şehir", "müze", "ülke"], "answerIndex": 2 },
+        { "id": "tr-es.u05.l04.e02", "type": "selectMeaning", "itemIds": ["item.estudiante"], "targetItemIds": ["item.estudiante"], "direction": "toSource", "prompt": "el estudiante", "choices": ["öğrenci", "turist", "arkadaş"], "answerIndex": 0 },
+        { "id": "tr-es.u05.l04.e03", "type": "selectMeaning", "itemIds": ["item.gente"], "targetItemIds": ["item.gente"], "direction": "toTarget", "prompt": "insanlar", "choices": ["la persona", "la gente", "la clase"], "answerIndex": 1, "note": "la gente tekil bir kelimedir ama \"insanlar\" demektir." },
+        { "id": "tr-es.u05.l04.e04", "type": "matchPairs", "itemIds": ["item.estudiante", "item.turista", "item.persona", "item.gente", "item.museo"], "targetItemIds": ["item.estudiante", "item.turista", "item.persona", "item.gente", "item.museo"], "pairs": [
+          { "itemId": "item.estudiante", "target": "el estudiante", "source": "öğrenci" },
+          { "itemId": "item.turista", "target": "el turista", "source": "turist" },
+          { "itemId": "item.persona", "target": "la persona", "source": "kişi" },
+          { "itemId": "item.gente", "target": "la gente", "source": "insanlar" },
+          { "itemId": "item.museo", "target": "el museo", "source": "müze" }
+        ] },
+        { "id": "tr-es.u05.l04.e05", "type": "fillBlank", "itemIds": ["item.gente", "item.ser", "item.de", "item.aqui"], "targetItemIds": ["item.gente"], "sentence": "La gente ___ de aquí.", "translation": "İnsanlar buralı.", "choices": ["es", "son", "sois"], "answers": ["es"], "feedback": [{ "answer": "son", "note": "la gente tekildir: la gente es." }, { "answer": "sois", "note": "sois vosotros içindir; la gente tekildir: la gente es." }] },
+        { "id": "tr-es.u05.l04.e06", "type": "fillBlank", "itemIds": ["item.ser", "item.una", "item.estudiante", "item.aleman"], "targetItemIds": ["item.estudiante"], "sentence": "Clara es ___ estudiante alemana.", "translation": "Clara bir Alman öğrenci.", "choices": ["un", "una", "unas"], "answers": ["una"], "feedback": [{ "answer": "un", "note": "Clara bir kadın: una estudiante." }, { "answer": "unas", "note": "Tek kişi: una estudiante." }] },
+        { "id": "tr-es.u05.l04.e07", "type": "wordBank", "itemIds": ["item.turquia", "item.y", "item.espanya", "item.ser", "item.dos", "item.pais"], "targetItemIds": ["item.pais"], "direction": "toTarget", "prompt": "Türkiye ve İspanya iki ülke.", "answer": "Turquía y España son dos países.", "distractors": ["país", "es", "el"], "feedback": [{ "answer": "Turquía y España son dos país.", "note": "Sayıdan sonra isim çoğul olur: dos países." }] },
+        { "id": "tr-es.u05.l04.e08", "type": "listenTap", "itemIds": ["item.mucho", "item.turista", "item.ser", "item.aleman"], "targetItemIds": ["item.turista"], "answer": "Muchos turistas son alemanes.", "distractors": ["turista", "muchas", "es"], "slowAudio": true },
+        { "id": "tr-es.u05.l04.e09", "type": "speak", "itemIds": ["item.mucho", "item.turista", "item.ser", "item.aleman"], "targetItemIds": ["item.turista"], "text": "Muchos turistas son alemanes.", "translation": "Birçok turist Alman." },
+        { "id": "tr-es.u05.l04.e10", "type": "wordBank", "itemIds": ["item.ocho", "item.persona", "item.ser", "item.espanyol", "item.y", "item.dos", "item.turco"], "targetItemIds": ["item.persona"], "direction": "toTarget", "prompt": "Sekiz kişi İspanyol, iki kişi Türk.", "answer": "Ocho personas son españolas y dos personas son turcas.", "distractors": ["persona", "españoles", "es"], "note": "persona dişildir; sıfat da dişil olur: españolas, turcas." },
+        { "id": "tr-es.u05.l04.e11", "type": "wordBank", "itemIds": ["item.estudiante", "item.ser", "item.turco", "item.y", "item.turista", "item.ingles"], "targetItemIds": ["item.estudiante", "item.turista"], "direction": "toTarget", "prompt": "Öğrenciler Türk, turistler İngiliz.", "answer": "Los estudiantes son turcos y los turistas son ingleses.", "distractors": ["es", "turista", "las"] },
+        { "id": "tr-es.u05.l04.e12", "type": "typeAnswer", "itemIds": ["item.cuatro", "item.persona"], "targetItemIds": ["item.persona"], "direction": "toTarget", "prompt": "dört kişi", "answers": ["cuatro personas"], "feedback": [{ "answer": "cuatro persona", "note": "Sayıdan sonra isim çoğul olur: cuatro personas." }, { "answer": "cuatro gente", "note": "gente sayıyla kullanılmaz: cuatro personas." }] },
+        { "id": "tr-es.u05.l04.e13", "type": "typeAnswer", "itemIds": ["item.museo"], "targetItemIds": ["item.museo"], "direction": "toTarget", "prompt": "müze", "answers": ["el museo", "un museo"], "feedback": [{ "answer": "museo", "note": "İspanyolcada isim artikelsiz kullanılmaz: el museo ya da un museo." }] },
+        { "id": "tr-es.u05.l04.e14", "type": "typeAnswer", "itemIds": ["item.gente"], "targetItemIds": ["item.gente"], "direction": "toSource", "prompt": "la gente", "answers": ["insanlar", "halk"] }
+      ]
+    },
+    {
+      "id": "tr-es.u05.l05",
+      "order": 5,
+      "kind": "unitReview",
+      "newItemIds": [],
+      "exercises": [
+        { "id": "tr-es.u05.l05.e01", "type": "matchPairs", "itemIds": ["item.lapiz", "item.cuaderno", "item.mochila", "item.mes", "item.clase"], "targetItemIds": ["item.lapiz", "item.cuaderno", "item.mochila", "item.mes", "item.clase"], "pairs": [
+          { "itemId": "item.lapiz", "target": "el lápiz", "source": "kurşun kalem" },
+          { "itemId": "item.cuaderno", "target": "el cuaderno", "source": "defter" },
+          { "itemId": "item.mochila", "target": "la mochila", "source": "sırt çantası" },
+          { "itemId": "item.mes", "target": "el mes", "source": "ay (takvim)" },
+          { "itemId": "item.clase", "target": "la clase", "source": "sınıf" }
+        ] },
+        { "id": "tr-es.u05.l05.e02", "type": "matchPairs", "itemIds": ["item.arbol", "item.flor", "item.pez", "item.animal", "item.luz"], "targetItemIds": ["item.arbol", "item.flor", "item.pez", "item.animal", "item.luz"], "pairs": [
+          { "itemId": "item.arbol", "target": "el árbol", "source": "ağaç" },
+          { "itemId": "item.flor", "target": "la flor", "source": "çiçek" },
+          { "itemId": "item.pez", "target": "el pez", "source": "balık (canlı)" },
+          { "itemId": "item.animal", "target": "el animal", "source": "hayvan" },
+          { "itemId": "item.luz", "target": "la luz", "source": "ışık" }
+        ] },
+        { "id": "tr-es.u05.l05.e03", "type": "matchPairs", "itemIds": ["item.autobus", "item.tren", "item.avion", "item.museo", "item.pais"], "targetItemIds": ["item.autobus", "item.tren", "item.avion", "item.museo", "item.pais"], "pairs": [
+          { "itemId": "item.autobus", "target": "el autobús", "source": "otobüs" },
+          { "itemId": "item.tren", "target": "el tren", "source": "tren" },
+          { "itemId": "item.avion", "target": "el avión", "source": "uçak" },
+          { "itemId": "item.museo", "target": "el museo", "source": "müze" },
+          { "itemId": "item.pais", "target": "el país", "source": "ülke" }
+        ] },
+        { "id": "tr-es.u05.l05.e04", "type": "matchPairs", "itemIds": ["item.estudiante", "item.turista", "item.persona", "item.gente", "item.amiga"], "targetItemIds": ["item.estudiante", "item.turista", "item.persona", "item.gente", "item.amiga"], "pairs": [
+          { "itemId": "item.estudiante", "target": "el estudiante", "source": "öğrenci" },
+          { "itemId": "item.turista", "target": "el turista", "source": "turist" },
+          { "itemId": "item.persona", "target": "la persona", "source": "kişi" },
+          { "itemId": "item.gente", "target": "la gente", "source": "insanlar" },
+          { "itemId": "item.amiga", "target": "la amiga", "source": "arkadaş (kadın)" }
+        ] },
+        { "id": "tr-es.u05.l05.e05", "type": "fillBlank", "itemIds": ["item.lapiz", "item.ser", "item.de"], "targetItemIds": ["item.lapiz"], "sentence": "Los ___ son de Ana.", "translation": "Kurşun kalemler Ana'nın.", "choices": ["lápices", "lápizes", "lápiz"], "answers": ["lápices"], "feedback": [{ "answer": "lápizes", "note": "Çoğulda z, c olur: los lápices." }, { "answer": "lápiz", "note": "los çoğuldur: los lápices." }] },
+        { "id": "tr-es.u05.l05.e06", "type": "fillBlank", "itemIds": ["item.mucho", "item.gente", "item.ser", "item.de"], "targetItemIds": ["item.mucho", "item.gente"], "sentence": "___ gente es de Estambul.", "translation": "Birçok insan İstanbullu.", "choices": ["Muchas", "Mucha", "Muy"], "answers": ["Mucha"], "feedback": [{ "answer": "Muchas", "note": "la gente tekildir: mucha gente." }, { "answer": "Muy", "note": "İsmin önünde muy değil mucho kullanılır: mucha gente." }] },
+        { "id": "tr-es.u05.l05.e07", "type": "fillBlank", "itemIds": ["item.unos", "item.amigo", "item.de", "item.ser", "item.turista"], "targetItemIds": ["item.unos", "item.amigo"], "sentence": "___ amigos de Ana son turistas.", "translation": "Ana'nın bazı arkadaşları turist.", "choices": ["Un", "Unos", "Unas"], "answers": ["Unos"], "feedback": [{ "answer": "Un", "note": "amigos çoğul: unos amigos." }, { "answer": "Unas", "note": "amigos eril: unos amigos." }] },
+        { "id": "tr-es.u05.l05.e08", "type": "wordBank", "itemIds": ["item.cuantos", "item.estudiante", "item.ser", "item.diez"], "targetItemIds": ["item.cuantos", "item.estudiante"], "direction": "toTarget", "prompt": "Kaç öğrenci var? On.", "answer": "¿Cuántos estudiantes son? Son diez.", "distractors": ["cuántas", "estudiante", "es"] },
+        { "id": "tr-es.u05.l05.e09", "type": "wordBank", "itemIds": ["item.poco", "item.turista", "item.ser", "item.espanyol"], "targetItemIds": ["item.poco", "item.turista"], "direction": "toTarget", "prompt": "Az sayıda turist İspanyol.", "answer": "Pocos turistas son españoles.", "distractors": ["mucho", "español", "es"] },
+        { "id": "tr-es.u05.l05.e10", "type": "listenTap", "itemIds": ["item.ser", "item.voz", "item.de", "item.un", "item.amigo"], "targetItemIds": ["item.voz", "item.amigo"], "answer": "Es la voz de un amigo.", "distractors": ["luz", "una", "los"], "slowAudio": true },
+        { "id": "tr-es.u05.l05.e11", "type": "listenTap", "itemIds": ["item.unas", "item.flor", "item.y", "item.diez", "item.papel", "item.por_favor"], "targetItemIds": ["item.unas", "item.flor", "item.papel"], "answer": "Unas flores y diez papeles, por favor.", "distractors": ["unos", "papel", "flor"], "slowAudio": true },
+        { "id": "tr-es.u05.l05.e12", "type": "typeAnswer", "itemIds": ["item.dos", "item.avion"], "targetItemIds": ["item.avion"], "direction": "toTarget", "prompt": "iki uçak", "answers": ["dos aviones"], "feedback": [{ "answer": "dos avión", "note": "Sayıdan sonra isim çoğul olur: dos aviones." }] },
+        { "id": "tr-es.u05.l05.e13", "type": "typeAnswer", "itemIds": ["item.pais"], "targetItemIds": ["item.pais"], "direction": "toTarget", "prompt": "ülkeler", "answers": ["los países", "unos países"], "feedback": [{ "answer": "los país", "note": "Ünsüzle biten isme -es eklenir: los países." }] },
+        { "id": "tr-es.u05.l05.e14", "type": "typeAnswer", "itemIds": ["item.gente", "item.ser", "item.espanyol"], "targetItemIds": ["item.gente"], "direction": "toTarget", "prompt": "İnsanlar İspanyol.", "answers": ["La gente es española.", "Las personas son españolas."], "feedback": [{ "answer": "La gente son españoles.", "note": "la gente tekil ve dişildir: La gente es española." }, { "answer": "La gente son española.", "note": "la gente tekildir: es." }] },
+        { "id": "tr-es.u05.l05.e15", "type": "typeAnswer", "itemIds": ["item.autobus", "item.ser", "item.aleman"], "targetItemIds": ["item.autobus"], "direction": "toSource", "prompt": "Los autobuses son alemanes.", "answers": ["Otobüsler Alman.", "Otobüsler Almandır."] }
+      ]
+    }
+  ]
+}

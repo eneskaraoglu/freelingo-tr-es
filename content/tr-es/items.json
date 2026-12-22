@@ -129,6 +129,38 @@
     { "id": "item.alli", "text": "allí", "translations": ["orada", "orası", "oraya"], "pos": "adverb", "cefr": "preA1", "note": "ll = \"y\": \"ayí\".", "grammar": { "lang": "es", "kind": "other" } },
     { "id": "item.puerta", "text": "la puerta", "translations": ["kapı"], "pos": "noun", "cefr": "preA1", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las puertas" } },
     { "id": "item.ventana", "text": "la ventana", "translations": ["pencere"], "pos": "noun", "cefr": "preA1", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las ventanas" } },
-    { "id": "item.silla", "text": "la silla", "translations": ["sandalye"], "pos": "noun", "cefr": "preA1", "note": "ll = \"y\": \"siya\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las sillas" } }
+    { "id": "item.silla", "text": "la silla", "translations": ["sandalye"], "pos": "noun", "cefr": "preA1", "note": "ll = \"y\": \"siya\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las sillas" } },
+
+    { "id": "item.lapiz", "text": "el lápiz", "translations": ["kurşun kalem", "kalem"], "pos": "noun", "cefr": "A1", "note": "Çoğulda z, c olur: los lápices.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los lápices" } },
+    { "id": "item.luz", "text": "la luz", "translations": ["ışık"], "pos": "noun", "cefr": "A1", "note": "Çoğulda z, c olur: las luces.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las luces" } },
+    { "id": "item.pez", "text": "el pez", "translations": ["balık (canlı)", "balık"], "pos": "noun", "cefr": "A1", "note": "Canlı balık. Yemek olan balığa el pescado denir.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los peces" } },
+    { "id": "item.voz", "text": "la voz", "translations": ["ses (insan sesi)", "ses"], "pos": "noun", "cefr": "A1", "note": "İnsan sesi. Çoğulu: las voces.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las voces" } },
+    { "id": "item.cuaderno", "text": "el cuaderno", "translations": ["defter"], "pos": "noun", "cefr": "A1", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los cuadernos" } },
+    { "id": "item.mochila", "text": "la mochila", "translations": ["sırt çantası"], "pos": "noun", "cefr": "A1", "note": "ch = ç: \"moçila\".", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las mochilas" } },
+
+    { "id": "item.papel", "text": "el papel", "translations": ["kâğıt"], "pos": "noun", "cefr": "A1", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los papeles" } },
+    { "id": "item.flor", "text": "la flor", "translations": ["çiçek"], "pos": "noun", "cefr": "A1", "note": "-or ile bitse de dişildir: la flor.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las flores" } },
+    { "id": "item.arbol", "text": "el árbol", "translations": ["ağaç"], "pos": "noun", "cefr": "A1", "note": "Vurgu başta: ÁR-bol. Çoğulda da aksan kalır.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los árboles" } },
+    { "id": "item.mes", "text": "el mes", "translations": ["ay (takvim)", "ay"], "pos": "noun", "cefr": "A1", "note": "Takvimdeki ay. Gökteki ay: la luna.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los meses" } },
+    { "id": "item.autobus", "text": "el autobús", "translations": ["otobüs"], "pos": "noun", "cefr": "A1", "note": "Çoğulda aksan düşer: los autobuses.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los autobuses", "regional": { "latam": "Latin Amerika'da el bus, el camión ya da el colectivo da denir." } } },
+    { "id": "item.tren", "text": "el tren", "translations": ["tren"], "pos": "noun", "cefr": "A1", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los trenes" } },
+    { "id": "item.avion", "text": "el avión", "translations": ["uçak"], "pos": "noun", "cefr": "A1", "note": "Çoğulda aksan düşer: los aviones.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los aviones" } },
+    { "id": "item.animal", "text": "el animal", "translations": ["hayvan"], "pos": "noun", "cefr": "A1", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los animales" } },
+
+    { "id": "item.unos", "text": "unos", "translations": ["birkaç (eril)", "birkaç", "bazı"], "pos": "article", "cefr": "A1", "note": "un kelimesinin çoğulu: unos libros = birkaç kitap.", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.unas", "text": "unas", "translations": ["birkaç (dişil)", "birkaç", "bazı"], "pos": "article", "cefr": "A1", "note": "una kelimesinin çoğulu: unas flores = birkaç çiçek.", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.mucho", "text": "mucho", "translations": ["çok", "çok sayıda"], "pos": "adj", "cefr": "A1", "note": "İsmin önünde ve isme uyar: muchos amigos, mucha gente. Sıfatın önünde muy kullanılır.", "grammar": { "lang": "es", "kind": "adj", "forms": { "ms": "mucho", "fs": "mucha", "mp": "muchos", "fp": "muchas" } } },
+    { "id": "item.poco", "text": "poco", "translations": ["az", "az sayıda"], "pos": "adj", "cefr": "A1", "note": "İsme uyar: pocos turistas, pocas personas.", "grammar": { "lang": "es", "kind": "adj", "forms": { "ms": "poco", "fs": "poca", "mp": "pocos", "fp": "pocas" } } },
+    { "id": "item.cuantos", "text": "¿cuántos?", "translations": ["kaç tane?", "kaç?", "kaç tane", "kaç"], "pos": "pronoun", "cefr": "A1", "note": "Dişil isimlerle ¿cuántas?: ¿Cuántas mesas?", "grammar": { "lang": "es", "kind": "other" } },
+    { "id": "item.amigo", "text": "el amigo", "translations": ["arkadaş", "erkek arkadaş", "dost"], "pos": "noun", "cefr": "A1", "note": "Karışık bir grup için de los amigos denir.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los amigos" } },
+    { "id": "item.amiga", "text": "la amiga", "translations": ["arkadaş (kadın)", "arkadaş", "kız arkadaş", "dost"], "pos": "noun", "cefr": "A1", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las amigas" } },
+    { "id": "item.clase", "text": "la clase", "translations": ["sınıf", "ders"], "pos": "noun", "cefr": "A1", "note": "la clase de español = İspanyolca dersi.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las clases" } },
+
+    { "id": "item.estudiante", "text": "el estudiante", "translations": ["öğrenci"], "pos": "noun", "cefr": "A1", "note": "Kadın için la estudiante.", "grammar": { "lang": "es", "kind": "noun", "gender": "mf", "plural": "los estudiantes" } },
+    { "id": "item.turista", "text": "el turista", "translations": ["turist"], "pos": "noun", "cefr": "A1", "note": "Erkek için de -a ile biter: el turista, la turista.", "grammar": { "lang": "es", "kind": "noun", "gender": "mf", "plural": "los turistas" } },
+    { "id": "item.persona", "text": "la persona", "translations": ["kişi", "insan"], "pos": "noun", "cefr": "A1", "note": "Erkek için de dişildir: la persona.", "grammar": { "lang": "es", "kind": "noun", "gender": "f", "plural": "las personas" } },
+    { "id": "item.gente", "text": "la gente", "translations": ["insanlar", "halk"], "pos": "noun", "cefr": "A1", "note": "Anlamı çoğul ama kelime tekil: la gente es…", "grammar": { "lang": "es", "kind": "noun", "gender": "f" } },
+    { "id": "item.pais", "text": "el país", "translations": ["ülke"], "pos": "noun", "cefr": "A1", "note": "a ile í ayrı okunur: pa-ÍS.", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los países" } },
+    { "id": "item.museo", "text": "el museo", "translations": ["müze"], "pos": "noun", "cefr": "A1", "grammar": { "lang": "es", "kind": "noun", "gender": "m", "plural": "los museos" } }
   ]
 }

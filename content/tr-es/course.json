@@ -3,7 +3,7 @@
   "fromLang": "tr",
   "toLang": "es",
   "title": "İspanyolca",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "sections": [
     {
       "id": "tr-es.s1",
@@ -11,6 +11,13 @@
       "cefr": "preA1",
       "title": "Başlangıç",
       "unitFiles": ["u01.json", "u02.json", "u03.json", "u04.json"]
+    },
+    {
+      "id": "tr-es.s2",
+      "order": 2,
+      "cefr": "A1",
+      "title": "Temel 1",
+      "unitFiles": ["u05.json"]
     }
   ],
   "sheetFiles": ["pronunciation.json"]
