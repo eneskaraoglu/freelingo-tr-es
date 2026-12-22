@@ -1,5 +1,6 @@
 import { langModule } from '../../lang';
 import type { Course, CourseExercise } from '../content/buildCourse';
+import type { ContentItem } from '../content/schema';
 import { seededShuffle } from '../shuffle';
 import { exerciseKindFor } from '../srs/reviewQueue';
 import type { ItemMemory } from '../types';
@@ -104,6 +105,10 @@ function generatedFor(
   return generatedChoice(course, memory.itemId, memory.lapses > 0 ? 'toTarget' : 'toSource') ?? generatedTyping(course, memory.itemId);
 }
 
+// Words that share a meaning (iyi = bien, bueno) cannot be told apart by it:
+// both are right answers, so neither may be the other's distractor.
+const shareMeaning = (a: ContentItem, b: ContentItem): boolean => a.translations.some((m) => b.translations.includes(m));
+
 // Words of the other learned items, ranked: same part of speech first.
 function rankedOthers(course: Course, itemId: string) {
   const item = course.items.get(itemId)!;
@@ -123,7 +128,7 @@ function generatedChoice(course: Course, itemId: string, direction: 'toSource' |
   const shown = (i: typeof item) => (direction === 'toSource' ? i.translations[0]! : i.text);
   const prompt = direction === 'toSource' ? item.text : item.translations[0]!;
   const answer = shown(item);
-  const distractors = [...new Set(rankedOthers(course, itemId).map(shown).filter((s) => s !== answer))].slice(0, 2);
+  const distractors = [...new Set(rankedOthers(course, itemId).filter((i) => !shareMeaning(i, item)).map(shown).filter((s) => s !== answer))].slice(0, 2);
   if (distractors.length < 2) return null;
   return {
     id: `review.${itemId}.recognition`,
@@ -169,7 +174,7 @@ function generatedListen(course: Course, itemId: string, learnedItemIds: Readonl
 // only due words are rated (SPEC §5.5).
 function generatedPairs(course: Course, itemIds: string[]): CourseExercise | null {
   const items = itemIds.map((id) => course.items.get(id)!);
-  if (new Set(items.map((i) => i.translations[0])).size < items.length) return null; // same meaning twice: not matchable
+  if (items.some((a, n) => items.slice(n + 1).some((b) => shareMeaning(a, b)))) return null; // same meaning twice: not matchable
   return {
     id: `review.pairs.${itemIds.join('+')}`,
     lessonId: REVIEW_LESSON_ID,
@@ -180,10 +185,13 @@ function generatedPairs(course: Course, itemIds: string[]): CourseExercise | nul
   };
 }
 
-// Source-language meaning → type the target-language word.
+// Source-language meaning → type the target-language word. Any word with
+// that meaning is right; the due word comes first (shown as the answer).
 function generatedTyping(course: Course, itemId: string): CourseExercise | null {
   const item = course.items.get(itemId);
   if (!item) return null;
+  const prompt = item.translations[0]!;
+  const others = [...course.items.values()].filter((i) => i.text !== item.text && i.translations.includes(prompt));
   return {
     id: `review.${itemId}.production`,
     lessonId: REVIEW_LESSON_ID,
@@ -191,7 +199,7 @@ function generatedTyping(course: Course, itemId: string): CourseExercise | null 
     itemIds: [itemId],
     targetItemIds: [itemId],
     direction: 'toTarget',
-    prompt: item.translations[0]!,
-    answers: [item.text],
+    prompt,
+    answers: [...new Set([item.text, ...others.map((i) => i.text)])],
   };
 }

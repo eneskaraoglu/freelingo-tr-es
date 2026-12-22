@@ -60,6 +60,40 @@ describe('buildReviewExercises (SPEC §5.5, §6.8)', () => {
     });
   });
 
+  describe('words that share a meaning (iyi = bien, bueno)', () => {
+    const files = validCourse();
+    const hello = files.items.items.find((i) => i.id === 'item.hello')!;
+    files.items.items.push({ ...hello, id: 'item.hi', text: 'hi', translations: ['selam', ...hello.translations] });
+    const course = buildCourse(files);
+
+    it('accepts every word with the meaning asked for, the due word first', () => {
+      const [ex] = buildReviewExercises(course, [memory('item.hello', 10)], learned);
+      expect(ex).toMatchObject({ type: 'typeAnswer', prompt: 'merhaba', answers: ['hello', 'hi'] });
+    });
+
+    it('does not accept a word that lacks the meaning asked for', () => {
+      const [ex] = buildReviewExercises(course, [memory('item.hi', 10)], learned);
+      expect(ex).toMatchObject({ type: 'typeAnswer', prompt: 'selam', answers: ['hi'] });
+    });
+
+    it('never offers a second right choice', () => {
+      // Four words left, so "hi" would have to be a choice; nothing learned, so no authored exercise.
+      const small = { ...course, items: new Map([...course.items].filter(([id]) => id !== 'item.no')) };
+      const [toTarget] = buildReviewExercises(small, [{ ...memory('item.hello', 2), lapses: 1 }], new Set());
+      if (toTarget?.type !== 'selectMeaning') throw new Error('expected selectMeaning');
+      expect(toTarget.choices).not.toContain('hi');
+      const [toSource] = buildReviewExercises(small, [memory('item.hi', 2)], new Set());
+      if (toSource?.type !== 'selectMeaning') throw new Error('expected selectMeaning');
+      expect(toSource.choices).not.toContain('merhaba');
+    });
+
+    it('does not put them in the same matchPairs', () => {
+      const queue = ['item.hello', 'item.hi', 'item.yes', 'item.please'].map((id) => memory(id, 2));
+      const types = buildReviewExercises(course, queue, new Set(), { groupPairs: true }).map((e) => e.type);
+      expect(types).not.toContain('matchPairs');
+    });
+  });
+
   it('only uses authored exercises whose words are all already learned', () => {
     const [ex] = buildReviewExercises(course, [memory('item.no', 2)], new Set(['item.no']));
     // The authored matchPairs/listenTap also use words that are not learned yet.
